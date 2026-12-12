@@ -1,0 +1,275 @@
+{
+  "title": "Civic Quiz",
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "question": "Vous vous promenez dans la rue pour aller faire vos courses au marché. Une personne marche à côté de vous en portant un vêtement ou un signe religieux visible (comme une croix, un voile ou une kippa). Que dit la loi française concernant cette situation dans l'espace public ?",
+      "answerOptions": [
+        {
+          "text": "Le port de signes religieux est autorisé dans l'espace public, tant que cela ne trouble pas l'ordre public et respecte les lois.",
+          "isCorrect": true,
+          "rationale": "Dans les lieux ouverts à tous (rues, marchés, magasins), toute personne bénéficie de la liberté de manifester sa religion, sous réserve de ne pas troubler l'ordre public."
+        },
+        {
+          "text": "Le port de signes religieux est strictement interdit dans la rue, car la laïcité impose une neutralité absolue à tous les citoyens.",
+          "isCorrect": false,
+          "rationale": "Le devoir de neutralité religieuse s'impose aux agents des services publics, mais pas aux particuliers dans l'espace public."
+        },
+        {
+          "text": "Le port d'un signe religieux dans la rue nécessite l'obtention d'une autorisation préalable auprès de la mairie.",
+          "isCorrect": false,
+          "rationale": "La liberté de conscience et de religion s'exerce librement sans démarche ni autorisation administrative préalable."
+        },
+        {
+          "text": "La manifestation visuelle d'une religion est autorisée uniquement à l'intérieur des lieux de culte et interdite sur les trottoirs.",
+          "isCorrect": false,
+          "rationale": "L'espace public comprend les rues et commerces où la liberté d'exprimer sa religion est garantie, hors interdiction de dissimulation du visage."
+        }
+      ],
+      "hint": "Faites la distinction entre la neutralité imposée aux agents publics et les libertés accordées aux usagers et citoyens dans la rue."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Vous vous rendez dans une mairie pour renouveler votre carte d'identité. L'agent administratif qui vous accueille au guichet porte un signe religieux très visible. Que prévoit le principe de laïcité dans les services publics ?",
+      "answerOptions": [
+        {
+          "text": "L'agent public a l'obligation de respecter une stricte neutralité et ne doit pas afficher ses convictions religieuses dans l'exercice de ses fonctions.",
+          "isCorrect": true,
+          "rationale": "Les personnels travaillant dans les services publics sont soumis au devoir de neutralité afin de garantir un traitement égalitaire de tous les usagers."
+        },
+        {
+          "text": "L'agent public est totalement libre d'afficher ses opinions religieuses tant qu'il reste poli avec les usagers.",
+          "isCorrect": false,
+          "rationale": "La neutralité des agents de l'État n'est pas optionnelle et interdit le port de signes religieux durant le service."
+        },
+        {
+          "text": "L'agent peut porter un signe religieux uniquement s'il travaille dans un bureau fermé sans contact avec le public.",
+          "isCorrect": false,
+          "rationale": "Le principe de neutralité s'applique à l'ensemble des agents du service public, qu'ils soient en contact direct avec les usagers ou non."
+        },
+        {
+          "text": "L'usager du service public est tenu de porter lui-même un signe neutre pour pouvoir effectuer sa démarche.",
+          "isCorrect": false,
+          "rationale": "Les usagers des services publics conservent leur liberté de conscience et de religion, sous réserve du respect des règles du service (comme la vérification d'identité)."
+        }
+      ],
+      "hint": "Réfléchissez au rôle des représentants de l'État et à l'impératif d'équité envers tous les usagers."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Un usager se présente aux urgences d'un hôpital public pour recevoir des soins. Un médecin refuse de prendre en charge cet usager en raison de son origine ou de sa religion. Que dit la loi française ?",
+      "answerOptions": [
+        {
+          "text": "La loi interdit de refuser l'accès aux soins ou aux services publics en raison de l'origine ou de la religion ; toute personne malade doit être soignée.",
+          "isCorrect": true,
+          "rationale": "L'égalité devant les services publics interdit toute discrimination basée sur l'origine, la religion ou d'autres critères protégés par la loi."
+        },
+        {
+          "text": "Le médecin a le droit de sélectionner ses patients selon ses convictions personnelles au nom de sa propre liberté de conscience.",
+          "isCorrect": false,
+          "rationale": "Le principe d'égalité d'accès au service public de santé s'impose aux professionnels et proscrit le refus de soin discriminatoire."
+        },
+        {
+          "text": "L'hôpital public peut refuser un usager s'il ne possède pas la nationalité française.",
+          "isCorrect": false,
+          "rationale": "L'accès aux soins d'urgence est garanti à toute personne présente sur le territoire sans distinction de nationalité."
+        },
+        {
+          "text": "La prise en charge est conditionnée à la signature d'un engagement religieux auprès de l'établissement.",
+          "isCorrect": false,
+          "rationale": "Les services publics sont strictement laïques et ne demandent aucun engagement ou appartenance d'ordre religieux."
+        }
+      ],
+      "hint": "Pensez au principe d'égalité des droits sociaux et d'accès aux services publics essentiels."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Un usager se présente dans un bureau de poste la tête et le visage entièrement dissimulés sous une cagoule ou un voile intégral. Un agent lui demande de découvrir son visage. Quelle règle s'applique ?",
+      "answerOptions": [
+        {
+          "text": "Il est interdit de dissimuler son visage dans l'espace public afin de garantir la sécurité, l'identification et le vivre-ensemble.",
+          "isCorrect": true,
+          "rationale": "La loi interdit la dissimulation du visage dans tous les lieux ouverts au public pour préserver l'égalité, la fraternité et l'ordre public."
+        },
+        {
+          "text": "La dissimulation du visage est toujours autorisée dès lors qu'elle est justifiée par un motif spirituel ou personnel.",
+          "isCorrect": false,
+          "rationale": "La loi sur la dissimulation du visage s'applique de manière générale dans l'espace public, indépendamment des motifs invoqués."
+        },
+        {
+          "text": "L'interdiction de cacher son visage ne concerne que les transports en commun et non les bâtiments administratifs.",
+          "isCorrect": false,
+          "rationale": "L'interdiction couvre l'ensemble de l'espace public, incluant les voies publiques, les commerces et les services publics."
+        },
+        {
+          "text": "Seules les forces de l'ordre ont le droit de demander à une personne de se déplacer à visage découvert.",
+          "isCorrect": false,
+          "rationale": "Les règles d'accès aux services publics imposent de pouvoir vérifier l'identité de l'usager à visage découvert."
+        }
+      ],
+      "hint": "Rappelez-vous la législation encadrant la tenue dans l'espace public fondée sur les principes de sécurité et de vivre-ensemble."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Votre enfant est scolarisé dans un collège public. L'un de ses camarades souhaite porter un signe religieux ostensible (très visible) pendant les cours. Que prévoient la loi de 2004 et la Charte de la laïcité à l'école ?",
+      "answerOptions": [
+        {
+          "text": "Il est interdit aux élèves de porter des signes ou vêtements par lesquels ils manifestent ostensiblement une appartenance religieuse dans les écoles publiques.",
+          "isCorrect": true,
+          "rationale": "La loi de 2004 garantit que l'école publique reste un espace neutre, préservé des pressions et consacré à l'apprentissage commun."
+        },
+        {
+          "text": "Les élèves peuvent porter n'importe quel signe religieux si leurs parents ont donné une autorisation écrite en début d'année.",
+          "isCorrect": false,
+          "rationale": "L'interdiction du port de signes religieux ostensibles par les élèves s'impose à tous dans les établissements scolaires publics."
+        },
+        {
+          "text": "L'interdiction ne concerne que les enseignants, tandis que les élèves bénéficient d'une liberté vestimentaire religieuse totale.",
+          "isCorrect": false,
+          "rationale": "Si les enseignants sont soumis à une neutralité stricte, les élèves sont également soumis à l'interdiction des signes ostensibles depuis 2004."
+        },
+        {
+          "text": "Les signes religieux sont autorisés uniquement durant la pause du déjeuner dans la cour de récréation.",
+          "isCorrect": false,
+          "rationale": "L'interdiction s'applique dans l'enceinte de l'ensemble de l'établissement public d'enseignement (écoles, collèges, lycées)."
+        }
+      ],
+      "hint": "Pensez aux règles de laïcité spécifiques appliquées aux élèves au sein de l'Éducation nationale publique."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Lors d'un entretien d'embauche pour un emploi en entreprise, un recruteur indique à une candidate qu'il compte lui proposer un salaire inférieur à celui d'un homme occupant le même poste à compétences et temps égaux. Que dit le droit français ?",
+      "answerOptions": [
+        {
+          "text": "L'égalité femmes-hommes est garantie par la loi ; verser un salaire inférieur à travail égal en raison du sexe est une discrimination punie par la loi.",
+          "isCorrect": true,
+          "rationale": "Le principe d'égalité garantit aux femmes et aux hommes des droits identiques, notamment en matière de rémunération et d'emploi."
+        },
+        {
+          "text": "L'employeur est libre de fixer des salaires différents selon le sexe s'il s'agit d'une entreprise privée.",
+          "isCorrect": false,
+          "rationale": "L'interdiction des discriminations de salaire fondées sur le sexe s'impose à toutes les entreprises, publiques comme privées."
+        },
+        {
+          "text": "La différence de salaire est légale si la salariée n'a pas négocié sa rémunération lors de la signature du contrat.",
+          "isCorrect": false,
+          "rationale": "La loi impose le principe « à travail égal, salaire égal » indépendamment de la négociation individuelle."
+        },
+        {
+          "text": "L'égalité de salaire ne s'applique qu'aux postes de direction et aux fonctionnaires d'État.",
+          "isCorrect": false,
+          "rationale": "L'égalité professionnelle entre les femmes et les hommes concerne l'ensemble des métiers et tous les niveaux de qualification."
+        }
+      ],
+      "hint": "Rappelez-vous les principes de l'égalité femmes-hommes inscrits dans les textes constitutionnels et la lutte contre le sexisme."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Dans une place publique, une personne aborde calmement des passants pour leur présenter sa religion et distribuer des dépliants d'information, sans faire preuve d'insistance ni de menace. Comment la loi qualifie-t-elle cette démarche ?",
+      "answerOptions": [
+        {
+          "text": "Le prosélytisme est autorisé dans l'espace public dès lors qu'il ne comporte aucune contrainte, harcèlement ni trouble à l'ordre public.",
+          "isCorrect": true,
+          "rationale": "La liberté de conscience inclut le droit d'exprimer ses convictions et de chercher à convaincre, à condition d'éviter toute pression physique ou psychologique."
+        },
+        {
+          "text": "Toute forme de prosélytisme dans la rue est un délit passible d'une amende immédiate.",
+          "isCorrect": false,
+          "rationale": "Le prosélytisme pacifique n'est pas interdit dans l'espace public ; seul le harcèlement ou le trouble à l'ordre public est sanctionné."
+        },
+        {
+          "text": "La distribution de documents religieux est réservée exclusivement aux abords immédiats des lieux de culte.",
+          "isCorrect": false,
+          "rationale": "L'expression des opinions religieuses peut s'exercer librement dans l'espace public général sous réserve du respect des lois."
+        },
+        {
+          "text": "Parler de religion en public est considéré comme une violation de la neutralité de l'État.",
+          "isCorrect": false,
+          "rationale": "La neutralité s'impose à l'État et aux services publics, pas aux citoyens qui s'expriment dans la rue."
+        }
+      ],
+      "hint": "Considérez les conditions d'exercice de la liberté d'expression religieuse en dehors des services publics."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Au cours d'un rassemblement sur la voie publique, un individu détruit et brûle volontairement un drapeau tricolore pour exprimer sa colère. Quelle est la position de la loi française ?",
+      "answerOptions": [
+        {
+          "text": "Il est interdit de faire outrage au drapeau français en le détruisant ou en l'utilisant de manière dégradante en public.",
+          "isCorrect": true,
+          "rationale": "Le drapeau tricolore est un symbole officiel de la République dont la détruction ou la dégradation publique constitue un outrage sanctionné."
+        },
+        {
+          "text": "Brûler un drapeau national est considéré comme une simple liberté d'expression protégée sans réserve par la Constitution.",
+          "isCorrect": false,
+          "rationale": "La liberté d'expression a des limites fixées par la loi, qui interdit explicitement l'outrage public aux symboles nationaux."
+        },
+        {
+          "text": "L'acte est puni uniquement s'il est commis devant un bâtiment militaire ou une préfecture.",
+          "isCorrect": false,
+          "rationale": "L'outrage au drapeau est réprimé dès lors qu'il est accompli publiquement, quel que soit le lieu de l'espace public."
+        },
+        {
+          "text": "Seule la dégradation des monnaies ou des timbres poste fait l'objet de poursuites judiciaires.",
+          "isCorrect": false,
+          "rationale": "L'interdiction de l'outrage concerne spécifiquement les symboles républicains comme le drapeau national et l'hymne."
+        }
+      ],
+      "hint": "Réfléchissez au statut légal accordé aux symboles officiels républicains figurant dans la Constitution."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Vous souhaitez vous associer avec des habitants de votre quartier pour créer un club sportif et d'entraide locale. Quelle liberté fondamentale vous permet de créer cette structure à but non lucratif ?",
+      "answerOptions": [
+        {
+          "text": "La liberté d'association, issue de la loi de 1901, qui permet à chacun de s'engager librement dans un projet collectif.",
+          "isCorrect": true,
+          "rationale": "La loi de 1901 garantit à toute personne le droit de créer une association ou d'y adhérer pour agir au service d'un projet commun."
+        },
+        {
+          "text": "La liberté du commerce et de l'industrie accordée par le préfet du département.",
+          "isCorrect": false,
+          "rationale": "Créer une association à but non lucratif relève de la liberté d'association et non du droit commercial."
+        },
+        {
+          "text": "L'obligation d'affiliation syndicale inscrite dans le Code du travail.",
+          "isCorrect": false,
+          "rationale": "L'engagement syndical vise la défense des droits des travailleurs, distinct de la création d'une association loi 1901."
+        },
+        {
+          "text": "La liberté de la presse encadrée par la Déclaration des droits de l'homme de 1789.",
+          "isCorrect": false,
+          "rationale": "La liberté de la presse concerne la publication d'informations, tandis que l'action associative repose sur la loi de 1901."
+        }
+      ],
+      "hint": "Pensez au texte légal majeur de 1901 relatif à l'engagement bénévole et à la fraternité."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Lors du dépôt d'une demande de titre de séjour en préfecture, une personne étrangère doit signer le « contrat d'engagement à respecter les principes de la République ». Que s'engage-t-elle à respecter ?",
+      "answerOptions": [
+        {
+          "text": "Les principes fondamentaux tels que la laïcité, l'égalité femmes-hommes, la liberté d'expression et la devise républicaine.",
+          "isCorrect": true,
+          "rationale": "Ce contrat concrétise l'engagement à respecter les valeurs essentielles de la République française pour vivre dans la société."
+        },
+        {
+          "text": "L'obligation d'adhérer à un parti politique et de voter aux élections départementales.",
+          "isCorrect": false,
+          "rationale": "L'engagement républicain ne contraint personne à adhérer à un parti ni à s'engager politiquement."
+        },
+        {
+          "text": "L'abandon définitif de sa culture et de sa langue d'origine dans sa vie privée.",
+          "isCorrect": false,
+          "rationale": "Le contrat exige le respect des lois et principes républicains, sans interdire les pratiques privées ou l'attachement culturel."
+        },
+        {
+          "text": "L'obligation de travailler exclusivement au service des administrations de l'État.",
+          "isCorrect": false,
+          "rationale": "Le contrat n'impose aucun choix d'employeur ni secteur d'activité professionnelle particulier."
+        }
+      ],
+      "hint": "Identifiez les valeurs essentielles et les règles de vie commune enseignées lors de la formation civique."
+    }
+  ]
+}

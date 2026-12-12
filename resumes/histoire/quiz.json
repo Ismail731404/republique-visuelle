@@ -1,0 +1,383 @@
+{
+  "title": "French Quiz",
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "question": "Un jeune âgé de 16 ans souhaite acheter un livre, visiter un musée ou réserver une place de spectacle. Quel dispositif public financé par l'État lui permet de bénéficier d'un crédit réservé aux activités culturelles ?",
+      "answerOptions": [
+        {
+          "text": "Le Pass Culture",
+          "isCorrect": true,
+          "rationale": "Le Pass Culture est un dispositif mis en place par l'État pour permettre aux jeunes de 15 à 18 ans d'accéder à l'offre culturelle."
+        },
+        {
+          "text": "Le Chèque Vacances",
+          "isCorrect": false,
+          "rationale": "Le Chèque Vacances vise principalement le financement de séjours et d'activités touristiques régulières, sans cibler exclusivement la culture des adolescents."
+        },
+        {
+          "text": "La Carte Jeune Régionale",
+          "isCorrect": false,
+          "rationale": "Bien que certaines régions proposent des cartes de réductions locales, le Pass Culture est le programme national dédié à cette tranche d'âge."
+        },
+        {
+          "text": "Le Livret d'Épargne Culturel",
+          "isCorrect": false,
+          "rationale": "Ce terme ne correspond à aucun dispositif public officiel d'accès à la culture."
+        }
+      ],
+      "hint": "Ce dispositif prend la forme d'une application mobile dotée d'un crédit individuel accordé par le gouvernement."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Quel régime politique français a instauré pour la première fois le suffrage universel masculin en 1848 ?",
+      "answerOptions": [
+        {
+          "text": "La IIème République",
+          "isCorrect": true,
+          "rationale": "Proclamée après l'abdication de Louis-Philippe en février 1848, la IIème République remplace le suffrage censitaire par le suffrage universel masculin pour les citoyens de 21 ans et plus."
+        },
+        {
+          "text": "La Ière République",
+          "isCorrect": false,
+          "rationale": "La Ière République (1792-1804) a connu des modes de scrutin restreints et censitaires sans pérenniser le suffrage universel masculin."
+        },
+        {
+          "text": "La IIIème République",
+          "isCorrect": false,
+          "rationale": "La IIIème République (1870-1940) a consolidé les institutions démocratiques républicaines, mais le suffrage universel masculin était déjà acquis depuis 1848."
+        },
+        {
+          "text": "La IVème République",
+          "isCorrect": false,
+          "rationale": "La IVème République a été fondée en 1946, deux ans après l'octroi du droit de vote aux femmes en 1944."
+        }
+      ],
+      "hint": "Ce régime éphémère a succédé à la Monarchie de Juillet avant d'être renversé par le coup d'État de Louis-Napoléon Bonaparte."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Un citoyen assiste à une cérémonie officielle devant le monument aux morts de sa commune un 11 novembre. Quel événement historique est commémoré à cette date ?",
+      "answerOptions": [
+        {
+          "text": "L'armistice mettant fin aux combats de la Première Guerre mondiale en 1918",
+          "isCorrect": true,
+          "rationale": "Le 11 novembre est un jour férié marquant la signature de l'Armistice de 1918 qui met fin aux affrontements de la Grande Guerre."
+        },
+        {
+          "text": "La capitulation de l'Allemagne nazie marquant la fin de la Seconde Guerre mondiale",
+          "isCorrect": false,
+          "rationale": "La Victoire de 1945 concluant la Seconde Guerre mondiale en Europe est célébrée le 8 mai."
+        },
+        {
+          "text": "La Fête nationale célébrant la prise de la Bastille et la République",
+          "isCorrect": false,
+          "rationale": "La Fête nationale française se déroule le 14 juillet."
+        },
+        {
+          "text": "L'adoption par référendum de la Constitution de la Vème République",
+          "isCorrect": false,
+          "rationale": "La Vème République a été instaurée le 4 octobre 1958 et ne fait pas l'objet d'un jour férié commémoratif le 11 novembre."
+        }
+      ],
+      "hint": "Cet événement met un terme au conflit opposant les soldats appelés les « Poilus » aux empires centraux."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Quel est le plus long fleuve de France métropolitaine, s'étendant sur 1 020 kilomètres entre le Massif central et l'océan Atlantique ?",
+      "answerOptions": [
+        {
+          "text": "La Loire",
+          "isCorrect": true,
+          "rationale": "Prenant sa source à 1 400 mètres d'altitude dans le Massif central, la Loire est le cours d'eau le plus long du territoire français."
+        },
+        {
+          "text": "La Seine",
+          "isCorrect": false,
+          "rationale": "La Seine mesure 776 kilomètres entre la Bourgogne et la Manche."
+        },
+        {
+          "text": "La Garonne",
+          "isCorrect": false,
+          "rationale": "La Garonne s'étend sur 650 kilomètres et constitue le plus court des cinq grands fleuves français."
+        },
+        {
+          "text": "Le Rhône",
+          "isCorrect": false,
+          "rationale": "Bien que le Rhône mesure 812 kilomètres au total, seuls 522 kilomètres se situent en France."
+        }
+      ],
+      "hint": "Ce fleuve traverse notamment les villes de Nevers, Orléans, Blois et Nantes."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Sous la Vème République, en quelle année et grâce à l'action de quel ministre de la Justice la peine de mort a-t-elle été définitivement abolie en France ?",
+      "answerOptions": [
+        {
+          "text": "En 1981, sous la conduite de Robert Badinter",
+          "isCorrect": true,
+          "rationale": "Portée par le ministre de la Justice Robert Badinter sous la présidence de François Mitterrand, la loi du 9 octobre 1981 abolit la peine capitale."
+        },
+        {
+          "text": "En 1975, sous la conduite de Simone Veil",
+          "isCorrect": false,
+          "rationale": "Simone Veil est à l'origine de la loi de 1975 dépénalisant l'interruption volontaire de grossesse."
+        },
+        {
+          "text": "En 1958, sous la conduite de Charles de Gaulle",
+          "isCorrect": false,
+          "rationale": "L'année 1958 correspond à la fondation de la Vème République, époque à laquelle la peine capitale était toujours appliquée."
+        },
+        {
+          "text": "En 2007, sous la conduite de Jacques Chirac",
+          "isCorrect": false,
+          "rationale": "L'année 2007 marque l'inscription de cette abolition dans la Constitution, mais la peine de mort était déjà supprimée par la loi depuis 1981."
+        }
+      ],
+      "hint": "Cette décision s'inscrit au début du premier mandat du président François Mitterrand."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Un résident français prépare un déplacement en Guyane. Avec quel pays d'Amérique du Sud ce département d'outre-mer partage-t-il une frontière terrestre ?",
+      "answerOptions": [
+        {
+          "text": "Le Brésil",
+          "isCorrect": true,
+          "rationale": "La Guyane française possède des frontières terrestres avec le Brésil au sud et à l'est, ainsi qu'avec le Suriname à l'ouest."
+        },
+        {
+          "text": "L'Argentine",
+          "isCorrect": false,
+          "rationale": "L'Argentine se situe dans la partie méridionale du continent sud-américain, sans frontière commune avec la France."
+        },
+        {
+          "text": "Le Venezuela",
+          "isCorrect": false,
+          "rationale": "Le Venezuela est situé au nord-ouest de la Guyane française, séparé de celle-ci par d'autres États."
+        },
+        {
+          "text": "La Colombie",
+          "isCorrect": false,
+          "rationale": "La Colombie occupe le nord-ouest du continent sud-américain et ne touche pas le territoire guyanien."
+        }
+      ],
+      "hint": "Il s'agit du plus grand État d'Amérique latine."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Quel acteur clé de la Résistance française a été chargé par le général de Gaulle en 1943 d'unifier les mouvements clandestins au sein du Conseil National de la Résistance (CNR) ?",
+      "answerOptions": [
+        {
+          "text": "Jean Moulin",
+          "isCorrect": true,
+          "rationale": "Envoyé en France occupée, Jean Moulin accomplit la mission d'unifier la résistance intérieure française en fondant le CNR en 1943."
+        },
+        {
+          "text": "Philippe Pétain",
+          "isCorrect": false,
+          "rationale": "Le maréchal Pétain a dirigé le régime autoritaire et collaborationniste de Vichy."
+        },
+        {
+          "text": "Raymond Poincaré",
+          "isCorrect": false,
+          "rationale": "Raymond Poincaré exerçait la présidence de la République durant la Première Guerre mondiale."
+        },
+        {
+          "text": "Adolphe Thiers",
+          "isCorrect": false,
+          "rationale": "Adolphe Thiers a dirigé le gouvernement au début de la IIIème République en 1871."
+        }
+      ],
+      "hint": "Ancien préfet, son nom est aujourd'hui associé à l'unité de la Résistance et au Panthéon."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Quelle célèbre femme de lettres du XXe siècle est l'auteure de l'ouvrage « Le Deuxième Sexe », contenant la citation emblématique « On ne naît pas femme, on le devient » ?",
+      "answerOptions": [
+        {
+          "text": "Simone de Beauvoir",
+          "isCorrect": true,
+          "rationale": "Simone de Beauvoir est une figure majeure du féminisme dont les écrits ont marqué la défense de l'égalité et des droits des femmes."
+        },
+        {
+          "text": "George Sand",
+          "isCorrect": false,
+          "rationale": "George Sand est une romancière romantique du XIXe siècle, auteur notamment de *La Mare au Diable*."
+        },
+        {
+          "text": "Marguerite Yourcenar",
+          "isCorrect": false,
+          "rationale": "Marguerite Yourcenar est célèbre pour ses romans historiques comme *Mémoires d'Hadrien* et pour son élection à l'Académie française en 1980."
+        },
+        {
+          "text": "Annie Ernaux",
+          "isCorrect": false,
+          "rationale": "Annie Ernaux est une auteure française contemporaine récompensée par le prix Nobel de littérature."
+        }
+      ],
+      "hint": "Elle fut une philosophe et écrivaine existentialiste française emblématique du XXe siècle."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Depuis la promulgation de quelle loi majeure de 1795 soutenue par la ministre de la Santé de l'époque, l'Interruption Volontaire de Grossesse (IVG) est-elle dépénalisée en France ?",
+      "answerOptions": [
+        {
+          "text": "La loi Veil du 17 janvier 1975",
+          "isCorrect": true,
+          "rationale": "Présentée par Simone Veil sous la présidence de Valéry Giscard d'Estaing, la loi du 17 janvier 1975 garantit le droit d'avorter dans des conditions médicalisées."
+        },
+        {
+          "text": "La loi Taubira du 17 mai 2013",
+          "isCorrect": false,
+          "rationale": "La loi Taubira a ouvert le mariage et l'adoption aux couples de même sexe."
+        },
+        {
+          "text": "La loi Ferry du 28 mars 1882",
+          "isCorrect": false,
+          "rationale": "Les lois Jules Ferry définissent le cadre de l'école primaire gratuite, laïque et obligatoire."
+        },
+        {
+          "text": "La loi Badinter du 9 octobre 1981",
+          "isCorrect": false,
+          "rationale": "La loi Badinter concerne la suppression de la peine de mort."
+        }
+      ],
+      "hint": "Ce texte porte le nom de la ministre de la Santé qui a défendu cette avancée majeure devant l'Assemblée nationale."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Quelle métropole détient le statut de préfecture et chef-lieu de la région Auvergne-Rhône-Alpes ?",
+      "answerOptions": [
+        {
+          "text": "Lyon",
+          "isCorrect": true,
+          "rationale": "Lyon est le chef-lieu administratif de la région Auvergne-Rhône-Alpes et la troisième commune de France."
+        },
+        {
+          "text": "Grenoble",
+          "isCorrect": false,
+          "rationale": "Grenoble est la préfecture du département de l'Isère, mais pas le chef-lieu régional."
+        },
+        {
+          "text": "Clermont-Ferrand",
+          "isCorrect": false,
+          "rationale": "Clermont-Ferrand est la préfecture du Puy-de-Dôme et l'ancienne capitale de l'Auvergne."
+        },
+        {
+          "text": "Saint-Étienne",
+          "isCorrect": false,
+          "rationale": "Saint-Étienne est la préfecture du département de la Loire."
+        }
+      ],
+      "hint": "Cette grande ville traversée par le Rhône et la Saône est célèbre pour sa colline de Fourvière."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Quel recueil fondamental promulgué par Napoléon Bonaparte en 1804 sous le 1er Empire garantit l'égalité devant la loi et régit la propriété, les contrats et la vie familiale ?",
+      "answerOptions": [
+        {
+          "text": "Le Code civil",
+          "isCorrect": true,
+          "rationale": "Le Code civil de 1804 unifie le droit français en fixant des règles communes applicables à tous les citoyens sur l'ensemble du territoire."
+        },
+        {
+          "text": "La Déclaration des droits de l'homme et du citoyen",
+          "isCorrect": false,
+          "rationale": "La Déclaration des droits de l'homme et du citoyen a été rédigée au début de la Révolution française en 1789."
+        },
+        {
+          "text": "La Charte constitutionnelle",
+          "isCorrect": false,
+          "rationale": "La Charte constitutionnelle a été promulguée par Louis XVIII en 1814 lors de la Restauration."
+        },
+        {
+          "text": "Le Code du travail",
+          "isCorrect": false,
+          "rationale": "Le Code du travail est un ensemble législatif régissant les relations professionnelles élaboré progressivement ultérieurement."
+        }
+      ],
+      "hint": "Ce texte juridique unifié est souvent appelé le « Code Napoléon »."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Sous la IIIème République, quelle transformation essentielle du système éducatif a été instaurée par les lois portées par Jules Ferry en 1881 et 1882 ?",
+      "answerOptions": [
+        {
+          "text": "L'instauration de l'école publique gratuite, laïque et obligatoire",
+          "isCorrect": true,
+          "rationale": "Les lois Jules Ferry de 1881 (gratuité) et 1882 (laïcité et obligation d'instruction) établissent les fondements de l'école républicaine."
+        },
+        {
+          "text": "La création du baccalauréat et la fondation des premiers lycées",
+          "isCorrect": false,
+          "rationale": "Le baccalauréat et les lycées ont été créés au début du XIXe siècle sous le Consulat et le 1er Empire."
+        },
+        {
+          "text": "L'obligation du port de l'uniforme dans tous les établissements secondaires",
+          "isCorrect": false,
+          "rationale": "Les lois Jules Ferry ne portaient pas sur le port de l'uniforme mais sur l'accès et les principes de l'enseignement."
+        },
+        {
+          "text": "Le paiement d'un impôt spécifique par les parents pour financer l'instruction",
+          "isCorrect": false,
+          "rationale": "La réforme institue au contraire la gratuité totale de l'école primaire publique."
+        }
+      ],
+      "hint": "Ces réformes visaient à soustraire l'enseignement primaire à l'influence religieuse et à le rendre accessible à tous les enfants."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Des vacanciers se rendent en Normandie pour visiter une île rocheuse emblématique coiffée d'une abbaye gothique, célèbre pour le spectacle de ses fortes marées. Quel est ce site classé par l'UNESCO ?",
+      "answerOptions": [
+        {
+          "text": "Le Mont Saint-Michel",
+          "isCorrect": true,
+          "rationale": "Le Mont Saint-Michel et sa baie constituent un site naturel et historique majeur situé sur le littoral normand."
+        },
+        {
+          "text": "Le Fort Boyard",
+          "isCorrect": false,
+          "rationale": "Le Fort Boyard est un ouvrage militaire maritime situé sur la côte atlantique en Charente-Maritime."
+        },
+        {
+          "text": "La Citadelle de Bonifacio",
+          "isCorrect": false,
+          "rationale": "La citadelle de Bonifacio se trouve au sud de la Corse, au sommet de falaises surplombant la Méditerranée."
+        },
+        {
+          "text": "La Dune du Pilat",
+          "isCorrect": false,
+          "rationale": "La Dune du Pilat est une formation sableuse naturelle située dans le Sud-Ouest, en Gironde."
+        }
+      ],
+      "hint": "Ce monument historique se trouve à la frontière côtière entre la Normandie et la Bretagne."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Selon les données officielles du bilan démographique au 1er janvier 2025, quelle est la population totale estimée de la France (métropole et DROM inclus) ?",
+      "answerOptions": [
+        {
+          "text": "68,6 millions d'habitants",
+          "isCorrect": true,
+          "rationale": "La France compte environ 68,6 millions d'habitants au 1er janvier 2025 (dont 66,4 millions en métropole et 2,3 millions dans les DROM)."
+        },
+        {
+          "text": "55,2 millions d'habitants",
+          "isCorrect": false,
+          "rationale": "Ce nombre est nettement inférieur au bilan démographique actuel de la population française."
+        },
+        {
+          "text": "83,6 millions d'habitants",
+          "isCorrect": false,
+          "rationale": "Ce chiffre correspond à la population estimée de l'Allemagne, pays le plus peuplé de l'Union européenne."
+        },
+        {
+          "text": "78,1 millions d'habitants",
+          "isCorrect": false,
+          "rationale": "Ce montant surestime la population française recensée."
+        }
+      ],
+      "hint": "La France se classe ainsi au deuxième rang des pays les plus peuplés de l'Union européenne."
+    }
+  ]
+}

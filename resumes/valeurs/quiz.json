@@ -1,0 +1,329 @@
+{
+  "title": "French Republic Quiz",
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "question": "En quelle année la devise « Liberté, Égalité, Fraternité » a-t-elle été adoptée officiellement sous la IIe République ?",
+      "answerOptions": [
+        {
+          "text": "En 1848",
+          "isCorrect": true,
+          "rationale": "La devise trouve ses origines lors de la Révolution de 1789, mais c'est sous la IIe République en 1848 qu'elle est officiellement adoptée comme symbole républicain."
+        },
+        {
+          "text": "En 1789",
+          "isCorrect": false,
+          "rationale": "L'année 1789 marque la Révolution française et l'émergence des concepts de la devise, mais son officialisation formelle est intervenue plus tard."
+        },
+        {
+          "text": "En 1905",
+          "isCorrect": false,
+          "rationale": "L'année 1905 est associée à la loi de séparation des Églises et de l'État, et non à l'adoption de la devise nationale."
+        },
+        {
+          "text": "En 1958",
+          "isCorrect": false,
+          "rationale": "La Constitution de 1958 consacre à nouveau la devise républicaine, mais celle-ci était déjà officielle depuis le XIXe siècle."
+        }
+      ],
+      "hint": "Réfléchissez à la période de la IIe République au XIXe siècle."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Dans un hôpital public, un professionnel de santé refuse de prendre en charge un patient en raison de son origine ou de sa religion. Quelle est la règle applicable selon le droit français ?",
+      "answerOptions": [
+        {
+          "text": "Ce refus constitue une discrimination interdite par la loi et passible de sanctions.",
+          "isCorrect": true,
+          "rationale": "Le principe d'égalité devant les services publics interdit strictement de refuser un soin ou une prestation en fonction de l'origine, de la religion ou du handicap."
+        },
+        {
+          "text": "Ce refus est autorisé si le professionnel exprime une conviction personnelle.",
+          "isCorrect": false,
+          "rationale": "Les agents du service public sont tenus de délivrer les soins à tous les usagers sans faire prévaloir leurs opinions personnelles."
+        },
+        {
+          "text": "Ce refus est légal si le patient ne possède pas la nationalité française.",
+          "isCorrect": false,
+          "rationale": "L'accès aux services publics fondamentaux comme la santé est garanti à toute personne présente sur le territoire, indépendamment de sa nationalité."
+        },
+        {
+          "text": "Ce refus est toléré si l'établissement modifie son règlement intérieur.",
+          "isCorrect": false,
+          "rationale": "La loi supérieure interdit à tout service public de restreindre l'accès aux usagers sur des critères discriminatoires."
+        }
+      ],
+      "hint": "Pensez aux principes d'égalité de traitement et d'accès universel aux services publics."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Que symbolisait l'association des trois couleurs (bleu, blanc, rouge) lors de la création du drapeau tricolore français ?",
+      "answerOptions": [
+        {
+          "text": "L'alliance entre la ville de Paris (bleu et rouge) et le roi (blanc).",
+          "isCorrect": true,
+          "rationale": "Le bleu et le rouge étaient historiquement les couleurs de la ville de Paris, tandis que le blanc représentait la monarchie ; leur réunion symbolisait l'union de la Nation et du roi."
+        },
+        {
+          "text": "La représentation des trois valeurs de la devise : Liberté, Égalité et Fraternité.",
+          "isCorrect": false,
+          "rationale": "Chaque couleur du drapeau possède une origine historique liée à Paris et au roi, et non une correspondance terme à terme avec la devise."
+        },
+        {
+          "text": "La représentation des trois ordres de la société sous l'Ancien Régime.",
+          "isCorrect": false,
+          "rationale": "Le tiers état, le clergé et la noblesse ne sont pas représentés par les bandes de couleur du drapeau républicain."
+        },
+        {
+          "text": "L'union des territoires du nord, du centre et du sud de la France.",
+          "isCorrect": false,
+          "rationale": "Le drapeau tricolore n'a pas été conçu à partir d'un découpage géographique des régions françaises."
+        }
+      ],
+      "hint": "Rappelez-vous la combinaison entre la capitale révolutionnaire et la couleur traditionnelle du souverain."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Que dispose la loi du 9 décembre 1905 concernant le financement des cultes par la République ?",
+      "answerOptions": [
+        {
+          "text": "L'État ne salarie ni ne subventionne aucun culte.",
+          "isCorrect": true,
+          "rationale": "La loi de 1905 établit la séparation des Églises et de l'État, ce qui implique que la puissance publique ne verse plus de traitements ni de subventions aux organisations religieuses."
+        },
+        {
+          "text": "L'État salarie l'ensemble des ministres des cultes pratiqués en France.",
+          "isCorrect": false,
+          "rationale": "Avant 1905, certains cultes reconnus bénéficiaient de traitements publics, mais la loi de séparation a mis fin à ce régime."
+        },
+        {
+          "text": "L'État attribue des subventions en fonction du nombre de fidèles déclarés.",
+          "isCorrect": false,
+          "rationale": "Le principe de neutralité interdit à l'État de comptabiliser ou de financer les cultes selon leur importance numérique."
+        },
+        {
+          "text": "L'État finance la construction de tous les nouveaux lieux de culte.",
+          "isCorrect": false,
+          "rationale": "Les organisations religieuses doivent pourvoir elles-mêmes au financement de leurs édifices depuis la loi de 1905."
+        }
+      ],
+      "hint": "Pensez aux conséquences financières directes du principe de séparation entre les religions et l'État."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Une agente travaillant au guichet d'une mairie souhaite porter un signe religieux visible pendant ses heures de service. Que prévoient les règles de la laïcité ?",
+      "answerOptions": [
+        {
+          "text": "L'agente doit respecter une stricte neutralité et ne peut pas afficher ses convictions religieuses.",
+          "isCorrect": true,
+          "rationale": "Les personnels exerçant au sein d'un service public ont un devoir de neutralité stricte et ne doivent manifester aucune opinion religieuse ou politique dans leurs fonctions."
+        },
+        {
+          "text": "L'agente est libre de porter ce signe si les usagers du guichet sont d'accord.",
+          "isCorrect": false,
+          "rationale": "Le devoir de neutralité s'impose à l'agent public en toutes circonstances, sans dépendre de l'opinion des usagers présents."
+        },
+        {
+          "text": "L'agente peut afficher sa religion à condition d'exécuter ses tâches avec courtoisie.",
+          "isCorrect": false,
+          "rationale": "La courtoisie professionnelle ne dispense pas l'agent de respecter l'interdiction du port de signes religieux ostensibles."
+        },
+        {
+          "text": "L'agente est autorisée à manifester ses croyances uniquement les jours de fêtes religieuses.",
+          "isCorrect": false,
+          "rationale": "L'obligation de neutralité religieuse s'applique de manière continue durant tout le temps de travail des agents publics."
+        }
+      ],
+      "hint": "Distinguez les règles s'appliquant aux agents du service public de celles s'appliquant aux simples usagers."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "En quelle année La Marseillaise est-elle devenue définitivement l'hymne national officiel de la France ?",
+      "answerOptions": [
+        {
+          "text": "En 1879, durant la IIIe République.",
+          "isCorrect": true,
+          "rationale": "Composé pendant la Révolution, ce chant est devenu définitivement l'hymne national français sous la IIIe République en 1879."
+        },
+        {
+          "text": "En 1792, dès son écriture par Rouget de Lisle.",
+          "isCorrect": false,
+          "rationale": "En 1792, le chant s'intitulait « Chant de guerre pour l'armée du Rhin » et n'a été reconnu comme hymne définitif qu'au XIXe siècle."
+        },
+        {
+          "text": "En 1830, lors de son arrangement pour orchestre par Berlioz.",
+          "isCorrect": false,
+          "rationale": "L'adaptation par le compositeur Berlioz a contribué à la notoriété du chant, mais n'a pas constitué son adoption officielle."
+        },
+        {
+          "text": "En 1958, lors de l'adoption de la Constitution actuelle.",
+          "isCorrect": false,
+          "rationale": "La Constitution de 1958 confirme le statut d'hymne national, mais l'officialisation remontait déjà à la IIIe République."
+        }
+      ],
+      "hint": "Considérez la période d'enracinement des grands symboles républicains à la fin du XIXe siècle."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Lors d'une élection, un parti politique présente une liste de candidats qui ne respecte pas l'obligation de parité entre les femmes et les hommes. Quelle conséquence la loi prévoit-elle ?",
+      "answerOptions": [
+        {
+          "text": "Le parti politique s'expose à une pénalité financière sous forme d'amende.",
+          "isCorrect": true,
+          "rationale": "La loi sur la parité politique votée en 2000 contraint les partis à présenter autant d'hommes que de femmes sous peine de sanctions financières."
+        },
+        {
+          "text": "La liste des candidats est automatiquement supprimée du scrutin.",
+          "isCorrect": false,
+          "rationale": "La sanction prévue par le législateur pour encourager la parité repose sur des retenues financières et non sur la disqualification de la liste."
+        },
+        {
+          "text": "Les candidats hommes de la liste voient leurs voix divisées par deux.",
+          "isCorrect": false,
+          "rationale": "Le Code électoral garantit la valeur égale de chaque bulletin de vote déposé dans l'urne."
+        },
+        {
+          "text": "Aucune mesure n'est appliquée car la parité est un simple principe indicatif.",
+          "isCorrect": false,
+          "rationale": "Des règles légales contraignantes imposent le respect de la parité sous peine d'amendes financières."
+        }
+      ],
+      "hint": "Pensez au type de sanction appliquée aux partis politiques pour les inciter au respect de la parité."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Quelles sont les deux dates fondatrices commémorées chaque année lors de la fête nationale du 14 juillet ?",
+      "answerOptions": [
+        {
+          "text": "La prise de la Bastille (1789) et la Fête de la Fédération (1790).",
+          "isCorrect": true,
+          "rationale": "Instauré en 1880, le 14 juillet commémore la prise de la Bastille du 14 juillet 1789 et le rassemblement d'unité nationale du 14 juillet 1790."
+        },
+        {
+          "text": "L'adoption de la Déclaration des droits de l'homme (1789) et la loi de 1905.",
+          "isCorrect": false,
+          "rationale": "Ces événements majeurs de l'histoire républicaine ne sont pas la raison d'être de la date du 14 juillet."
+        },
+        {
+          "text": "L'abolition des privilèges (1789) et la proclamation de la Ière République (1792).",
+          "isCorrect": false,
+          "rationale": "L'abolition des privilèges s'est déroulée la nuit du 4 août 1789 et la République a été proclamée en septembre 1792."
+        },
+        {
+          "text": "La fin de la Première Guerre mondiale (1918) et la Libération de Paris (1944).",
+          "isCorrect": false,
+          "rationale": "L'armistice de 1918 est commémoré le 11 novembre et ne correspond pas au choix de la fête nationale opéré en 1880."
+        }
+      ],
+      "hint": "Cherchez deux événements survenus au début de la Révolution française à un an d'intervalle."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Dans un collège public, que précise la Charte de la laïcité à l'école concernant les enseignements et les croyances des élèves ?",
+      "answerOptions": [
+        {
+          "text": "Aucun élève ne peut invoquer une conviction religieuse pour contester un cours du programme.",
+          "isCorrect": true,
+          "rationale": "Les enseignements scolaires sont laïques, et la Charte interdit de refuser de suivre une partie du programme au nom de croyances personnelles."
+        },
+        {
+          "text": "Un élève peut se faire dispenser d'un cours s'il apporte un mot de ses parents.",
+          "isCorrect": false,
+          "rationale": "Le suivi de l'ensemble des enseignements obligatoires s'impose à tous les élèves sans dispense religieuse."
+        },
+        {
+          "text": "L'enseignant doit modifier le cours si un sujet heurte la foi d'un élève.",
+          "isCorrect": false,
+          "rationale": "Aucun sujet n'est exclu par principe des programmes scientifiques et pédagogiques établis par l'Éducation nationale."
+        },
+        {
+          "text": "Les élèves choisissent librement les matières qu'ils souhaitent étudier selon leurs principes.",
+          "isCorrect": false,
+          "rationale": "L'accès à une culture commune et partagée nécessite le respect de l'assiduité à tous les cours programmés."
+        }
+      ],
+      "hint": "Rappelez-vous le principe de l'autorité des programmes laïques face aux convictions individuelles."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Quelle est la conséquence pour une personne étrangère qui refuse de signer le contrat d'engagement à respecter les principes de la République lors d'une demande de titre de séjour ?",
+      "answerOptions": [
+        {
+          "text": "Le titre de séjour ne peut pas lui être délivré ni renouvelé.",
+          "isCorrect": true,
+          "rationale": "La signature et le respect du contrat d'engagement républicain constituent des conditions obligatoires pour l'obtention ou le renouvellement de tout titre de séjour."
+        },
+        {
+          "text": "La personne doit payer une taxe administrative supplémentaire.",
+          "isCorrect": false,
+          "rationale": "Le respect des principes républicains est un engagement juridique fondamental qui ne peut faire l'objet d'un règlement financier."
+        },
+        {
+          "text": "Le titre de séjour est accordé mais pour une durée réduite à trois mois.",
+          "isCorrect": false,
+          "rationale": "L'absence de signature du contrat empêche la délivrance du document de séjour, sans possibilité d'aménagement temporel."
+        },
+        {
+          "text": "La personne conserve son titre mais perd son droit de travailler en France.",
+          "isCorrect": false,
+          "rationale": "Le contrat conditionne directement l'accès au titre de séjour lui-même et à l'ensemble des droits associés."
+        }
+      ],
+      "hint": "Pensez au caractère strictement obligatoire de ce document pour l'intégration et le séjour en France."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "En France, un journal publie une caricature se moquant d'une religion. Comment cette publication est-elle considérée selon le droit français ?",
+      "answerOptions": [
+        {
+          "text": "Elle est autorisée au nom de la liberté d'expression, car le blasphème n'est pas un délit.",
+          "isCorrect": true,
+          "rationale": "La liberté d'expression protège le droit de critiquer ou de satiriser les religions et dogmes, le délit de blasphème n'existant pas dans le droit français."
+        },
+        {
+          "text": "Elle constitue un délit pénal passible d'une fermeture immédiate de l'imprimerie.",
+          "isCorrect": false,
+          "rationale": "Le droit français ne pénalise pas la critique des idées ou des doctrines religieuses."
+        },
+        {
+          "text": "Elle nécessite l'autorisation préalable des autorités de la religion concernée.",
+          "isCorrect": false,
+          "rationale": "Dans une République laïque, la liberté de la presse ne dépend pas de l'accord des institutions religieuses."
+        },
+        {
+          "text": "Elle est interdite si elle est publiée dans un espace ouvert au public.",
+          "isCorrect": false,
+          "rationale": "La liberté de la presse et d'expression s'exerce librement dans la sphère publique tant qu'elle ne constitue pas une incitation à la haine envers des personnes."
+        }
+      ],
+      "hint": "Faites la différence entre la critique d'une croyance ou religion et l'injure visant directement des personnes."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Quel symbole républicain non officiel est fréquemment présent sur les maillots des équipes nationales lors des compétitions sportives ?",
+      "answerOptions": [
+        {
+          "text": "Le coq.",
+          "isCorrect": true,
+          "rationale": "Le coq est un symbole populaire et traditionnel de la France qui figure sur les maillots sportifs et sur certains monuments."
+        },
+        {
+          "text": "Le bonnet phrygien.",
+          "isCorrect": false,
+          "rationale": "Le bonnet phrygien est l'attribut de Marianne incarnant la liberté, mais il n'est pas l'emblème porté sur les maillots sportifs."
+        },
+        {
+          "text": "Le faisceau de licteur.",
+          "isCorrect": false,
+          "rationale": "Le faisceau de licteur est un symbole étatique d'origine romaine présent sur des passeports et sceaux officiels."
+        },
+        {
+          "text": "La fleur de lys.",
+          "isCorrect": false,
+          "rationale": "La fleur de lys était l'emblème de la monarchie sous l'Ancien Régime et n'est pas un symbole républicain."
+        }
+      ],
+      "hint": "Pensez à l'animal historiquement associé à la représentation des sportifs français."
+    }
+  ]
+}

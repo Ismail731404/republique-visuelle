@@ -1,0 +1,311 @@
+{
+  "title": "French Civics Quiz",
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "question": "Parmi les textes constitutionnels français de la période révolutionnaire, l'un d'entre eux a été officiellement adopté par référendum mais n'a jamais été mis en application dans les faits. De quel texte s'agit-il ?",
+      "answerOptions": [
+        {
+          "text": "La Constitution de 1793 (an I)",
+          "isCorrect": true,
+          "rationale": "Bien qu'approuvée par référendum sous la Convention, son application a été suspendue dès octobre 1793 en raison de l'état de guerre jusqu'à l'établissement de la paix."
+        },
+        {
+          "text": "La Constitution de 1791",
+          "isCorrect": false,
+          "rationale": "Ce texte instaurant la monarchie constitutionnelle a bel et bien été appliqué jusqu'à la chute de la royauté le 10 août 1792."
+        },
+        {
+          "text": "La Constitution de l'an III (1795)",
+          "isCorrect": false,
+          "rationale": "Cette constitution a instauré le régine du Directoire avec son exécutif à cinq membres et deux chambres, restant en vigueur jusqu'au coup d'État de Bonaparte en 1799."
+        },
+        {
+          "text": "La Charte constitutionnelle de 1814",
+          "isCorrect": false,
+          "rationale": "Il s'agit d'un texte octroyé par le roi Louis XVIII sous la Première et la Seconde Restauration, qui a été appliqué et non soumis à un référendum populaire."
+        }
+      ],
+      "hint": "Considérez le texte rédigé sous le régime de la Convention nationale durant la période de la Terreur."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Un projet de loi vient d'être voté par le Parlement mais n'a pas encore été promulgué. Selon les règles de la Ve République, quelles autorités ou groupes d'élus disposent du droit de saisir le Conseil constitutionnel pour vérifier la conformité du texte avec la Constitution ?",
+      "answerOptions": [
+        {
+          "text": "Le Président de la République, le Premier ministre, les présidents des assemblées ou au moins 60 députés ou 60 sénateurs.",
+          "isCorrect": true,
+          "rationale": "Ces autorités institutionnelles et minorités parlementaires détiennent l'initiative exclusive de la saisine a priori du Conseil constitutionnel avant la promulgation de la loi."
+        },
+        {
+          "text": "Le Premier président de la Cour de cassation et le Vice-président du Conseil d'État agissant conjointement.",
+          "isCorrect": false,
+          "rationale": "Ces deux hauts magistrats interviennent uniquement dans la transmission des Questions prioritaires de constitutionnalité (QPC) pour des lois déjà promulguées."
+        },
+        {
+          "text": "Tout citoyen français ayant réuni une pétition d'au moins 100 000 signatures validée par le CESE.",
+          "isCorrect": false,
+          "rationale": "Le Conseil économique, social et environnemental peut être saisi par pétition citoyenne, mais il n'a pas le pouvoir d'invoquer un contrôle de constitutionnalité des lois."
+        },
+        {
+          "text": "Les conseillers régionaux issus d'au moins trois conseils régionaux distincts.",
+          "isCorrect": false,
+          "rationale": "Les conseils régionaux sont des collectivités territoriales locales qui n'ont aucune compétence pour saisir le juge constitutionnel national."
+        }
+      ],
+      "hint": "Pensez aux plus hautes figures de l'exécutif, du législatif, ainsi qu'au seuil minimal de parlementaires requis."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Si un justiciable souhaite contester une décision prise par une administration publique (par exemple un préfet ou un maire), vers quel ordre de juridiction et quelle plus haute instance doit-il se tourner en dernier ressort ?",
+      "answerOptions": [
+        {
+          "text": "L'ordre administratif, dont le sommet est le Conseil d'État.",
+          "isCorrect": true,
+          "rationale": "Le Conseil d'État constitue la juridiction suprême pour trancher en dernier ressort les litiges opposant les citoyens ou personnes morales aux administrations publiques."
+        },
+        {
+          "text": "L'ordre judiciaire, dont la plus haute instance est la Cour de cassation.",
+          "isCorrect": false,
+          "rationale": "La Cour de cassation traite exclusivement des affaires relevant du droit civil et pénal, et non des litiges de droit public administratif."
+        },
+        {
+          "text": "Le Tribunal des conflits.",
+          "isCorrect": false,
+          "rationale": "Cette juridiction spécifique intervient uniquement pour arbitrer les désaccords d'attribution de compétence entre l'ordre judiciaire et l'ordre administratif."
+        },
+        {
+          "text": "Le Conseil supérieur de la magistrature.",
+          "isCorrect": false,
+          "rationale": "Cet organe garantit l'indépendance de la justice et intervient dans la discipline/nomination des magistrats, sans juger les affaires des citoyens."
+        }
+      ],
+      "hint": "Distinguez l'ordre judiciaire (privé/pénal) de l'ordre spécialisé dans les affaires publiques et créé sous le Consulat en 1799."
+    },
+    {
+      "type": "multiple_select",
+      "question": "Parmi les événements et réformes suivants, lesquels ont été adoptés spécifiquement durant la IIe République (1848-1852) ou sous le Gouvernement provisoire de la République française (1844-1946) ?",
+      "answerOptions": [
+        {
+          "text": "L'abolition définitive de l'esclavage décrétée grâce à Victor Schœlcher en 1848.",
+          "isCorrect": true,
+          "rationale": "Le décret d'abolition de l'esclavage a été signé le 27 avril 1848 sous l'impulsion du gouvernement provisoire de la IIe République."
+        },
+        {
+          "text": "L'ordonnance du 21 avril 1944 accordant le droit de vote aux femmes.",
+          "isCorrect": true,
+          "rationale": "Le droit de vote et d'éligibilité des femmes a été instauré sous le GPRF avant d'être exercé pour la première fois en 1945."
+        },
+        {
+          "text": "La création de la Sécurité sociale en 1945.",
+          "isCorrect": true,
+          "rationale": "La fondation de la Sécurité sociale constitue une avancée majeure promulguée à la Libération sous le Gouvernement provisoire."
+        },
+        {
+          "text": "L'abaissement de l'âge de la majorité civique de 21 ans à 18 ans en 1974.",
+          "isCorrect": false,
+          "rationale": "Cette mesure modifiant l'âge de la majorité a été votée sous la Ve République le 5 juillet 1974."
+        }
+      ],
+      "hint": "Sélectionnez les avancées historiques promulguées soit au milieu du XIXe siècle (1848), soit dans le contexte immédiat de la fin de la Seconde Guerre mondiale (1944-1945).",
+      "hasAllOfTheAbove": false,
+      "hasNoneOfTheAbove": false
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Depuis l'entrée en vigueur de la réforme territoriale du 1er janvier 2016 (loi de 2015), combien la France compte-t-elle au total de régions administratives sur l'ensemble de son territoire métropolitain et d'outre-mer ?",
+      "answerOptions": [
+        {
+          "text": "18 régions (13 métropolitaines et 5 d'outre-mer)",
+          "isCorrect": true,
+          "rationale": "La réforme a réduit le nombre de régions métropolitaines de 22 à 13, lesquelles s'ajoutent aux 5 régions d'outre-mer pour former un total de 18."
+        },
+        {
+          "text": "22 régions (17 métropolitaines et 5 d'outre-mer)",
+          "isCorrect": false,
+          "rationale": "Le chiffre de 22 représentait l'ancien nombre de régions en métropole avant la fusion du 1er janvier 2016."
+        },
+        {
+          "text": "13 régions (13 métropolitaines uniquement, l'outre-mer ayant un statut distinct)",
+          "isCorrect": false,
+          "rationale": "Bien qu'il y ait 13 régions en métropole, les 5 collectivités d'outre-mer concernées (Guadeloupe, Martinique, Guyane, La Réunion, Mayotte) sont également des régions à part entière."
+        },
+        {
+          "text": "15 régions (10 métropolitaines et 5 d'outre-mer)",
+          "isCorrect": false,
+          "rationale": "Ce décompte sous-estime le nombre réel de régions métropolitaines subsistant après les regroupements régionaux de 2016."
+        }
+      ],
+      "hint": "Additionnez le nombre restreint de régions métropolitaines issues des fusions régionales de 2016 avec les 5 territoires ultra-marins ayant ce statut."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Lors du processus d'élaboration d'une loi, si une désaccord persiste entre l'Assemblée nationale et le Sénat après plusieurs lectures (la navette parlementaire), de quelle manière la Constitution de la Ve République permet-elle de trancher la décision ?",
+      "answerOptions": [
+        {
+          "text": "L'Assemblée nationale peut donner le dernier mot si le Gouvernement le lui demande.",
+          "isCorrect": true,
+          "rationale": "En raison de son élection au suffrage universel direct, l'Assemblée nationale prévaut sur le Sénat en cas de désaccord final à la demande du Gouvernement."
+        },
+        {
+          "text": "Le Président du Sénat et le Président de l'Assemblée nationale tranchent conjointement à huis clos.",
+          "isCorrect": false,
+          "rationale": "Le texte ne peut pas être arbitré par une décision privée de leurs deux présidents, mais nécessite une procédure législative publique."
+        },
+        {
+          "text": "Le Conseil constitutionnel rédige une version de compromis que les deux chambres doivent accepter.",
+          "isCorrect": false,
+          "rationale": "Le Conseil constitutionnel ne rédige pas les lois et n'intervient pas dans le travail d'écriture parlementaire."
+        },
+        {
+          "text": "Le projet de loi est automatiquement rejeté et ne peut pas faire l'objet d'un nouveau vote avant 3 ans.",
+          "isCorrect": false,
+          "rationale": "La Constitution évite le blocage institutionnel en octroyant la priorité décisionnelle à la chambre basse élue au suffrage direct."
+        }
+      ],
+      "hint": "Réfléchissez à la chambre parlementaire qui bénéficie de la légitimité démocratique directe du peuple."
+    },
+    {
+      "type": "fill_in_the_blank",
+      "question": "Consacré par le référendum du 24 septembre 2000 et appliqué dès 2002, le terme ___ désigne le mandat présidentiel de 5 ans en France, venu remplacer le septennat.",
+      "bestAnswer": "quinquennat",
+      "acceptableAnswers": [
+        "le quinquennat",
+        "Quinquennat"
+      ],
+      "rationale": "Le terme « quinquennat » désigne spécifiquement la période de mandat de cinq ans attribuée au Président de la République suite à la réforme constitutionnelle de 2000.",
+      "hint": "Ce mot dérivé du latin indique une durée fixée à cinq années."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "De quelle manière l'histoire politique et le droit constitutionnel républicain qualifient-ils le Régime de Vichy (1940–1944) dirigé par le maréchal Pétain ?",
+      "answerOptions": [
+        {
+          "text": "Un régime d'exception autoritaire non reconnu comme légitime, la République étant réputée n'avoir jamais cessé d'exister.",
+          "isCorrect": true,
+          "rationale": "À la Libération, le Gouvernement provisoire a posé le principe que les actes du Régime de Vichy étaient nuls et non avenus, la République n'ayant juridiquement jamais été interrompue."
+        },
+        {
+          "text": "La IVe République par intérim, dont les lois sont restées pleinement valides après la Libération.",
+          "isCorrect": false,
+          "rationale": "La IVe République n'a débuté qu'en 1946 avec une nouvelle Constitution, succédant au Gouvernement provisoire et non au régime de Vichy."
+        },
+        {
+          "text": "Une monarchie constitutionnelle transitoire reconnue par les textes de la IIIe République.",
+          "isCorrect": false,
+          "rationale": "Le Régime de Vichy (« État français ») était une dictature autoritaire de collaboration ayant aboli les institutions républicaines et la devise nationale, sans rétablir de roi."
+        },
+        {
+          "text": "Une simple collectivité locale temporaire sans prérogatives d'État.",
+          "isCorrect": false,
+          "rationale": "Vichy a exercé le pouvoir central de manière autoritaire sur le territoire, bien qu'il ait été déclaré illégitime à la fin de la guerre."
+        }
+      ],
+      "hint": "Pensez au statut de légitimité accordé par le Général de Gaulle et le GPRF aux actes constitutionnels de 1940 à la Libération."
+    },
+    {
+      "type": "short_answer",
+      "question": "En quoi la loi du 9 décembre 1905 pose-t-elle le principe fondamental de la laïcité dans les institutions publiques françaises ?",
+      "grading": {
+        "modelAnswer": "La loi du 9 décembre 1905 instaure la séparation des Églises et de l'État. Elle garantit la liberté de conscience et le libre exercice des cultes, tout en affirmant la neutralité de l'État qui ne reconnaît, ne salarie ni ne subventionne aucun culte.",
+        "rationale": "Cette loi équilibre la neutralité absolue de la puissance publique en matière religieuse avec la protection de la liberté individuelle de croyance ou de non-croyance.",
+        "requiredAttributes": [
+          "Mentionner la séparation des Églises et de l'État ou la neutralité religieuse de la puissance publique (l'État ne reconnaît ni ne subventionne aucun culte).",
+          "Mentionner la garantie de la liberté de conscience ou du libre exercice des cultes."
+        ],
+        "errors": {
+          "misconceptions": [
+            "Affirmer que la loi de 1905 interdit la pratique religieuse dans la sphère privée ou supprime toutes les religions."
+          ],
+          "bluffs": [
+            "Se borner à dire que c'est une fête nationale ou une loi scolaire sans expliquer la séparation des Églises et de l'État."
+          ]
+        }
+      },
+      "hint": "Combinez la neutralité de la puissance publique avec la garantie de liberté offerte à chaque citoyen."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Dans le cadre du déroulement officiel de l'examen civique en France, quelles sont les contraintes de format, de temps et de résultat minimal requises ?",
+      "answerOptions": [
+        {
+          "text": "40 questions (QCM), 45 minutes maximum, avec un score minimal requis de 32/40 (soit 80 %).",
+          "isCorrect": true,
+          "rationale": "Le format réglementaire de l'examen civique fixe la durée à 45 minutes pour 40 questions à choix multiples, exigeant 80 % de bonnes réponses pour la réussite."
+        },
+        {
+          "text": "50 questions écrites, 60 minutes maximum, avec un score minimal requis de 25/50 (soit 50 %).",
+          "isCorrect": false,
+          "rationale": "Il ne s'agit pas de 50 questions rédigées avec un seuil de 50 %, mais d'un QCM de 40 questions exigeant 80 % de réussite."
+        },
+        {
+          "text": "30 questions (QCM), 30 minutes maximum, avec un score minimal requis de 30/30 (soit 100 %).",
+          "isCorrect": false,
+          "rationale": "L'examen civique comporte 40 questions et tolère jusqu'à 8 erreurs au maximum (32/40 requis)."
+        },
+        {
+          "text": "Un entretien oral de 45 minutes portant sur les 5 thématiques sans questionnaire écrit.",
+          "isCorrect": false,
+          "rationale": "L'examen civique évalué par ces chiffres clés prend la forme d'un QCM écrit et non d'un entretien oral."
+        }
+      ],
+      "hint": "Rappelez-vous des chiffres clés issus du guide officiel concernant le nombre de QCM, la durée limite et le pourcentage de réussite exigé."
+    },
+    {
+      "type": "multiple_select",
+      "question": "Parmi les institutions et autorités indépendantes suivantes de la Ve République, lesquelles ne rendent pas de jugements juridictionnels mais exercent un rôle de conseil, de consultation ou de protection des droits ?",
+      "answerOptions": [
+        {
+          "text": "Le Défenseur des droits, qui protège gratuitement les citoyens face aux dysfonctionnements administratifs et aux discriminations.",
+          "isCorrect": true,
+          "rationale": "Inscrit à l'article 71-1 de la Constitution depuis 2008, il s'agit d'une autorité indépendante chargée d'aider les citoyens en dehors de la voie judiciaire tranchant des litiges."
+        },
+        {
+          "text": "Le Conseil économique, social et environnemental (CESE), qui représente la société civile et donne des avis au Gouvernement et au Parlement.",
+          "isCorrect": true,
+          "rationale": "Le CESE est une assemblée consultative qui émet des avis pour éclairer la décision publique sans voter de lois ni rendre de jugements."
+        },
+        {
+          "text": "Le Conseil supérieur de la magistrature (CSM), qui veille à l'indépendance des juges et donne des avis sur les nominations de magistrats.",
+          "isCorrect": true,
+          "rationale": "Le CSM est l'organe constitutionnel de garantie et de discipline du corps judiciaire sans juger lui-même le contentieux civil ou pénal des citoyens."
+        },
+        {
+          "text": "La Cour de cassation, lorsqu'elle statue sur le respect de la loi dans les affaires civiles ou pénales.",
+          "isCorrect": false,
+          "rationale": "La Cour de cassation est la juridiction suprême de l'ordre judiciaire qui rend des arrêtés juridictionnels."
+        }
+      ],
+      "hint": "Distinguez les organes qui rendent des décisions de justice impératives de ceux qui émettent des avis, veillent à l'indépendance ou assistent le citoyen sans juger le fond d'un litige.",
+      "hasAllOfTheAbove": false,
+      "hasNoneOfTheAbove": false
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Quelle est l'origine historique de la composition chromatique du drapeau tricolore français, officiellement adopté sous la Ire République en 1794 ?",
+      "answerOptions": [
+        {
+          "text": "La combinaison du blanc, couleur traditionnelle de la royauté, avec le bleu et le rouge, couleurs de la ville de Paris.",
+          "isCorrect": true,
+          "rationale": "Le symbole associe la couleur royale (blanc) aux couleurs municipales parisiennes (bleu et rouge) portées lors de la Révolution française."
+        },
+        {
+          "text": "La représentation symbolique des trois ordres réuni aux États généraux de 1789.",
+          "isCorrect": false,
+          "rationale": "Les trois ordres de l'Ancien Régime (clergé, noblesse, tiers état) n'ont pas déterminé la création du drapeau tricolore."
+        },
+        {
+          "text": "L'association des couleurs des trois plus grandes régions françaises lors du pacte de la Fédération de 1790.",
+          "isCorrect": false,
+          "rationale": "Le drapeau rassemble le blanc monarchique et les couleurs de Paris, et non celles de provinces ou régions."
+        },
+        {
+          "text": "Un choix décoratif sans portée historique créé sous le Second Empire par Napoléon III.",
+          "isCorrect": false,
+          "rationale": "Le drapeau tricolore a été adopté sous la Révolution française le 15 février 1794 (27 pluviôse an II) et non au XIXe siècle sous Napoléon III."
+        }
+      ],
+      "hint": "Associez le symbole de la monarchie aux deux couleurs associées à la capitale française pendant les événements de 1789."
+    }
+  ]
+}

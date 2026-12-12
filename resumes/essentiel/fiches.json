@@ -1,0 +1,1085 @@
+{
+  "title": "Civic Exam Flashcards",
+  "cards": [
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Combien de questions comporte l'épreuve du QCM de l'examen civique ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "40 questions"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle est la durée maximale accordée pour l'examen civique ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "45 minutes"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel est le score minimum requis pour réussir l'examen civique ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "32/40 (soit 80 % de bonnes réponses)"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelles sont les 5 thématiques officielles de l'examen civique ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "1. Principes et valeurs de la République\n2. Droits et devoirs\n3. Système institutionnel et politique\n4. Histoire, géographie et culture\n5. Vivre dans la société française"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Depuis la réforme territoriale de 2016, combien la France compte-t-elle de régions au total (métropole et outre-mer) ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "18 régions au total (13 métropolitaines et 5 d'outre-mer)"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel est le chef-lieu de la région Hauts-de-France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Lille"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "De la fusion de quelles anciennes régions la région Grand Est est-elle issue ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "L'Alsace, la Champagne-Ardenne et la Lorraine"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel est le chef-lieu de la région Nouvelle-Aquitaine ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Bordeaux"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelles sont les 5 régions d'outre-mer françaises et leurs chefs-lieux ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "• Guadeloupe : Basse-Terre\n• Martinique : Fort-de-France\n• Guyane : Cayenne\n• La Réunion : Saint-Denis\n• Mayotte : Mamoudzou"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Comment la société de l'Ancien Régime était-elle divisée avant 1789 ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "En trois ordres : le clergé, la noblesse et le tiers état."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle est la particularité de la Constitution de 1793 (an I) ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Elle a été adoptée par référendum sous la Convention, mais n'a JAMAIS été appliquée."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Sous quel régime politique le Code civil a-t-il été créé en 1804 ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le Consulat (sous Napoléon Bonaparte)"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "En quoi la Charte constitutionnelle de 1814 diffère-t-elle d'une Constitution classique ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "C'est une charte octroyée unilatéralement par le roi (Louis XVIII), et non votée par le peuple ou une assemblée."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel changement de titre royal intervient sous la Monarchie de Juillet (1830-1848) ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Louis-Philippe Ier devient « roi des Français » et non plus « roi de France »."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle République a instauré le suffrage universel masculin et l'abolition définitive de l'esclavage en 1848 ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "La IIe République"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel régime politique a duré 70 ans, constituant la plus longue République de l'histoire de France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "La IIIe République (1870–1940)"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Pourquoi le régime de Vichy (1940-1944) n'a-t-il pas été reconnu comme légitime après la Libération ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "C'était un régime autoritaire de collaboration ayant supprimé la République ; juridiquement, la République est réputée n'avoir jamais cessé d'exister."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle est la forme du texte fondamental de la IIIe République ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Il ne s'agissait pas d'une Constitution unique, mais des trois lois constitutionnelles de 1875."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle fut la principale caractéristique de la IVe République qui contribua à sa chute en 1958 ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Son instabilité gouvernementale due à un régime strictement parlementaire, accentuée par la guerre d'Algérie."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle est la date d'adoption de la Constitution de la Ve République actuellement en vigueur ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le 4 octobre 1958 (approuvée par référendum le 28 septembre 1958)"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel événement historique majeur est associé à la date du 14 juillet 1789 ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "La prise de la Bastille, symbole de la fin de l'arbitraire royal."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quand la Déclaration des droits de l'homme et du citoyen (DDHC) a-t-elle été adoptée ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le 26 août 1789"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Grâce aux démarches de quelle personnalité l'abolition de l'esclavage a-t-elle été décrétée le 27 avril 1848 ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Victor Schœlcher"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Que prévoyaient les lois Jules Ferry promulguées en 1881 et 1882 ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "L'instauration de l'école primaire gratuite (1881), puis obligatoire et laïque (1882)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle est la date de la loi de séparation des Églises et de l'État ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le 9 décembre 1905"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Par quel acte juridique et à quelle date le droit de vote a-t-il été accordé aux femmes en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Par une ordonnance le 21 avril 1944 (premier vote aux municipales de 1945)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Depuis quelle année le Président de la République est-il élu au suffrage universel direct ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Depuis le référendum du 28 octobre 1962."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "En quelle année la majorité civile et électorale a-t-elle été abaissée de 21 à 18 ans ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "1974 (le 5 juillet 1974)"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qui est le garde des Sceaux ayant porté la loi d'abolition de la peine de mort le 9 octobre 1981 ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Robert Badinter"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle est l'institution créée par Napoléon Ier en 1807 pour vérifier l'usage de l'argent public ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "La Cour des comptes"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Où réside et siège officiellement le Président de la République française ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Au Palais de l'Élysée (Paris 8e)"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Combien de mandats consécutifs le Président de la République peut-il exercer au maximum ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Deux mandats consécutifs (quinquennat)"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel est le rôle constitutionnel principal du Premier ministre selon l'article 21 ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Diriger l'action du Gouvernement et assurer l'exécution des lois."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Où sont situés les bureaux du Premier ministre ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "À l'Hôtel de Matignon (Paris 7e)"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Par quel moyen l'Assemblée nationale peut-elle renverser le Gouvernement ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "En votant une motion de censure."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelles sont les deux chambres qui composent le Parlement français ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "L'Assemblée nationale (chambre basse) et le Sénat (chambre haute)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Combien de députés siègent à l'Assemblée nationale et où se réunissent-ils ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "577 députés, réunissant au Palais Bourbon (Paris 7e)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Comment les sénateurs sont-ils élus et pour quelle durée d'exercice ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Ils sont élus au suffrage universel INDIRECT par des « grands électeurs » pour un mandat de 6 ans."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "En cas de désaccord persistant entre l'Assemblée nationale et le Sénat sur un projet de loi, quelle chambre a le dernier mot ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "L'Assemblée nationale"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle chambre du Parlement ne peut JAMAIS être dissoute par le Président de la République ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le Sénat"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle est la plus haute juridiction de l'ordre administratif en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le Conseil d'État"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Sous quel régime et en quelle année le Conseil d'État a-t-il été créé ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "En 1799, sous le Consulat (par Napoléon Bonaparte)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel est le rôle exact de la Cour de cassation lors de l'examen d'un litige judiciaire ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Elle ne rejuge pas les faits, mais contrôle si la règle de droit a été correctement appliquée."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel est le rôle du Tribunal des conflits ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Déterminer quelle juridiction (judiciaire ou administrative) est compétente en cas de doute ou de conflit."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Combien de membres composent le Conseil constitutionnel et quelle est la durée de leur mandat ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "9 membres nommés pour un mandat de 9 ans non renouvelable."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Comment sont désignés les 9 membres du Conseil constitutionnel ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "3 sont nommés par le Président de la République, 3 par le président de l'Assemblée nationale, et 3 par le président du Sénat."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qu'est-ce que la QPC (Question prioritaire de constitutionnalité) entrée en vigueur en 2010 ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "C'est un droit permettant à tout justiciable de soutenir au cours d'un procès qu'une disposition légale porte atteinte aux droits et libertés garantis par la Constitution."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle institution a pour mission garantissant l'indépendance de l'autorité judiciaire et intervenant dans la nomination des magistrats ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le Conseil supérieur de la magistrature (CSM)"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle assemblée consultative réunit 175 conseillers issus de la société civile (syndicats, associations, entreprises) au Palais d'Iéna ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le CESE (Conseil économique, social et environnemental)"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelles sont les caractéristiques du mandat du Défenseur des droits ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Il est nommé par le Président de la République pour un mandat de 6 ans non renouvelable et peut être saisi gratuitement par tout citoyen."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "En quelle année les départements ont-ils été créés en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "En 1790 (par l'Assemblée nationale constituante)"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelles compétences scolaires clés sont partagées entre communes, départements et régions ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "• Communes : écoles maternelles et primaires\n• Départements : collèges\n• Régions : lycées"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Que représentent les couleurs du drapeau tricolore français ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le bleu et le rouge représentent les couleurs de la ville de Paris, et le blanc représente la royauté."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel coiffure symbolique Marianne porte-t-elle sur les bustes et timbres officiels ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le bonnet phrygien (symbole de la liberté)"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qui a écrit « La Marseillaise » en 1792 et sous quel titre originel ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Rouget de Lisle, sous le titre « Chant de guerre pour l'armée du Rhin »."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Dans quelles Constitutions la devise « Liberté, Égalité, Fraternité » figure-t-elle explicitement ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Dans la Constitution de 1848 (IIe République) et dans celle de 1958 (Ve République)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quels sont les trois principes fondamentaux définissant la laïcité républicaine en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "La neutralité de l'État envers toutes les religions, la liberté de conscience, et la liberté de culte."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Selon l'article 3 de la Constitution, à qui appartient la souveraineté nationale ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Au peuple, qui l'exerce par ses représentants et par la voie du référendum."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel texte fondamental établit pour la première fois que sans séparation des pouvoirs, une société n'a point de Constitution ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "L'article 16 de la Déclaration des droits de l'homme et du citoyen (DDHC) de 1789."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "En quelle année l'abolition de la peine de mort a-t-elle été inscrite dans la Constitution française ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "En 2007 (article 66-1), après avoir été votée en 1981."
+          }
+        ]
+      }
+    }
+  ]
+}

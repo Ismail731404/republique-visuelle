@@ -1,0 +1,977 @@
+{
+  "title": "French Flashcards",
+  "cards": [
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Où faut-il déclarer la naissance d'un enfant en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "À la mairie du lieu de naissance."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Dans quel délai la déclaration de naissance doit-elle être effectuée après l'accouchement ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Dans les 5 jours qui suivent la naissance."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle action le locataire d'un logement peut-il réaliser sans l'autorisation du propriétaire ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "L'entretien courant du logement et les petites réparations locatives."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel type de mariage est le seul reconnu légalement en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le mariage civil."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle est la règle concernant le stationnement sur une place réservée aux personnes handicapées ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Il est strictement interdit aux personnes ne possédant pas l'autorisation ou la carte réservée."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Si un appareil ou un équipement du logement subit des dégradations ou une panne importante, à qui incombe la réparation majeure ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Au propriétaire (bailleur), qui doit assurer les réparations majeures et le maintien en état du logement."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Dans quel cas est-il obligatoire de déclarer son enfant au service d'état civil ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Pour toute naissance survenue sur le territoire français."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quand faut-il déclarer un changement d'adresse auprès des services publics après un déménagement ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le plus rapidement possible, dans un délai maximum de 3 mois."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel numéro d'urgence permet d'appeler la police ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le 17."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel numéro d'urgence permet de joindre le SAMU pour une urgence médicale ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le 15."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel est le numéro d'urgence européen accessible pour tout type d'urgence ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le 112."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel organisme est responsable de faire valoir le droit au compte en cas de refus d'ouverture d'un compte bancaire ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "La Banque de France."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qui peut demander le divorce de personnes mariées ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "L'un des époux ou les deux époux d'un commun accord."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Auprès de quel organisme faut-il demander le remboursement des frais de santé en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "La Caisse primaire d'Assurance maladie (CPAM)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Où peut-on se rendre pour obtenir des conseils sur la contraception et la santé sexuelle ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Dans les centres de santé sexuelle."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qu'est-ce que le secret médical dans le domaine de la santé ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "L'obligation légale pour les professionnels de santé de garder confidentielles toutes les informations concernant le patient."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "À quoi sert la carte Vitale ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Elle atteste des droits à l'Assurance maladie et permet la télétransmission pour un remboursement rapide des soins."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "À quoi sert une mutuelle santé (couverture complémentaire) ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Elle complète la prise en charge financière des soins et médicaments non remboursés à 100 % par la Sécurité sociale."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qu'est-ce que le tiers payant ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Un dispositif dispensant le patient d'avancer les frais pris en charge par l'Assurance maladie."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "L'inscription à l'Assurance maladie pour toute personne résidant en France de manière stable et régulière est-elle facultative ou obligatoire ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Elle est obligatoire."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "L'interruption volontaire de grossesse (IVG) est-elle légale en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Oui, l'avortement est légal et pris en charge."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle est la situation juridique du travail non déclaré (travail dissimulé) en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Il est strictement interdit par la loi et passible de sanctions pénales et financières."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qu'est-ce que le SMIC en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le Salaire Minimum Interprofessionnel de Croissance, correspondant au salaire horaire minimum légal."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle est la première démarche recommandable pour une personne à la recherche d'un emploi en situation régulière ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "S'inscrire auprès de France Travail."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle est la durée légale du travail à temps complet par semaine en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "35 heures par semaine."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Une personne étrangère en situation régulière peut-elle créer son entreprise en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Oui, il n'est pas nécessaire d'avoir la nationalité française pour créer une entreprise."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Une femme a-t-elle le droit de créer une entreprise en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Oui, les femmes ont les mêmes droits que les hommes pour créer et gérer une entreprise."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quels sont les principaux textes fixant les règles du droit du travail en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le Code du travail, les conventions collectives et le règlement intérieur de l'entreprise."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quels litiges sont traités par le Conseil de prud'hommes ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Les conflits individuels entre un salarié et son employeur liés au contrat de travail (licenciement, salaires, etc.)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qui a le droit de adhérer ou créer un syndicat professionnel en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Chaque salarié bénéficie de la liberté syndicale."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Est-il possible de licencier une salariée en raison de sa grossesse ou de son congé maternité ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Non, c'est une discrimination strictement interdite par la loi."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Auprès de quelle institution administrative les parents doivent-ils inscrire leurs enfants à l'école publique ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "À la mairie de leur commune de résidence."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "En cas de séparation ou de divorce, qui exerce l'autorité parentale ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Les deux parents continuent d'exercer conjointement l'autorité parentale."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "De quel âge à quel âge l'instruction des enfants est-elle obligatoire en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "De 3 ans à 16 ans."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelles sanctions risquent des parents qui ne respectent pas l'obligation d'instruction de leur enfant ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Une amende et une peine de prison."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qu'est-ce que l'autorité parentale ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "L'ensemble des droits et devoirs des parents envers leur enfant mineur pour protéger sa santé, sa sécurité, sa moralité et son éducation."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "À quel âge commence l'instruction obligatoire pour les enfants résidant en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "À l'âge de 3 ans."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Jusqu'à quel âge l'instruction est-elle obligatoire ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Jusqu'à 16 ans."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Comment s'appelle l'établissement scolaire que les élèves intègrent directement après l'école élémentaire ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le collège."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Comment les parents d'élèves peuvent-ils s'impliquer dans la vie de l'école ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "En rejoignant une association de parents d'élèves ou en se présentant aux élections de représentants de parents d'élèves."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel dispositif d'enseignement est prévu pour les enfants arrivants qui ne parlent pas français (allophones) ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Des cours adaptés d'apprentissage intensif du français (unités UPE2A)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Comment sont accueillis les enfants en situation de handicap dans le système scolaire français ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Ils sont scolarisés avec les autres enfants et peuvent bénéficier d'aménagements spécifiques."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Est-il permis aux parents d'infliger des punitions physiques à leurs enfants ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Non, toute violence physique ou psychologique est strictement interdite."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "À quoi sert le dispositif OEPRE mis en place dans le cadre scolaire ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "À proposer des ateliers gratuits aux parents étrangers pour apprendre le français, les valeurs de la République et le fonctionnement de l'école."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel est le numéro d'urgence à composer pour signaler une situation d'enfance en danger ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le 119."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quels sont les deux contrats de travail à durée indéterminée et déterminée les plus fréquents en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le CDI (Contrat à durée indéterminée) et le CDD (Contrat à durée déterminée)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Combien de jours ouvrables de congés payés un salarié acquiert-il par mois de travail effectif ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "2,5 jours ouvrables par mois de travail."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel est le rôle de l'Inspection du travail ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Contrôler l'application du droit du travail et informer employeurs et salariés sur leurs droits et obligations."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qu'est-ce que le parcours de soins coordonnés en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le fait de consulter d'abord son médecin traitant, qui oriente ensuite si nécessaire vers des médecins spécialistes."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle est la fonction principale d'un médecin traitant ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Assurer le suivi médical régulier du patient, centraliser son dossier médical et coordonner son parcours de soins."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qu'est-ce que la Complémentaire Santé Solidaire (C2S) ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Une aide prenant en charge les dépenses de santé des personnes aux ressources modestes sans avance de frais."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle démarche administrative est obligatoire chaque année entre avril et mai pour toute personne majeure résidant en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "La déclaration de revenus (déclaration d'impôts)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle assurance est obligatoire pour couvrir les dommages causés involontairement à autrui dans la vie quotidienne ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "L'assurance responsabilité civile."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Au moins combien de mois avant la fin de validité de son titre de séjour faut-il demander son renouvellement en préfecture ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Au moins 3 mois avant l'échéance du titre."
+          }
+        ]
+      }
+    }
+  ]
+}

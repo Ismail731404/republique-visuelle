@@ -1,0 +1,266 @@
+{
+ "laicite": {
+  "img": "images/ia/laicite.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "navette": {
+  "img": "images/ia/navette.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "discrimination-embauche": {
+  "img": "images/ia/discrimination-embauche.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "devise-trois": {
+  "img": "images/ia/devise-trois.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "quatorze-juillet": {
+  "img": "images/ia/quatorze-juillet.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "neutralite": {
+  "img": "images/ia/neutralite.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "liberte-limite": {
+  "img": "images/ia/liberte-limite.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "trois-pouvoirs": {
+  "img": "images/ia/trois-pouvoirs.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "voter": {
+  "img": "images/ia/voter.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "collectivites": {
+  "img": "images/ia/collectivites.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "libre-circulation": {
+  "img": "images/ia/libre-circulation.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "choix-conjoint": {
+  "img": "images/ia/choix-conjoint.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "infractions": {
+  "img": "images/ia/infractions.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "temoin": {
+  "img": "images/ia/temoin.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "etat-civil": {
+  "img": "images/ia/etat-civil.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "logement": {
+  "img": "images/ia/logement.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "parcours-soins": {
+  "img": "images/ia/parcours-soins.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "cdi-cdd": {
+  "img": "images/ia/cdi-cdd.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "autorite-parentale": {
+  "img": "images/ia/autorite-parentale.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-1": {
+  "img": "images/ia/situation-1.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-2": {
+  "img": "images/ia/situation-2.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-3": {
+  "img": "images/ia/situation-3.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-4": {
+  "img": "images/ia/situation-4.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-5": {
+  "img": "images/ia/situation-5.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-6": {
+  "img": "images/ia/situation-6.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-7": {
+  "img": "images/ia/situation-7.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-8": {
+  "img": "images/ia/situation-8.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-9": {
+  "img": "images/ia/situation-9.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-10": {
+  "img": "images/ia/situation-10.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-11": {
+  "img": "images/ia/situation-11.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-12": {
+  "img": "images/ia/situation-12.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-13": {
+  "img": "images/ia/situation-13.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-40": {
+  "img": "images/ia/situation-40.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-41": {
+  "img": "images/ia/situation-41.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-42": {
+  "img": "images/ia/situation-42.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-43": {
+  "img": "images/ia/situation-43.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-44": {
+  "img": "images/ia/situation-44.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-45": {
+  "img": "images/ia/situation-45.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-46": {
+  "img": "images/ia/situation-46.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-47": {
+  "img": "images/ia/situation-47.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-48": {
+  "img": "images/ia/situation-48.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-49": {
+  "img": "images/ia/situation-49.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-50": {
+  "img": "images/ia/situation-50.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ },
+ "situation-51": {
+  "img": "images/ia/situation-51.jpg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "medium",
+  "date": "2026-12-07"
+ }
+}

@@ -1,0 +1,2186 @@
+{
+ "218f8ec550ea": {
+  "element": "demarches",
+  "type": "numeros",
+  "libelle": "15",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "3d5f80b19e40": {
+  "element": "demarches",
+  "type": "numeros",
+  "libelle": "17",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "1ab8e44fe61b": {
+  "element": "demarches",
+  "type": "numeros",
+  "libelle": "112",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "034d9a85951a": {
+  "element": "demarches",
+  "type": "numeros",
+  "libelle": "18",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "30c886c7b266": {
+  "element": "demarches",
+  "type": "numeros",
+  "libelle": "114",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "839c2a8f3e8b": {
+  "element": "demarches",
+  "type": "numeros",
+  "libelle": "196",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "a1cd24164e23": {
+  "element": "demarches",
+  "type": "numeros",
+  "libelle": "115",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "0990262868b7": {
+  "element": "demarches",
+  "type": "numeros",
+  "libelle": "119",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "e93d9342b28a": {
+  "element": "demarches",
+  "type": "numeros",
+  "libelle": "3919",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "6d9df3b3d231": {
+  "element": "demarches",
+  "type": "parcours",
+  "libelle": "Naissance",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "fec51f939395": {
+  "element": "demarches",
+  "type": "numeros",
+  "libelle": "3114",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "65802fed66f0": {
+  "element": "demarches",
+  "type": "parcours",
+  "libelle": "Mariage",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "89fd8600f253": {
+  "element": "demarches",
+  "type": "parcours",
+  "libelle": "Décès",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "9b4b896e5a34": {
+  "element": "demarches",
+  "type": "comparaison",
+  "libelle": "Le propriétaire",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "679f3d378c8e": {
+  "element": "demarches",
+  "type": "comparaison",
+  "libelle": "Le locataire",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "0415d40c2aff": {
+  "element": "demarches",
+  "type": "cartes",
+  "libelle": "Banque|Chacun peut ouvrir un compte",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "cbdf9787d3c7": {
+  "element": "demarches",
+  "type": "cartes",
+  "libelle": "Impôts|Déclarer ses revenus **chaque année** (avril-mai), même si on n'a rien gagné (« 0 € »)",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "94d67cdd19cb": {
+  "element": "demarches",
+  "type": "cartes",
+  "libelle": "Adresse|Changement d'adresse dans les 3 mois",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "311d1f8d2dcc": {
+  "element": "demarches",
+  "type": "cartes",
+  "libelle": "Permis|Dès 17 ans ; permis étranger valable 1 an",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "2e1379f09609": {
+  "element": "demarches",
+  "type": "cartes",
+  "libelle": "Assurance|Responsabilité civile obligatoire",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "4f6a44517b2b": {
+  "element": "demarches",
+  "type": "cartes",
+  "libelle": "Titre de séjour|Renouveler au moins **3 mois avant** la fin",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "6e42ec80a738": {
+  "element": "droits-fondamentaux",
+  "type": "frise",
+  "libelle": "1789|DDHC",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "86bab458845c": {
+  "element": "droits-fondamentaux",
+  "type": "carte-mentale",
+  "libelle": "2. Droits économiques et sociaux (Préambule de 1946)",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "a86a1913ab4c": {
+  "element": "droits-fondamentaux",
+  "type": "carte-mentale",
+  "libelle": "3. Droits de 3e génération (« droits pour »)",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "fbc68eba65d9": {
+  "element": "droits-fondamentaux",
+  "type": "carte-mentale",
+  "libelle": "1. Droits de la personne (« droits de »)",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "47af0c4e74e5": {
+  "element": "droits-fondamentaux",
+  "type": "frise",
+  "libelle": "1804|Code civil",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "33eb563558b3": {
+  "element": "droits-fondamentaux",
+  "type": "frise",
+  "libelle": "1946|Préambule",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "ebe6f387342a": {
+  "element": "droits-fondamentaux",
+  "type": "frise",
+  "libelle": "1958|Constitution",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "acc3e7a86f5e": {
+  "element": "droits-fondamentaux",
+  "type": "frise",
+  "libelle": "1959|CEDH",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "f832931c37ac": {
+  "element": "droits-fondamentaux",
+  "type": "frise",
+  "libelle": "2000|Charte UE",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "a14578353acb": {
+  "element": "droits-fondamentaux",
+  "type": "frise",
+  "libelle": "2004|Charte de l'environnement",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "e99dde647526": {
+  "element": "droits-fondamentaux",
+  "type": "carte-mentale",
+  "libelle": "Constitution de 1958",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "7c71feff108f": {
+  "element": "droits-fondamentaux",
+  "type": "carte-mentale",
+  "libelle": "DDHC de 1789",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "48046f6c19a4": {
+  "element": "droits-fondamentaux",
+  "type": "carte-mentale",
+  "libelle": "Préambule de 1946",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "256d68f17e29": {
+  "element": "droits-fondamentaux",
+  "type": "carte-mentale",
+  "libelle": "Charte de l'environnement de 2004",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "0f5a2db45bda": {
+  "element": "droits-fondamentaux",
+  "type": "cartes",
+  "libelle": "Art. 1|« Les hommes naissent et demeurent libres et égaux en droits »",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "89f09c4e8e3b": {
+  "element": "droits-fondamentaux",
+  "type": "cartes",
+  "libelle": "Art. 2|Liberté, propriété, sûreté, résistance à l'oppression",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "3c0ba1e4b4e6": {
+  "element": "droits-fondamentaux",
+  "type": "cartes",
+  "libelle": "Art. 4|« La liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui »",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "3cb0f0c8b65f": {
+  "element": "droits-fondamentaux",
+  "type": "cartes",
+  "libelle": "Art. 6|La loi est l'expression de la volonté générale",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "3dca59134bf4": {
+  "element": "droits-fondamentaux",
+  "type": "cartes",
+  "libelle": "Art. 9|Présomption d'innocence",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "88ef21b4e329": {
+  "element": "droits-fondamentaux",
+  "type": "cartes",
+  "libelle": "Art. 10-11|Liberté d'opinion (même religieuse) et d'expression",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "9ef6de608e48": {
+  "element": "droits-fondamentaux",
+  "type": "cartes",
+  "libelle": "Art. 13|Contribution commune (l'impôt) selon ses moyens",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "fa4d2fd22872": {
+  "element": "droits-fondamentaux",
+  "type": "cartes",
+  "libelle": "Art. 16|Sans garantie des droits ni séparation des pouvoirs, « point de Constitution »",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "e46c759b369d": {
+  "element": "droits-fondamentaux",
+  "type": "comparaison",
+  "libelle": "Disposer de son corps",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "9763ff8b4391": {
+  "element": "droits-fondamentaux",
+  "type": "parcours",
+  "libelle": "Police ou gendarmerie",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "d5e59ca22f69": {
+  "element": "droits-fondamentaux",
+  "type": "parcours",
+  "libelle": "Défenseur des droits",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "b258147482b2": {
+  "element": "droits-fondamentaux",
+  "type": "comparaison",
+  "libelle": "Libertés dans le couple",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "a788174f124c": {
+  "element": "droits-fondamentaux",
+  "type": "parcours",
+  "libelle": "Maisons de justice et du droit",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "99d079cc35d0": {
+  "element": "droits-fondamentaux",
+  "type": "parcours",
+  "libelle": "Conciliateur ou médiateur",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "9f129e6b8f38": {
+  "element": "droits-fondamentaux",
+  "type": "parcours",
+  "libelle": "Avocat",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "5cc11b75bb4e": {
+  "element": "devoirs",
+  "type": "echelle",
+  "libelle": "la moins grave",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "df5a31caa435": {
+  "element": "devoirs",
+  "type": "echelle",
+  "libelle": "intermédiaire",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "2a7e625286ec": {
+  "element": "devoirs",
+  "type": "echelle",
+  "libelle": "la plus grave",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "448bb177c3d5": {
+  "element": "devoirs",
+  "type": "carte-mentale",
+  "libelle": "La liberté des autres",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "9363ca68252c": {
+  "element": "devoirs",
+  "type": "carte-mentale",
+  "libelle": "L'intérêt général",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "5e0a10cc5cca": {
+  "element": "devoirs",
+  "type": "carte-mentale",
+  "libelle": "L'ordre public",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "8ddce086d2b5": {
+  "element": "devoirs",
+  "type": "carte-mentale",
+  "libelle": "La dignité humaine",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "595ceda7a9d1": {
+  "element": "devoirs",
+  "type": "comparaison",
+  "libelle": "En plus, le citoyen français",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "9ab774fe98df": {
+  "element": "devoirs",
+  "type": "comparaison",
+  "libelle": "Toute personne qui vit en France",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "c99a1061c13c": {
+  "element": "devoirs",
+  "type": "cartes",
+  "libelle": "18 ans|Majorité civile",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "c2d229d78536": {
+  "element": "devoirs",
+  "type": "cartes",
+  "libelle": "15 ans|Majorité numérique",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "f6f41ee5902e": {
+  "element": "devoirs",
+  "type": "cartes",
+  "libelle": "1 seul|Mariage à la fois",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "0587287cec97": {
+  "element": "devoirs",
+  "type": "cartes",
+  "libelle": "+ de 23 ans|Juré d'assises",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "72f0ad775220": {
+  "element": "devoirs",
+  "type": "cartes",
+  "libelle": "Fumer|Interdit dans les lieux publics fermés",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "e16a889ce0d2": {
+  "element": "devoirs",
+  "type": "cartes",
+  "libelle": "Psychologiques|Insultes, menaces, confisquer les papiers d'identité",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "3126f2c727e4": {
+  "element": "devoirs",
+  "type": "cartes",
+  "libelle": "Économiques|Contrôler tout l'argent de son partenaire",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "5e70cbd978f5": {
+  "element": "devoirs",
+  "type": "cartes",
+  "libelle": "Physiques|Gifle, coup, pousser, tirer les cheveux",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "236fc1031452": {
+  "element": "devoirs",
+  "type": "cartes",
+  "libelle": "Sexuelles|Harcèlement, agression, viol (crime), **même dans le couple** ; sans consentement = violence",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "c7c9a06abecf": {
+  "element": "devoirs",
+  "type": "cartes",
+  "libelle": "Sur les enfants|Fessées et gifles interdites ; harcèlement scolaire = délit",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "c2c298e8d504": {
+  "element": "devoirs",
+  "type": "cartes",
+  "libelle": "Mutilations|Excision interdite, **même commise à l'étranger**",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "f9a1be2e9fa3": {
+  "element": "devoirs",
+  "type": "cartes",
+  "libelle": "Traite|Exploitation interdite ; **l'achat d'actes sexuels est interdit**",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "d2e8132b4561": {
+  "element": "devoirs",
+  "type": "parcours",
+  "libelle": "Se protéger",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "2196d88fde31": {
+  "element": "devoirs",
+  "type": "parcours",
+  "libelle": "Écouter la victime",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "4a8109ce8f23": {
+  "element": "devoirs",
+  "type": "parcours",
+  "libelle": "Alerter",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "2490a1442391": {
+  "element": "devoirs",
+  "type": "parcours",
+  "libelle": "Orienter",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "e928892aae98": {
+  "element": "devoirs",
+  "type": "parcours",
+  "libelle": "Témoigner",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "0c1b9b9a9e67": {
+  "element": "sante",
+  "type": "parcours",
+  "libelle": "Médecin traitant",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "57797ea62f73": {
+  "element": "sante",
+  "type": "parcours",
+  "libelle": "Spécialiste",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "71fbd215f0e2": {
+  "element": "sante",
+  "type": "parcours",
+  "libelle": "Pharmacie",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "3ac10a2217f5": {
+  "element": "sante",
+  "type": "parcours",
+  "libelle": "Hôpital",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "1f1c9d7250d3": {
+  "element": "sante",
+  "type": "parcours",
+  "libelle": "2. Je reçois ma carte Vitale",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "ee2255cfa2dd": {
+  "element": "sante",
+  "type": "parcours",
+  "libelle": "3. Le médecin télétransmet",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "67bb04f154de": {
+  "element": "sante",
+  "type": "parcours",
+  "libelle": "1. Je m'inscris à l'Assurance maladie (obligatoire)",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "e1f11227ec4d": {
+  "element": "sante",
+  "type": "parcours",
+  "libelle": "4. La mutuelle complète",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "8dd05e19c9c7": {
+  "element": "sante",
+  "type": "cartes",
+  "libelle": "Secret médical|Confidentialité",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "90422c664ea7": {
+  "element": "sante",
+  "type": "cartes",
+  "libelle": "Tiers payant|Ne pas avancer la part remboursée",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "4c7cb0ad9654": {
+  "element": "sante",
+  "type": "cartes",
+  "libelle": "Consentement|Libre et éclairé",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "7b20cbc7bf72": {
+  "element": "sante",
+  "type": "cartes",
+  "libelle": "15 jours|Accident médical",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "1a0370fdf567": {
+  "element": "sante",
+  "type": "numeros",
+  "libelle": "114",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "db29826cbcbb": {
+  "element": "sante",
+  "type": "cartes",
+  "libelle": "Laïcité|À l'hôpital",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "d8842463d941": {
+  "element": "sante",
+  "type": "numeros",
+  "libelle": "15",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "31a500993bd7": {
+  "element": "sante",
+  "type": "numeros",
+  "libelle": "3624",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "bd583bac5bd0": {
+  "element": "sante",
+  "type": "numeros",
+  "libelle": "32 37",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "ce760b2e3f27": {
+  "element": "sante",
+  "type": "comparaison",
+  "libelle": "Contraception et IVG",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "7251188a3e2b": {
+  "element": "sante",
+  "type": "comparaison",
+  "libelle": "Maternité",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "cdd0d80ec189": {
+  "element": "emploi",
+  "type": "parcours",
+  "libelle": "S'inscrire à France Travail",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "25db8baf521c": {
+  "element": "emploi",
+  "type": "parcours",
+  "libelle": "Se faire aider",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "112181bb18a5": {
+  "element": "emploi",
+  "type": "parcours",
+  "libelle": "Candidater",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "6d1caffab11d": {
+  "element": "emploi",
+  "type": "parcours",
+  "libelle": "Signer un contrat",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "696a140d879c": {
+  "element": "emploi",
+  "type": "comparaison",
+  "libelle": "CDI (durée indéterminée)",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "30b7d5c86fe7": {
+  "element": "emploi",
+  "type": "barres",
+  "libelle": "Durée légale",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "f092235a4cd0": {
+  "element": "emploi",
+  "type": "comparaison",
+  "libelle": "CDD (durée déterminée)",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "1e08dc5d8769": {
+  "element": "emploi",
+  "type": "barres",
+  "libelle": "Maximum",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "f7c6af4bd38c": {
+  "element": "emploi",
+  "type": "cartes",
+  "libelle": "35 h|Durée légale par semaine",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "4bce9ba8141a": {
+  "element": "emploi",
+  "type": "cartes",
+  "libelle": "SMIC|Salaire minimum",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "ed2515e4b325": {
+  "element": "emploi",
+  "type": "cartes",
+  "libelle": "10 h / 48 h|Maximum par jour / par semaine",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "7f50193a9bea": {
+  "element": "emploi",
+  "type": "cartes",
+  "libelle": "2,5 jours|Congés payés par mois travaillé",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "dc581622ffa0": {
+  "element": "emploi",
+  "type": "cartes",
+  "libelle": "16 ans|Âge pour travailler",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "5c85a04c78fe": {
+  "element": "emploi",
+  "type": "carte-mentale",
+  "libelle": "Se syndiquer",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "b3e597c8853b": {
+  "element": "emploi",
+  "type": "cartes",
+  "libelle": "28 jours|Congé de paternité et de naissance",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "a5f03c19d108": {
+  "element": "emploi",
+  "type": "carte-mentale",
+  "libelle": "Ne pas être discriminé",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "ceec9fc326f1": {
+  "element": "emploi",
+  "type": "carte-mentale",
+  "libelle": "Conflit avec l'employeur",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "4b63c68e5de8": {
+  "element": "parentalite",
+  "type": "ages",
+  "libelle": "Garde",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "f03ed2e88117": {
+  "element": "emploi",
+  "type": "carte-mentale",
+  "libelle": "Faire respecter la loi",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "011315b9c39c": {
+  "element": "parentalite",
+  "type": "ages",
+  "libelle": "Maternelle",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "162ea31e4c5d": {
+  "element": "parentalite",
+  "type": "ages",
+  "libelle": "Élémentaire",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "56b48b1f563b": {
+  "element": "parentalite",
+  "type": "carte-mentale",
+  "libelle": "Les deux parents",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "e14ba4c1ad2b": {
+  "element": "parentalite",
+  "type": "ages",
+  "libelle": "Collège",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "5253177e1bfe": {
+  "element": "parentalite",
+  "type": "ages",
+  "libelle": "Lycée",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "6b1103605336": {
+  "element": "parentalite",
+  "type": "carte-mentale",
+  "libelle": "Protéger",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "d6b281c31ccd": {
+  "element": "parentalite",
+  "type": "carte-mentale",
+  "libelle": "Fin",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "679749d7b9a2": {
+  "element": "parentalite",
+  "type": "carte-mentale",
+  "libelle": "Éduquer",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "9f5946054f9d": {
+  "element": "parentalite",
+  "type": "cartes",
+  "libelle": "Mairie|Inscrire à l'école publique",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "1ac664884d0d": {
+  "element": "parentalite",
+  "type": "cartes",
+  "libelle": "Livret|Suivre les résultats",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "c8e8a2d7aa6c": {
+  "element": "parentalite",
+  "type": "cartes",
+  "libelle": "Élections|Représentants des parents",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "ba88bedc8f3f": {
+  "element": "parentalite",
+  "type": "cartes",
+  "libelle": "UPE2A|Enfants allophones",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "09e22426e441": {
+  "element": "parentalite",
+  "type": "cartes",
+  "libelle": "OEPRE|Ateliers pour parents étrangers",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "7a7bd6e1b862": {
+  "element": "parentalite",
+  "type": "cartes",
+  "libelle": "Identité|Avoir un nom, vivre en famille",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "591f56e4fa9b": {
+  "element": "parentalite",
+  "type": "cartes",
+  "libelle": "Absence|Motifs acceptés",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "6a5849fcb9bb": {
+  "element": "parentalite",
+  "type": "cartes",
+  "libelle": "Santé|Être soigné, bien nourri",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "6b71e9387131": {
+  "element": "parentalite",
+  "type": "cartes",
+  "libelle": "École|Éducation et loisirs",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "b6e368ac6b16": {
+  "element": "parentalite",
+  "type": "cartes",
+  "libelle": "Protection|Contre les violences et l'exploitation",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "bad7d12aa1a9": {
+  "element": "parentalite",
+  "type": "cartes",
+  "libelle": "Parole|S'exprimer, être entendu",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "bcbff1e4ad38": {
+  "element": "parentalite",
+  "type": "cartes",
+  "libelle": "Handicap|Vivre avec et comme les autres",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "121aca4de1a9": {
+  "element": "devise",
+  "type": "carte-mentale",
+  "libelle": "Fraternité",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "d87b5838ce54": {
+  "element": "devise",
+  "type": "carte-mentale",
+  "libelle": "Liberté",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "741e63257c73": {
+  "element": "devise",
+  "type": "carte-mentale",
+  "libelle": "Égalité",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "15e68e6fd099": {
+  "element": "devise",
+  "type": "frise",
+  "libelle": "1789|Révolution",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "568423604688": {
+  "element": "devise",
+  "type": "frise",
+  "libelle": "IIIe Rép.|1870-1940",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "368d01705d37": {
+  "element": "devise",
+  "type": "frise",
+  "libelle": "1848|IIe République",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "02921d64edef": {
+  "element": "devise",
+  "type": "frise",
+  "libelle": "1958|Ve République",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "b67a04bc0649": {
+  "element": "devise",
+  "type": "cartes",
+  "libelle": "Frontons|Mairies, écoles, tribunaux",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "888fbefab8dc": {
+  "element": "devise",
+  "type": "cartes",
+  "libelle": "Monnaie|Certaines pièces et timbres",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "2b32a42685b9": {
+  "element": "devise",
+  "type": "cartes",
+  "libelle": "Papiers|Carte d'identité, documents officiels",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "020758c88291": {
+  "element": "devise",
+  "type": "cartes",
+  "libelle": "Constitution|Texte de 1958",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "0713e0eeaad9": {
+  "element": "devise",
+  "type": "cartes",
+  "libelle": "Racisme|À cause de l'origine",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "868fb96f2a23": {
+  "element": "devise",
+  "type": "cartes",
+  "libelle": "Antisémitisme|Haine ou préjugés contre les **Juifs**",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "3d316b82de7b": {
+  "element": "devise",
+  "type": "cartes",
+  "libelle": "Anti-LGBT+|À cause de l'orientation sexuelle",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "076159479d88": {
+  "element": "devise",
+  "type": "cartes",
+  "libelle": "Sexisme|À cause du sexe : salaire plus bas, moqueries",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "0a38fa484a1f": {
+  "element": "devise",
+  "type": "cartes",
+  "libelle": "Religion|À cause de sa religion",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "4c5d42492717": {
+  "element": "devise",
+  "type": "cartes",
+  "libelle": "Directe ou indirecte|Refus explicite, ou règle qui désavantage en pratique",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "d92d398a0832": {
+  "element": "symboles",
+  "type": "cartes",
+  "libelle": "🎵 Marseillaise|L'hymne national",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "48eff06fde2c": {
+  "element": "symboles",
+  "type": "cartes",
+  "libelle": "🇫🇷 Drapeau|Bleu, blanc, rouge",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "270e89c4b924": {
+  "element": "symboles",
+  "type": "cartes",
+  "libelle": "👩 Marianne|Figure de la République",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "b519a555df82": {
+  "element": "symboles",
+  "type": "cartes",
+  "libelle": "🎆 14 juillet|Fête nationale",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "6a71dcca571d": {
+  "element": "symboles",
+  "type": "cartes",
+  "libelle": "🐓 Coq|Symbole **non officiel**",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "6e747deacefb": {
+  "element": "symboles",
+  "type": "cartes",
+  "libelle": "✊ Devise|Liberté, Égalité, Fraternité",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "97f9cca95e68": {
+  "element": "symboles",
+  "type": "frise",
+  "libelle": "1789|Prise de la Bastille",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "e687b6f0a661": {
+  "element": "symboles",
+  "type": "frise",
+  "libelle": "1790|Fête de la Fédération",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "a25244504f16": {
+  "element": "symboles",
+  "type": "frise",
+  "libelle": "1792|Marseillaise composée",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "70b2dd9d5ca5": {
+  "element": "symboles",
+  "type": "frise",
+  "libelle": "1795|Chant national",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "4786c8d3c8a2": {
+  "element": "symboles",
+  "type": "frise",
+  "libelle": "1794|Drapeau officiel",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "15ceaaffd14a": {
+  "element": "symboles",
+  "type": "frise",
+  "libelle": "1830|Drapeau tricolore définitif",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "355f451bf468": {
+  "element": "symboles",
+  "type": "frise",
+  "libelle": "1879|Hymne national",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "aadb82dba9b6": {
+  "element": "symboles",
+  "type": "carte-mentale",
+  "libelle": "14 juillet 1789",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "60e72c7c7b2e": {
+  "element": "symboles",
+  "type": "frise",
+  "libelle": "1880|Le 14 juillet devient fête nationale",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "b84f29609ff6": {
+  "element": "symboles",
+  "type": "carte-mentale",
+  "libelle": "14 juillet 1790",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "a538123330ec": {
+  "element": "laicite",
+  "type": "carte-mentale",
+  "libelle": "Liberté de conscience",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "32dba755048a": {
+  "element": "laicite",
+  "type": "carte-mentale",
+  "libelle": "Séparation",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "66ce6d4d976f": {
+  "element": "laicite",
+  "type": "carte-mentale",
+  "libelle": "Neutralité",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "6974f41f6245": {
+  "element": "laicite",
+  "type": "carte-mentale",
+  "libelle": "Égalité",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "df97057fd6f3": {
+  "element": "laicite",
+  "type": "frise",
+  "libelle": "1789|DDHC",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "c77561a4885c": {
+  "element": "laicite",
+  "type": "frise",
+  "libelle": "1801|Concordat",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "f1d9a08c6d7a": {
+  "element": "laicite",
+  "type": "frise",
+  "libelle": "1905|Séparation des Églises et de l'État",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "2ef7ddcac8e2": {
+  "element": "laicite",
+  "type": "frise",
+  "libelle": "1882|École laïque",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "c26fe1c021f4": {
+  "element": "laicite",
+  "type": "frise",
+  "libelle": "2021|Loi confortant la laïcité",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "fabeee4f1cab": {
+  "element": "laicite",
+  "type": "frise",
+  "libelle": "2010|Visage caché interdit",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "25793703fffe": {
+  "element": "laicite",
+  "type": "comparaison",
+  "libelle": "Les agents publics (doivent être neutres)",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "05c9b0cb4a63": {
+  "element": "laicite",
+  "type": "comparaison",
+  "libelle": "Les usagers (sont libres)",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "f4b7c10013ee": {
+  "element": "laicite",
+  "type": "frise",
+  "libelle": "2004|Signes religieux à l'école",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "6c25e64cffd1": {
+  "element": "laicite",
+  "type": "cartes",
+  "libelle": "Rue|Libre de montrer sa religion",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "98bca88a4163": {
+  "element": "laicite",
+  "type": "cartes",
+  "libelle": "Entreprise privée|Le salarié peut porter un signe",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "882dd4427285": {
+  "element": "laicite",
+  "type": "cartes",
+  "libelle": "École publique|Neutre",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "1a72529daf8a": {
+  "element": "libertes",
+  "type": "carte-mentale",
+  "libelle": "Liberté d'expression",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "50d050a9754d": {
+  "element": "libertes",
+  "type": "carte-mentale",
+  "libelle": "Liberté d'association",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "7b66088652df": {
+  "element": "laicite",
+  "type": "cartes",
+  "libelle": "Hôpital public|Personnel neutre",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "d3c48befb43f": {
+  "element": "libertes",
+  "type": "carte-mentale",
+  "libelle": "Engagement",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "5362321c2106": {
+  "element": "libertes",
+  "type": "frise",
+  "libelle": "1539|Le français remplace le latin",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "3a34e2770934": {
+  "element": "libertes",
+  "type": "frise",
+  "libelle": "1992|Dans la Constitution",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "7e3d652875ac": {
+  "element": "libertes",
+  "type": "cartes",
+  "libelle": "1 seule|Langue officielle",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "b31726ff4c58": {
+  "element": "libertes",
+  "type": "cartes",
+  "libelle": "Régionales|Breton, corse, alsacien, basque, créole",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "f9fdf8b63195": {
+  "element": "libertes",
+  "type": "cartes",
+  "libelle": "1|Liberté personnelle",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "85f299a5c6a5": {
+  "element": "libertes",
+  "type": "cartes",
+  "libelle": "Emprunts|Banque (italien), week-end (anglais), chiffre (arabe)",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "154f527f28d7": {
+  "element": "libertes",
+  "type": "cartes",
+  "libelle": "2|Liberté d'expression et de conscience",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "92bfa46fb89b": {
+  "element": "libertes",
+  "type": "cartes",
+  "libelle": "4|Dignité de la personne",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "92845a02bd19": {
+  "element": "libertes",
+  "type": "cartes",
+  "libelle": "3|Égalité femmes-hommes",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "7195deeb40c1": {
+  "element": "libertes",
+  "type": "cartes",
+  "libelle": "5|La devise",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "338290724d32": {
+  "element": "libertes",
+  "type": "cartes",
+  "libelle": "6|Les symboles de la République",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "6705c96da205": {
+  "element": "libertes",
+  "type": "cartes",
+  "libelle": "7|Les frontières nationales",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "0995580e91fd": {
+  "element": "libertes",
+  "type": "cartes",
+  "libelle": "8|La laïcité",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "9b99696144bd": {
+  "element": "etat-de-droit",
+  "type": "cartes",
+  "libelle": "Législatif|Fait la loi",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "13d73ceb8852": {
+  "element": "etat-de-droit",
+  "type": "cartes",
+  "libelle": "Exécutif|Applique la loi",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "db8f97d7677a": {
+  "element": "etat-de-droit",
+  "type": "cartes",
+  "libelle": "Judiciaire|Juge",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "58aa844a97d8": {
+  "element": "etat-de-droit",
+  "type": "carte-mentale",
+  "libelle": "Les principes",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "8288d8e5f2b5": {
+  "element": "etat-de-droit",
+  "type": "carte-mentale",
+  "libelle": "En plus",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "044ac2c970b7": {
+  "element": "etat-de-droit",
+  "type": "comparaison",
+  "libelle": "Justice judiciaire → Cour de cassation",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "ac180cb2101f": {
+  "element": "etat-de-droit",
+  "type": "comparaison",
+  "libelle": "Justice administrative → Conseil d'État",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "9b8e1291c883": {
+  "element": "etat-de-droit",
+  "type": "pyramide",
+  "libelle": "Cassation",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "36f806227859": {
+  "element": "etat-de-droit",
+  "type": "pyramide",
+  "libelle": "Appel",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "8b084163e71c": {
+  "element": "etat-de-droit",
+  "type": "pyramide",
+  "libelle": "Première instance",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "03ba55f3a790": {
+  "element": "etat-de-droit",
+  "type": "parcours",
+  "libelle": "Initiative",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "e696c76b8e15": {
+  "element": "etat-de-droit",
+  "type": "parcours",
+  "libelle": "Commission puis séance",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "2d05c5750741": {
+  "element": "etat-de-droit",
+  "type": "parcours",
+  "libelle": "Navette parlementaire",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "22b46f7c3d50": {
+  "element": "etat-de-droit",
+  "type": "parcours",
+  "libelle": "Contrôle",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "a587f1ad54c8": {
+  "element": "etat-de-droit",
+  "type": "parcours",
+  "libelle": "Promulgation",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "0053b5643b34": {
+  "element": "vote",
+  "type": "cartes",
+  "libelle": "🇫🇷|Être de nationalité française",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "09e82303de20": {
+  "element": "vote",
+  "type": "cartes",
+  "libelle": "18 ans|Être majeur",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "ec880c6784ec": {
+  "element": "vote",
+  "type": "cartes",
+  "libelle": "Droits|Avoir ses droits civiques et politiques",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "d08ae73ee7b6": {
+  "element": "vote",
+  "type": "cartes",
+  "libelle": "Liste|Être inscrit sur les listes électorales",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "b601ae82c27b": {
+  "element": "vote",
+  "type": "barres",
+  "libelle": "Présidentielle",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "6c7d9c24070e": {
+  "element": "vote",
+  "type": "barres",
+  "libelle": "Européennes",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "756d70879ec6": {
+  "element": "vote",
+  "type": "barres",
+  "libelle": "Législatives",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "7bbd24f869fa": {
+  "element": "vote",
+  "type": "barres",
+  "libelle": "Départementales et régionales",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "3379010922ca": {
+  "element": "vote",
+  "type": "barres",
+  "libelle": "Municipales",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "63cd060954cb": {
+  "element": "vote",
+  "type": "comparaison",
+  "libelle": "Démocratie (« dêmos kratos » = peuple pouvoir)",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "f2fb6de5700c": {
+  "element": "vote",
+  "type": "barres",
+  "libelle": "Sénatoriales",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "ea825087bc8f": {
+  "element": "vote",
+  "type": "comparaison",
+  "libelle": "République (« res publica » = chose publique)",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "ac793bad6b1f": {
+  "element": "organisation",
+  "type": "cartes",
+  "libelle": "Président|Élu pour 5 ans au suffrage direct",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "8189ba9a5cb7": {
+  "element": "organisation",
+  "type": "cartes",
+  "libelle": "577 députés|Assemblée nationale, 5 ans",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "038252896e48": {
+  "element": "organisation",
+  "type": "cartes",
+  "libelle": "Premier ministre|Nommé par le Président",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "c36e78f7cb32": {
+  "element": "organisation",
+  "type": "cartes",
+  "libelle": "348 sénateurs|Sénat, 6 ans",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "62079e0cd492": {
+  "element": "organisation",
+  "type": "cartes",
+  "libelle": "Intérim|En cas de décès du Président",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "2365487dae5c": {
+  "element": "organisation",
+  "type": "carte-mentale",
+  "libelle": "Département (101, dont 5 outre-mer)",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "7b5836c62742": {
+  "element": "organisation",
+  "type": "carte-mentale",
+  "libelle": "Commune (environ 35 000)",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "a21876a11177": {
+  "element": "organisation",
+  "type": "carte-mentale",
+  "libelle": "Région (18, dont 5 outre-mer)",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "08ff5addf3b7": {
+  "element": "organisation",
+  "type": "cartes",
+  "libelle": "État|Programmes, enseignants, universités",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "ed79f44bad60": {
+  "element": "organisation",
+  "type": "carte-mentale",
+  "libelle": "Statut particulier",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "39a3d6ff8027": {
+  "element": "organisation",
+  "type": "cartes",
+  "libelle": "Région|Les lycées",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "01c637445c7c": {
+  "element": "organisation",
+  "type": "cartes",
+  "libelle": "Département|Les collèges",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "f05d9b58b0fe": {
+  "element": "europe",
+  "type": "frise",
+  "libelle": "1950|Déclaration Schuman",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "0af6c15436b5": {
+  "element": "organisation",
+  "type": "cartes",
+  "libelle": "Commune|Maternelles et primaires",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "99feff2a19a5": {
+  "element": "europe",
+  "type": "frise",
+  "libelle": "1951|Traité de Paris",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "a67513d48240": {
+  "element": "europe",
+  "type": "frise",
+  "libelle": "1957|Traité de Rome",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "591b666d0270": {
+  "element": "europe",
+  "type": "frise",
+  "libelle": "1992|Traité de Maastricht",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "cc644965a3d5": {
+  "element": "europe",
+  "type": "frise",
+  "libelle": "2007|Traité de Lisbonne",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "1c33c7cb2d62": {
+  "element": "europe",
+  "type": "frise",
+  "libelle": "2020|Brexit",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "ee992f108983": {
+  "element": "europe",
+  "type": "frise",
+  "libelle": "2013|Croatie",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "728f6bb15814": {
+  "element": "europe",
+  "type": "cartes",
+  "libelle": "Parlement|Strasbourg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "972117485220": {
+  "element": "europe",
+  "type": "cartes",
+  "libelle": "Conseil européen|Bruxelles",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "b8f3a5865f26": {
+  "element": "europe",
+  "type": "cartes",
+  "libelle": "Commission|Bruxelles",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "1ee59341e200": {
+  "element": "europe",
+  "type": "cartes",
+  "libelle": "Conseil de l'UE|Bruxelles",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "4a85a86b08d4": {
+  "element": "europe",
+  "type": "cartes",
+  "libelle": "Cour de justice|Luxembourg",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "18e3f61d7649": {
+  "element": "europe",
+  "type": "cartes",
+  "libelle": "⭐ 12|Étoiles dorées en cercle sur fond bleu",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "073c49febed3": {
+  "element": "europe",
+  "type": "cartes",
+  "libelle": "🎵 Hymne|« Ode à la joie » de **Beethoven**",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "871cd8ed3a7d": {
+  "element": "europe",
+  "type": "cartes",
+  "libelle": "BCE|Francfort",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "24b7d5fed64a": {
+  "element": "europe",
+  "type": "cartes",
+  "libelle": "Devise|« Unie dans la diversité »",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "3188cdac6f02": {
+  "element": "europe",
+  "type": "cartes",
+  "libelle": "9 mai|Journée de l'Europe",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "5c4a0ea9508f": {
+  "element": "regimes",
+  "type": "frise",
+  "libelle": "1789|La Révolution",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "d9997a88fb39": {
+  "element": "regimes",
+  "type": "frise",
+  "libelle": "Reims|Sacre des rois de France",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "54831c0e0f45": {
+  "element": "regimes",
+  "type": "frise",
+  "libelle": "1792|Ire République",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "186830dd3ba7": {
+  "element": "regimes",
+  "type": "frise",
+  "libelle": "1793|Louis XVI guillotiné",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "570f32691174": {
+  "element": "regimes",
+  "type": "frise",
+  "libelle": "1804|Napoléon Ier empereur",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "1e8484fd557a": {
+  "element": "regimes",
+  "type": "frise",
+  "libelle": "1870|IIIe République",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "b8acb4406411": {
+  "element": "regimes",
+  "type": "frise",
+  "libelle": "1848|IIe République",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "1e3b22f4df7e": {
+  "element": "regimes",
+  "type": "frise",
+  "libelle": "1881-82|Lois Jules Ferry",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "f2a4f7987b0e": {
+  "element": "regimes",
+  "type": "frise",
+  "libelle": "1905|Séparation des Églises et de l'État",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "f8a421712422": {
+  "element": "regimes",
+  "type": "frise",
+  "libelle": "1958|Ve République",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "f6b67bed27c0": {
+  "element": "regimes",
+  "type": "frise",
+  "libelle": "1944|Vote des femmes",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "7b8270773edd": {
+  "element": "regimes",
+  "type": "carte-mentale",
+  "libelle": "Les ports",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "420e91406e04": {
+  "element": "regimes",
+  "type": "carte-mentale",
+  "libelle": "Abolition",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "dba5db3e404b": {
+  "element": "regimes",
+  "type": "carte-mentale",
+  "libelle": "Colonies et protectorats",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "5cef39b26639": {
+  "element": "regimes",
+  "type": "carte-mentale",
+  "libelle": "Ils l'ont dénoncé",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "474be3762a7f": {
+  "element": "ve-republique",
+  "type": "frise",
+  "libelle": "1959-1969|Charles de Gaulle",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "c3e1cc1a6c56": {
+  "element": "ve-republique",
+  "type": "frise",
+  "libelle": "1969-1974|Georges Pompidou",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "40e24a5ffefe": {
+  "element": "ve-republique",
+  "type": "frise",
+  "libelle": "1974-1981|Valéry Giscard d'Estaing",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "71697b0cf155": {
+  "element": "ve-republique",
+  "type": "frise",
+  "libelle": "1995-2007|Jacques Chirac",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "f00d68dab4b9": {
+  "element": "ve-republique",
+  "type": "frise",
+  "libelle": "1981-1995|François Mitterrand",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "d218f4f8e699": {
+  "element": "ve-republique",
+  "type": "frise",
+  "libelle": "2007-2012|Nicolas Sarkozy",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "c722d43186a0": {
+  "element": "ve-republique",
+  "type": "frise",
+  "libelle": "2012-2017|François Hollande",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "6929e6a94aa6": {
+  "element": "ve-republique",
+  "type": "cartes",
+  "libelle": "1958|Constitution",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "f733f0a10189": {
+  "element": "ve-republique",
+  "type": "frise",
+  "libelle": "Depuis 2017|Emmanuel Macron",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "d3e1fc5b1afd": {
+  "element": "ve-republique",
+  "type": "cartes",
+  "libelle": "1962|Élection du Président au suffrage universel direct",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "ada4d82d354a": {
+  "element": "ve-republique",
+  "type": "cartes",
+  "libelle": "1981|Peine de mort abolie",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "3313bfc25065": {
+  "element": "ve-republique",
+  "type": "cartes",
+  "libelle": "1975|Loi Veil",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "55572b40addb": {
+  "element": "ve-republique",
+  "type": "cartes",
+  "libelle": "2000|Quinquennat",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "ad7f6b876993": {
+  "element": "ve-republique",
+  "type": "cartes",
+  "libelle": "2013|Mariage pour tous",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "c9007f7b5c03": {
+  "element": "ve-republique",
+  "type": "cartes",
+  "libelle": "2024|IVG dans la Constitution",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "29b27d87cf8b": {
+  "element": "guerres",
+  "type": "comparaison",
+  "libelle": "1re Guerre mondiale (1914-1918)",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "80d71745d749": {
+  "element": "guerres",
+  "type": "comparaison",
+  "libelle": "2e Guerre mondiale (1939-1945)",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "09195b6e4858": {
+  "element": "guerres",
+  "type": "frise",
+  "libelle": "18 juin 1940|Appel du général de Gaulle",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "8b23a1488250": {
+  "element": "guerres",
+  "type": "frise",
+  "libelle": "Juillet 1942|Rafle du Vel d'Hiv",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "401849b175fb": {
+  "element": "guerres",
+  "type": "frise",
+  "libelle": "1943|Jean Moulin crée le CNR",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "13338b660a14": {
+  "element": "guerres",
+  "type": "frise",
+  "libelle": "6 juin 1944|Débarquement en Normandie",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "b24008ab139d": {
+  "element": "guerres",
+  "type": "frise",
+  "libelle": "15 août 1944|Débarquement en Provence",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "3ff693b88b81": {
+  "element": "guerres",
+  "type": "frise",
+  "libelle": "8 mai 1945|Victoire",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "6c29cd807671": {
+  "element": "guerres",
+  "type": "frise",
+  "libelle": "25 août 1944|Libération de Paris",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "3f8615a084f9": {
+  "element": "guerres",
+  "type": "cartes",
+  "libelle": "6 millions|Juifs assassinés",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "0ecba10e5d98": {
+  "element": "guerres",
+  "type": "cartes",
+  "libelle": "76 000|Juifs déportés depuis la France",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "b7d6f6808d71": {
+  "element": "guerres",
+  "type": "cartes",
+  "libelle": "1995|Responsabilité de l'État reconnue",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "e8f87acb0975": {
+  "element": "guerres",
+  "type": "cartes",
+  "libelle": "1er janv.|Nouvel An",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "b2bb3b86f015": {
+  "element": "guerres",
+  "type": "cartes",
+  "libelle": "Avril|Lundi de Pâques",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "36792989c7e6": {
+  "element": "guerres",
+  "type": "cartes",
+  "libelle": "Résistants|Jean Moulin, de Gaulle, Joséphine Baker",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "029d3bfd0c36": {
+  "element": "guerres",
+  "type": "cartes",
+  "libelle": "1er mai|Fête du travail",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "70fba9c61384": {
+  "element": "guerres",
+  "type": "cartes",
+  "libelle": "8 mai|Victoire de 1945",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "1253d2cc703b": {
+  "element": "guerres",
+  "type": "cartes",
+  "libelle": "Mai|Ascension",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "d40bcd4fd817": {
+  "element": "guerres",
+  "type": "cartes",
+  "libelle": "Juin|Lundi de Pentecôte",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "46a22e927ac6": {
+  "element": "guerres",
+  "type": "cartes",
+  "libelle": "14 juillet|Fête nationale",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "dbc91bf627cb": {
+  "element": "guerres",
+  "type": "cartes",
+  "libelle": "15 août|Assomption",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "363277cbbac7": {
+  "element": "guerres",
+  "type": "cartes",
+  "libelle": "1er nov.|Toussaint",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "c556dd96cf62": {
+  "element": "guerres",
+  "type": "cartes",
+  "libelle": "11 nov.|Armistice de 1918",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "d17145311141": {
+  "element": "guerres",
+  "type": "cartes",
+  "libelle": "25 déc.|Noël",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ },
+ "3c5ee5e0c0de": {
+  "element": "europe-monde",
+  "type": "frise",
+  "libelle": "1951|CECA",
+  "modele": "gpt-image-2.6-sunburst",
+  "qualite": "low"
+ }
+}

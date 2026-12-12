@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1d3f8f">
+  <title>La République en images — Examen civique</title>
+  <meta name="description" content="Frise, constitutions, institutions et carte des régions pour réviser l'examen civique français.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icones/icone.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icones/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Examen civique">
+</head>
+<body>
+  <a class="evitement" href="#contenu">Aller au contenu</a>
+
+  <header class="entete">
+    <a class="logo" href="#examen" aria-label="Accueil : l'examen">
+      <span class="drapeau" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="logo-texte">La République <span>en images</span></span>
+    </a>
+    <p class="entete-sous">Examen civique · naturalisation</p>
+    <a class="entete-recherche" href="#recherche" aria-label="Rechercher dans le site">🔍</a>
+  </header>
+
+  <!-- Navigation principale : en bas sur téléphone, en haut sur grand écran (remplie par js/navigation.js) -->
+  <nav class="nav-principale" aria-label="Parties de l'examen"></nav>
+
+  <!-- Éléments de la partie affichée (remplis par js/navigation.js) -->
+  <div class="sous-nav" aria-label="Éléments de la partie" hidden></div>
+
+  <main id="contenu" tabindex="-1">
+    <div id="page"></div>
+
+    <!-- Visuels réutilisés dans les pages des éléments (déplacés dans la page à l'affichage) -->
+    <div id="visuels" hidden>
+    <section class="visuel" id="vue-frise" data-groupe="histoire" data-titre="Frise">
+      <h2>De l'Ancien Régime à la Ve République</h2>
+      <p class="intro">Couleur = type de régime. Touche un élément pour le détail.</p>
+      <div class="legende">
+        <span class="l monarchie">Monarchie</span><span class="l empire">Empire</span><span class="l republique">République</span><span class="l exception">Régime d'exception</span>
+      </div>
+      <div class="frise-large">
+        <div class="puces">
+          <button data-w="1700,2030">Tout</button>
+          <button data-w="1780,1830">1789–1830</button>
+          <button data-w="1800,1900">XIXe siècle</button>
+          <button data-w="1900,2030">XXe–XXIe</button>
+          <button data-w="1935,1965">1940–1958</button>
+        </div>
+        <div id="timeline"><p class="chargement">Chargement de la frise…</p></div>
+        <p class="note">Molette + Ctrl pour zoomer, glisser pour se déplacer. Lignes : régimes, constitutions, repères civiques.</p>
+      </div>
+      <h3 class="sous-titre">Les régimes, du plus ancien au plus récent</h3>
+      <div id="frise-liste"></div>
+    </section>
+
+    <section class="visuel" id="vue-constitutions" data-groupe="histoire" data-titre="Constitutions">
+      <h2>Les textes constitutionnels</h2>
+      <p class="intro">Adoptée et appliquée, jamais appliquée, ou charte (octroyée par le roi) : ne mélange pas.</p>
+      <div id="const-liste"></div>
+    </section>
+
+    <section class="visuel" id="vue-dates" data-groupe="histoire" data-titre="Dates">
+      <h2>Dates civiques à retenir</h2>
+      <ul id="dates-liste" class="dates"></ul>
+    </section>
+
+    <section class="visuel" id="vue-institutions" data-groupe="etat" data-titre="Institutions">
+      <h2>Les institutions actuelles</h2>
+      <p class="intro">Qui élit, qui nomme, qui contrôle ? Touche une case pour ouvrir sa fiche.</p>
+      <div class="orga" id="orga" aria-label="Schéma des institutions : qui élit, qui nomme, qui contrôle"></div>
+      <div id="inst-grille"></div>
+      <h3 class="sous-titre">Institutions et organes disparus</h3>
+      <ul id="disparues" class="liste-simple"></ul>
+    </section>
+
+    <section class="visuel" id="vue-symboles" data-groupe="etat" data-titre="Symboles et valeurs">
+      <h2>Symboles et valeurs de la République</h2>
+      <div id="symboles-grille"></div>
+    </section>
+
+    <section class="visuel" id="vue-geophysique" data-titre="Carte physique">
+      <h2>La France physique : fleuves, montagnes, mers, voisins</h2>
+      <div class="puces defile calques" id="geo-calques"></div>
+      <div id="geo-svg" class="carte-svg"><p class="chargement">Chargement de la carte…</p></div>
+      <div id="geo-info" class="encart"></div>
+    </section>
+
+    <section class="visuel" id="vue-outremer" data-titre="Outre-mer">
+      <h2>La France dans le monde : l'outre-mer</h2>
+      <div class="puces" id="om-boutons"></div>
+      <div id="om-svg" class="carte-svg"><p class="chargement">Chargement de la carte…</p></div>
+      <div id="om-info" class="encart"></div>
+    </section>
+
+    <section class="visuel" id="vue-europe-ue" data-titre="Union européenne">
+      <h2>Les 27 pays de l'Union européenne</h2>
+      <div id="ue-svg" class="carte-svg"><p class="chargement">Chargement de la carte…</p></div>
+      <div id="ue-info" class="encart"></div>
+    </section>
+
+    <section class="visuel" id="vue-patrimoine" data-titre="Patrimoine">
+      <h2>Le patrimoine des régions : un site, un plat</h2>
+      <div class="puces" id="pat-boutons"></div>
+      <div id="pat-svg" class="carte-svg"><p class="chargement">Chargement de la carte…</p></div>
+      <div id="pat-info" class="encart"></div>
+      <h3>En outre-mer</h3>
+      <div class="sf-cartes" id="pat-outremer"></div>
+    </section>
+
+    <section class="visuel" id="vue-occupation" data-titre="Guerres">
+      <h2>Les deux guerres mondiales sur la carte</h2>
+      <div class="puces" id="occ-boutons"></div>
+      <div id="occ-svg" class="carte-svg"><p class="chargement">Chargement de la carte…</p></div>
+      <div id="occ-info" class="encart"></div>
+    </section>
+
+    <section class="visuel" id="vue-carte" data-groupe="france" data-titre="Carte">
+      <h2>Carte des régions (réforme de 2016)</h2>
+      <p class="intro">Bascule entre avant et après la réforme : les couleurs montrent quelles régions ont fusionné. Touche une région.</p>
+      <div class="segmente" role="group" aria-label="Période">
+        <button id="btn-avant">Avant · 22</button>
+        <button id="btn-apres" class="actif">2016 · 13</button>
+        <button id="btn-jeu">🎯 Jeu</button>
+      </div>
+      <div class="carte-wrap">
+        <div id="carte-svg"><p class="chargement">Chargement de la carte…</p></div>
+        <div id="carte-info" class="encart"></div>
+      </div>
+      <h3 class="sous-titre">Outre-mer : 5 régions (et départements)</h3>
+      <ul id="outremer" class="liste-simple"></ul>
+      <p class="note">22 régions métropolitaines → 13 le 1er janvier 2016 (loi du 16 janvier 2015). Avec l'outre-mer : 18 régions.</p>
+    </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>Outil de révision personnel. À recouper avec les sources officielles : <a href="https://www.vie-publique.fr" target="_blank" rel="noopener">vie-publique.fr</a>, <a href="https://www.legifrance.gouv.fr" target="_blank" rel="noopener">legifrance.gouv.fr</a>, <a href="https://www.conseil-constitutionnel.fr" target="_blank" rel="noopener">conseil-constitutionnel.fr</a>, <a href="https://www.service-public.fr" target="_blank" rel="noopener">service-public.fr</a>.</p>
+  </footer>
+
+  <!-- Lecteur audio global (js/lecteur.js) : reste affiché quand on change de page -->
+  <div class="lecteur-global" id="lecteur-global" hidden>
+    <div class="lg-progres" title="Avancer ou reculer"><i></i></div>
+    <div class="lg-ligne">
+      <button class="lg-jouer" aria-label="Lecture">▶</button>
+      <div class="lg-titre"></div>
+      <span class="lg-temps"></span>
+      <button class="lg-reculer" aria-label="Reculer de 15 secondes">↺15</button>
+      <button class="lg-suiv" aria-label="Piste suivante">⏭</button>
+      <button class="lg-fermer" aria-label="Fermer le lecteur">✕</button>
+    </div>
+    <audio preload="none"></audio>
+  </div>
+
+  <!-- Panneau de détail : monte du bas sur téléphone, s'ouvre à droite sur grand écran -->
+  <div class="panneau" id="panneau" hidden>
+    <div class="panneau-fond" data-fermer></div>
+    <div class="panneau-boite" role="dialog" aria-modal="true" aria-labelledby="panneau-titre">
+      <div class="panneau-poignee" aria-hidden="true"></div>
+      <button class="panneau-fermer" data-fermer aria-label="Fermer">✕</button>
+      <div class="panneau-contenu"></div>
+    </div>
+  </div>
+
+  <!-- Données (légères) ; les bibliothèques lourdes sont chargées à la demande -->
+  <script src="data.js"></script>
+  <script src="donnees/examen.js"></script>
+  <script src="donnees/questions-naturalisation.js"></script>
+  <script src="donnees/distracteurs.js"></script>
+  <script src="donnees/dates-images.js"></script>
+  <script src="donnees/personnages.js"></script>
+  <script src="donnees/images-ia.js"></script>
+  <script src="donnees/vignettes.js"></script>
+  <script src="donnees/infographies.js"></script>
+  <script src="donnees/diaporamas.js"></script>
+  <script src="donnees/videos.js"></script>
+  <script src="donnees/cartes-mentales.js"></script>
+<script src="donnees/schemas.js"></script>
+  <script src="donnees/situations.js"></script>
+  <script src="donnees/precisions.js"></script>
+  <script src="donnees/fiches-officielles.js"></script>
+  <script src="donnees/audit.js"></script>
+  <script src="resumes/resumes.js"></script>
+  <script src="js/outils.js"></script>
+  <script src="js/panneau.js"></script>
+  <script src="js/progression.js"></script>
+  <script src="js/lecteur.js"></script>
+  <script src="js/composants/quiz.js"></script>
+  <script src="js/composants/notebook.js"></script>
+  <script src="js/composants/questions.js"></script>
+  <script src="js/composants/schemas.js"></script>
+  <script src="js/composants/situations.js"></script>
+  <script src="js/vues/frise.js"></script>
+  <script src="js/vues/constitutions.js"></script>
+  <script src="js/vues/dates.js"></script>
+  <script src="js/vues/institutions.js"></script>
+  <script src="js/vues/symboles.js"></script>
+  <script src="js/vues/carte.js"></script>
+  <script src="js/vues/cartes.js"></script>
+  <script src="js/vues/lieux.js"></script>
+  <script src="js/pages/examen.js"></script>
+  <script src="js/pages/partie.js"></script>
+  <script src="js/pages/element.js"></script>
+  <script src="js/pages/revision.js"></script>
+  <script src="js/pages/situations.js"></script>
+  <script src="js/pages/derniere-minute.js"></script>
+  <script src="js/pages/recherche.js"></script>
+  <script src="js/pages/fiabilite.js"></script>
+  <script src="js/pages/apres.js"></script>
+  <script src="js/pages/examen-blanc.js"></script>
+  <script src="js/navigation.js"></script>
+</body>
+</html>

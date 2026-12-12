@@ -1,0 +1,16 @@
+{
+  "name": "La République en images — Examen civique",
+  "short_name": "Examen civique",
+  "description": "Réviser l'examen civique (naturalisation) : 5 parties, 258 questions officielles, schémas, audios, examen blanc.",
+  "lang": "fr",
+  "start_url": "./#examen",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#1d3f8f",
+  "icons": [
+    { "src": "icones/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icones/icone.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

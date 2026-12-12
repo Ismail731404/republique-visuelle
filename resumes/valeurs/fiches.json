@@ -1,0 +1,905 @@
+{
+  "title": "French Flashcards",
+  "cards": [
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle est la devise de la République française ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "« Liberté, Égalité, Fraternité »."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Où peut-on voir la devise de la République en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Sur les bâtiments publics (mairies, écoles, tribunaux), les pièces de monnaie, les timbres et les documents officiels."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Que signifie le mot 'fraternité' dans la devise française ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "La solidarité entre les citoyens, permettant de vivre ensemble en harmonie au sein de la société."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle est la devise de l'Union européenne ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "« Unie dans la diversité »."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Selon l'article 1er de la Constitution, comment la France est-elle définie ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Une République indivisible, laïque, démocratique et sociale."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Que signifie la valeur de l'Égalité dans la République française ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Que la loi est la même pour tous, et que tous les citoyens disposent des mêmes droits civiques et sociaux."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Complétez la première phrase de la Marseillaise : « Allons enfants de la patrie... »"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "« ...Le jour de gloire est arrivé ! »"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel prénom féminin incarne un symbole majeur de la République française ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Marianne."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quels sont les principaux symboles représentant la République française ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le drapeau tricolore, la Marseillaise, Marianne, la devise républicaine et la fête nationale du 14 juillet."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Parmi les symboles français, lesquels sont officiellement inscrits dans la Constitution ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le drapeau tricolore, l'hymne national (La Marseillaise), la devise « Liberté, Égalité, Fraternité » et la langue française."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Peut-on brûler ou dégrader publiquement un drapeau français ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Non, c'est un délit puni par la loi en tant qu'outrage au drapeau national."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quels deux événements historiques la fête nationale du 14 juillet commémore-t-elle ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "La prise de la Bastille (14 juillet 1789) et la Fête de la Fédération (14 juillet 1790)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Que porte la figure de Marianne sur la tête ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le bonnet phrygien, symbole de liberté."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel symbole non officiel de la République figure sur les maillots des équipes nationales de sport ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le coq."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Sur quels objets et documents du quotidien peut-on observer Marianne ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Sur les timbres-poste, les pièces de monnaie, les bustes en mairie et les logos officiels de l'État."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Une personne peut-elle changer librement de religion en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Oui, la liberté de conscience garantit le droit d'avoir, de changer ou de ne plus avoir de religion."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Selon le principe de laïcité, que signifie la neutralité de l'État ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "L'État ne reconnaît, ne salarie ni ne subventionne aucun culte et traite tous les citoyens à égalité."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "En France, l'État peut-il financer ou salarier l'exercice d'un culte religieux ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Non, la loi de 1905 interdit le financement des cultes par l'État et les collectivités publiques."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "En quelle année la loi de séparation des Églises et de l'État a-t-elle été votée ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "En 1905."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Que dispose la loi fondamentale de 1905 concernant les Églises et l'État ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Elle sépare l'État des religions, garantit la liberté de conscience et assure la neutralité publique."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Que garantit fondamentalement le principe de laïcité en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "La liberté de conscience, la liberté de pratiquer (ou non) une religion et l'égalité devant la loi."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel jour célèbre-t-on la Journée nationale de la laïcité en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le 9 décembre (date anniversaire du vote de la loi de 1905)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Règlementairement, quel type de symbole religieux un élève peut-il porter dans une école publique ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Aucun signe ni tenue manifestant ostensiblement une appartenance religieuse n'est autorisé."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel texte historique de 1789 pose le fondement premier de la liberté de conscience ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "La Déclaration des droits de l'homme et du citoyen de 1789 (article 10)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelles institutions publiques ont le devoir d'observer une stricte neutralité religieuse ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "L'État, les collectivités territoriales, les écoles publiques et l'ensemble des services publics."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Comment définit-on brièvement la laïcité républicaine ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Un principe constitutionnel assurant la séparation de l'État et des cultes ainsi que la liberté de conscience."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "À l'école publique, à quoi sert la Charte de la laïcité ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "À expliquer les règles du vivre-ensemble et à protéger les élèves de tout prosélytisme ou pression."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qui doit obligatoirement respecter le devoir de neutralité religieuse dans un service public ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Tous les agents et personnels qui travaillent dans les services publics."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Si une personne déclare ne croire en aucun dieu, quel terme qualifie cette position ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "L'athéisme (la personne est athée)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Lors d'un entretien d'embauche, quelles questions l'employeur a-t-il le droit de poser ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Uniquement des questions en lien direct avec les compétences professionnelles exigées pour le poste."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Déclarer ses revenus aux services fiscaux constitue :"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Une obligation légale et un devoir civique pour contribuer aux charges de la Nation."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "En France, à quoi servent principalement les impôts perçus par l'État ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "À financer les services publics (santé, sécurité, éducation) et la solidarité nationale."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel texte législatif fondateur garantit la liberté d'association en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "La loi du 1er juillet 1901."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "La liberté d'expression sur les réseaux sociaux est-elle illimitée ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Non, elle est limitée par la loi (interdiction de l'injure, de la haine, de la diffamation et de la provocation à la violence)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "En quelle année la Sécurité sociale a-t-elle été établie en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "En 1945."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qu'est-ce que la liberté d'association ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le droit pour plusieurs personnes de se regrouper librement pour agir ensemble sans but lucratif."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Comment se définit la liberté individuelle en droit français ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le pouvoir de faire tout ce qui ne nuit pas à autrui, dans le respect des lois."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Un usager du service public peut-il exprimer ses convictions religieuses dans une mairie ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Oui, tant qu'il respecte les règles du service, le bon ordre et ne fait pas de prosélytisme."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel terme désigne spécifiquement la haine, les préjugés ou la discrimination contre les Juifs ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "L'antisémitisme."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qu'est-ce que le contrat d'engagement à respecter les principes de la République ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Un document obligatoire signé par tout étranger demandant un titre de séjour pour s'engager à respecter les valeurs républicaines."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle est la sanction si un signataire ne respecte pas le contrat d'engagement républicain ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le titre de séjour peut lui être retiré ou ne pas être renouvelé."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelles sont les trois couleurs du drapeau français et leur origine ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le bleu et le rouge (couleurs de la ville de Paris) associées au blanc (couleur du roi)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "En quelle année le 14 juillet est-il devenu officiellement le jour de la fête nationale ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "En 1880."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qu'est-ce que l'égalité femmes-hommes en République française ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "La garantie par la loi de droits et de devoirs identiques entre femmes et hommes dans tous les domaines."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "En politique française, qu'appelle-t-on la « parité » ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "L'obligation pour les partis de présenter autant de femmes que d'hommes sur les listes électorales."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qu'entend-on par « discrimination » au sens de la loi française ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Un traitement défavorable injustifié fondé sur un critère interdit par la loi (origine, handicap, religion, sexe...)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Combien de critères de discrimination la loi française interdit-elle au minimum ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Plus de 26 critères (âge, origine, handicap, orientation sexuelle, convictions politiques, etc.)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qu'est-ce que le prosélytisme ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le fait de chercher avec insistance à convaincre ou convertir d'autres personnes à sa religion ou ses convictions."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le blasphème est-il interdit ou puni par la loi en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Non, le blasphème n'est pas un délit en France en vertu de la liberté d'expression."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle est la langue officielle de la République française ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le français (inscrit à l'article 2 de la Constitution)."
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1049 @@
+{
+  "title": "Civics Flashcards",
+  "cards": [
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Que sont les droits fondamentaux ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Ce sont les droits et libertés élémentaires garantissant à chaque personne la dignité, le respect, l'égalité et la justice."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelles sont les trois grandes catégories de droits fondamentaux ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "1. Les droits liés à la personne humaine\n2. Les droits économiques et sociaux\n3. Les droits dits de troisième génération (collectifs)"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel est le rôle du droit de grève ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Il permet aux travailleurs de cesser collectivement le travail pour défendre leurs intérêts professionnels et leurs droits."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Au nom de quoi l'État peut-il restreindre certains droits et libertés ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Au nom de l'intérêt général, des libertés d'autrui, du respect de la dignité humaine et de la défense de l'ordre public."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle citation célèbre figure à l'article 1er de la Déclaration des droits de l'homme et du citoyen de 1789 ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "« Les hommes naissent et demeurent libres et égaux en droits. »"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Que signifie le principe selon lequel « la liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui » ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Cela signifie que les libertés individuelles ne sont pas illimitées et s'arrêtent là où commencent les droits des autres."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Que garantit la liberté de la presse ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Elle garantit le droit d'informer, de publier et de diffuser des opinions sans contrôle ni censure préalable de l'État."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Que permet la liberté de circulation ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Elle permet à toute personne de se déplacer librement sur le territoire national, de le quitter et d'y revenir."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Que signifie être citoyen d'un État ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Avoir la nationalité de cet État, jouir de ses droits civiques et politiques (comme le vote) et respecter ses lois et devoirs."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel droit garantit la protection contre une arrestation ou une détention arbitraire ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le droit à la sûreté (article 7 de la DDHC)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel est le texte fondamental de 1789 établissant les droits et devoirs du citoyen en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "La Déclaration des droits de l'homme et du citoyen (DDHC)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel texte historique affirme que tous les hommes naissent libres et égaux en droits ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "La Déclaration des droits de l'homme et du citoyen de 1789."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qu'est-ce que le principe de dignité humaine ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "C'est le principe selon lequel chaque personne a de la valeur et mérite un respect inconditionnel sans jamais être traitée comme un objet."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelles situations constituent une atteinte à la dignité humaine ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "L'esclavage, la torture, la traite des êtres humains, le travail forcé ou les traitements dégradants."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qu'est-ce que la liberté d'expression ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le droit de parler, d'écrire et d'imprimer librement ses opinions, sous réserve de répondre de l'abus de cette liberté prévu par la loi."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Pour quels motifs la liberté d'expression peut-elle être limitée par la loi ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Pour lutter contre l'incitation à la haine, les injures publiques, la diffamation ou la provocation à la violence."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quels sont les droits d'une personne lors d'une interpellation ou d'un contrôle par les forces de l'ordre ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le respect des droits de la défense, l'accès à un avocat, le droit au silence et la présomption d'innocence."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Tous les citoyens français ont-ils une obligation religieuse ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Non. La France est une République laïque qui garantit la liberté de conscience : chacun est libre d'avoir une religion ou de ne pas en avoir."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "À quel âge atteint-on la majorité civile en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "À 18 ans."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "À quel âge fixe-t-on la majorité numérique en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "À 15 ans."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Dans quel type de lieu est-il légalement autorisé de fumer ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Dans son domicile privé ou dans les espaces extérieurs non soumis à une interdiction municipale ou légale."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Comment la loi qualifie-t-elle la conduite d'un véhicule sans permis de conduire ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "C'est un délit pénalement sanctionné par la loi."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "En quoi consiste le devoir de solidarité entre résidents et citoyens ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "À participer à l'effort commun (notamment par l'impôt) afin de financer les services publics gratuits et la protection sociale."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Est-il légal d'être marié à plusieurs personnes en même temps en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Non, la polygamie est strictement interdite en France."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Est-il obligatoire de déclarer ses revenus aux impôts chaque année en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Oui, la déclaration annuelle d'impôts est une obligation légale pour toute personne résidant en France."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Est-il obligatoire de porter secours à une personne en danger ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Oui. L'absence d'aide constitue le délit de « non-assistance à personne en danger »."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Être juré lors d'un procès d'assises est-il facultatif ou obligatoire ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "C'est un devoir civique obligatoire pour le citoyen désigné par tirage au sort."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "À quel âge la vente d'alcool est-elle interdite en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Aux mineurs de moins de 18 ans."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Comment qualifie-t-on le non-respect du code de la route ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "C'est une infraction pénale (contravention ou délit selon la gravité de la faute)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel type de peine complémentaire un juge peut-il prononcer lors de condamnations pénales graves ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "La privation des droits civils et politiques (droit de vote, d'éligibilité, etc.)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle est la condition obligatoire pour obtenir une carte nationale d'identité française ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Avoir la nationalité française."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Que doit faire un citoyen français lorsqu'il est convoqué comme juré d'assises ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Il doit se présenter et siéger au procès, sauf motif d'exemption reconnu par la loi."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quels sont les devoirs majeurs d'un citoyen français ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Respecter les lois, participer aux élections par le vote, payer ses impôts et participer à la défense nationale."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle est la catégorie d'infraction la plus grave en droit pénal français ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le crime (jugé par la cour d'assises)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qu'est-ce que la citoyenneté numérique ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "L'utilisation responsable, respectueuse et légale des réseaux sociaux, d'Internet et des outils numériques."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qu'est-ce que le devoir de mémoire ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "L'obligation morale d'entretenir le souvenir des événements historiques collectifs et des victimes pour éviter les tragédies futures."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qui peut être désigné par tirage au sort pour faire partie d'un jury d'assises ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Tout citoyen français âgé de plus de 23 ans, jouissant de ses droits civiques et inscrit sur les listes électorales."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Si une personne est privée de ses droits civils et politiques pendant 5 ans, quelle en est la conséquence directe ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Elle ne peut ni voter ni se présenter à des mandats électifs durant cette période."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quels sont les devoirs majeurs de toute personne résidant en France, quelle que soit sa nationalité ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Respecter les lois, payer ses impôts, porter secours aux personnes en danger et protéger l'environnement."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quels sont les trois grands textes historiques qui composent le « bloc de constitutionnalité » avec la Constitution de 1958 ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "1. La Déclaration des droits de l'homme et du citoyen de 1789\n2. Le Préambule de la Constitution de 1946\n3. La Charte de l'environnement de 2004"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle est la norme juridique suprême en droit français ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "La Constitution de la Vème République (4 octobre 1958) et son bloc de constitutionnalité."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Que proclame l'article 1er de la Charte de l'environnement de 2004 ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "« Chacun a le droit de vivre dans un environnement équilibré et respectueux de la santé. »"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Que proclame l'article 2 de la Charte de l'environnement de 2004 ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "« Toute personne a le devoir de prendre part à la préservation et à l'amélioration de l'environnement. »"
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quels exemples concrets d'actions écoresponsables du quotidien sont préconisés ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Trier ses déchets, économiser l'eau et l'énergie, éviter le gaspillage alimentaire, utiliser le vélo et les transports en commun."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quels types de violences sont strictement interdits en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Toutes les formes de violences (physiques, psychologiques, économiques, sexuelles), au sein du couple, en famille, au travail ou dans la rue."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qu'est-ce que la violence économique au sein du couple ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le fait d'exercer un contrôle total sur l'argent ou les ressources financières du partenaire afin de le priver d'autonomie."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Les mutilations sexuelles féminines (excision, infibulation) sont-elles interdites si elles sont commises à l'étranger ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Oui. Elles sont sévèrement punies par la loi française, y compris si l'acte est commis à l'étranger."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Les punitions corporelles (fessées, gifles) envers les enfants sont-elles autorisées sous couvert d'éducation ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Non. La loi interdit toute violence physique ou psychologique à l'encontre des enfants."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel est le numéro de téléphone gratuit d'urgence à appeler en cas d'enfance en danger ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le 119 (Allô Enfance en Danger)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Comment qualifie-t-on légalement le harcèlement scolaire ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "C'est un délit puni par la loi."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelles sont les règles régissant le consentement lors d'un acte sexuel ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le consentement doit être libre, explicite, mutuel, réciproque et temporaire. Le silence ou l'incapacité ne valent pas consentement."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "L'achat d'un acte sexuel est-il autorisé en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Non. L'achat d'actes sexuels est strictement interdit et pénalisé en France."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel est le numéro national d'écoute et d'orientation gratuit pour les violences conjugales ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le 3919."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel est le numéro d'appel d'urgence pour contacter la Police ou la Gendarmerie ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Le 17 (ou le 112 au niveau européen)."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quel est le rôle du Défenseur des droits en France ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "C'est une autorité administrative indépendante qui défend les droits des usagers face aux services publics et lutte contre les discriminations."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quels sont les droits des conjoints en matière de choix de fonder une famille ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Chaque individu est libre de décider d'avoir ou non des enfants. La contraception et l'IVG sont des droits accessibles à toutes."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Qu'est-ce que la déchéance de nationalité ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "C'est une décision de l'État retirant la nationalité française à un individu dans des conditions d'une extrême gravité prévues par la loi."
+          }
+        ]
+      }
+    },
+    {
+      "front": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Quelle est la différence fondamentale entre les droits individuels de 1789 et les droits économiques et sociaux de 1946 ?"
+          }
+        ]
+      },
+      "back": {
+        "flashcardContentBlock": [
+          {
+            "type": "text",
+            "content": "Les droits de 1789 sont inhérents à la personne dès la naissance, tandis que les droits économiques et sociaux nécessitent l'intervention active de l'État."
+          }
+        ]
+      }
+    }
+  ]
+}

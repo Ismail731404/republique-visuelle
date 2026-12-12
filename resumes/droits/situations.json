@@ -1,0 +1,329 @@
+{
+  "title": "French Citizenship Quiz",
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "question": "Vous êtes témoin d'une agression physique violente dans la rue. L'agresseur s'enfuit et la victime est gravement blessée. Que vous impose la loi française en tant que témoin de cette situation d'urgence ?",
+      "answerOptions": [
+        {
+          "text": "Portez secours à la personne en danger ou alertez immédiatement les services d'urgence, sous peine d'être poursuivi pour non-assistance à personne en danger.",
+          "isCorrect": true,
+          "rationale": "Le Code pénal et les obligations des résidents imposent le devoir d'assistance à toute personne en danger, notamment en prévenant les secours (police, SAMU, pompiers)."
+        },
+        {
+          "text": "Vous êtes libre d'intervenir ou d'ignorer la scène, car le secours aux victimes est une responsabilité réservée exclusivement aux forces de l'ordre.",
+          "isCorrect": false,
+          "rationale": "La loi française fait de l'assistance à personne en danger un devoir légal pour tout habitant, et non une simple faculté réservée aux policiers."
+        },
+        {
+          "text": "Vous devez obligatoirement vous interposer physiquement face à l'agresseur armé, même si cela met votre propre vie en péril direct.",
+          "isCorrect": false,
+          "rationale": "L'obligation d'assistance consiste à porter secours selon ses capacités sans se mettre soi-même en danger, par exemple en appelant immédiatement les secours."
+        },
+        {
+          "text": "Vous devez attendre le lendemain pour adresser une lettre d'information écrite aux services municipaux de votre mairie.",
+          "isCorrect": false,
+          "rationale": "Une alerte différée auprès de la mairie ne constitue pas une assistance immédiate à une personne dont la vie ou la santé est en danger imminent."
+        }
+      ],
+      "hint": "Réfléchissez au principe d'assistance immédiate exigé par la loi envers une personne dont l'intégrité physique est menacée."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Au sein de votre couple, votre partenaire refuse que vous ayez un compte bancaire personnel, contrôle l'ensemble de vos dépenses et vous prive de moyens financiers pour vos besoins élémentaires. Comment la loi française qualifie-t-elle ce comportement ?",
+      "answerOptions": [
+        {
+          "text": "Il s'agit d'une violence économique, une forme de violence entre conjoints strictement interdite en France.",
+          "isCorrect": true,
+          "rationale": "Le contrôle total des ressources financières du partenaire pour le dominer constitue une violence économique, au même titre que les violences physiques ou psychologiques."
+        },
+        {
+          "text": "Il s'agit d'une simple règle d'organisation familiale légale accordée par le Code civil au chef de famille.",
+          "isCorrect": false,
+          "rationale": "L'égalité des partenaires prévaut et le contrôle financier abusif est qualifié de violence économique interdite par la législation française."
+        },
+        {
+          "text": "Il s'agit d'un simple désaccord privé qui ne peut faire l'objet d'aucune qualification juridique ni sanction.",
+          "isCorrect": false,
+          "rationale": "La violence économique est reconnue par la loi comme une atteinte aux droits fondamentaux de la personne au sein du couple."
+        },
+        {
+          "text": "Il s'agit d'une infraction au Code de la route jugée par le tribunal de police.",
+          "isCorrect": false,
+          "rationale": "Les violences intra-familiales relèvent du droit pénal protégeant les personnes, et non des règles de circulation routière."
+        }
+      ],
+      "hint": "Pensez aux différentes formes de violences au sein du couple qui ne laissent pas nécessairement de traces physiques."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Lors d'une discussion, votre voisin affirme qu'il donne parfois des gifles ou des fessées à ses enfants pour les punir et leur enseigner la discipline. Que précise la législation française concernant l'éducation des enfants ?",
+      "answerOptions": [
+        {
+          "text": "Les gifles, les fessées ainsi que toutes les formes de violences physiques ou humiliations psychologiques sont strictement interdites par la loi.",
+          "isCorrect": true,
+          "rationale": "La loi française proscrit explicitement tout recours aux violences physiques (dont fessées et gifles) et psychologiques dans le cadre de l'autorité parentale et de l'éducation."
+        },
+        {
+          "text": "Les punitions corporelles légères sont autorisées si elles sont administrées uniquement par les parents au domicile familial.",
+          "isCorrect": false,
+          "rationale": "Aucun cadre familial ni intention éducative ne peut justifier légalement l'usage de châtiments corporels sur un mineur."
+        },
+        {
+          "text": "Les gifles sont autorisées à condition qu'elles ne laissent aucune marque ou hématome visible sur le corps de l'enfant.",
+          "isCorrect": false,
+          "rationale": "L'interdiction de la violence envers les enfants est absolue et ne dépend pas de la présence ou de l'absence de traces physiques ultérieures."
+        },
+        {
+          "text": "Les violences éducatives sont autorisées jusqu'à l'âge de 12 ans révolus.",
+          "isCorrect": false,
+          "rationale": "La protection des enfants contre la maltraitance et les violences s'applique de la naissance jusqu'à leur majorité civile."
+        }
+      ],
+      "hint": "Considérez les règles légales encadrant les méthodes éducatives et la protection des mineurs contre toute forme de maltraitance."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Vous résidez en France sous couvert d'un titre de séjour valide et vous percevez des revenus d'activité. Une personne vous indique que seuls les citoyens de nationalité française doivent déclarer et payer des impôts. Que dit la règle fiscale française ?",
+      "answerOptions": [
+        {
+          "text": "Toute personne résidant en France a l'obligation de déclarer ses revenus et de payer ses impôts selon ses facultés, quelle que soit sa nationalité.",
+          "isCorrect": true,
+          "rationale": "L'obligation fiscale s'impose à tous les résidents en France pour participer au financement des services publics collectifs (écoles, hôpitaux, sécurité)."
+        },
+        {
+          "text": "Les personnes de nationalité étrangère sont entièrement exonérées d'impôts sur le revenu pendant leurs cinq premières années de résidence.",
+          "isCorrect": false,
+          "rationale": "La nationalité n'octroie pas d'exonération fiscale générale; tout résident remplissant les conditions d'imposition doit contribuer à l'effort commun."
+        },
+        {
+          "text": "La déclaration d'impôts est une démarche facultative basée sur le volontariat pour l'ensemble des habitants.",
+          "isCorrect": false,
+          "rationale": "La déclaration annuelle des ressources et le paiement des impôts constituent des obligations légales strictes pour chaque résident."
+        },
+        {
+          "text": "Seules les personnes disposant du droit de vote aux élections présidentielles sont soumises à l'impôt.",
+          "isCorrect": false,
+          "rationale": "L'impôt est lié à la résidence fiscale et aux revenus perçus sur le territoire, indépendamment de la possession des droits politiques d'éligibilité ou de vote."
+        }
+      ],
+      "hint": "Pensez au principe de contribution commune inscrit dans la Déclaration des droits de l'homme et du citoyen pour le fonctionnement des services publics."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Dans votre quartier, vous observez un habitant déverser ses huiles usagées et abandonner ses déchets plastiques dans le parc public adjacent. En quoi ce comportement enfreint-il les devoirs des résidents inscrits dans les textes fondamentaux ?",
+      "answerOptions": [
+        {
+          "text": "Toute personne a le devoir constitutionnel de préserver l'environnement, notamment en ne jetant pas ses déchets dans la nature et en triant ses ordures.",
+          "isCorrect": true,
+          "rationale": "La Charte de l'environnement de 2004 stipule que toute personne a le devoir de prendre part à la préservation et à l'amélioration de l'environnement."
+        },
+        {
+          "text": "La protection de l'environnement est un devoir qui incombe uniquement aux entreprises industrielles et non aux particuliers.",
+          "isCorrect": false,
+          "rationale": "La Charte de l'environnement énonce un devoir individuel et collectif qui s'adresse à chaque citoyen et résident au quotidien."
+        },
+        {
+          "text": "L'abandon de déchets dans les parcs publics est autorisé s'il s'agit d'emballages recyclables ou biodégradables.",
+          "isCorrect": false,
+          "rationale": "Le dépôt sauvage d'ordures et de polluants est interdit dans les espaces communs, quel que soit le matériau déposé."
+        },
+        {
+          "text": "Le respect des espaces naturels est une obligation facultative liée uniquement à l'adhésion à une association écologiste.",
+          "isCorrect": false,
+          "rationale": "La préservation de l'environnement est une obligation légale et citoyenne qui s'impose à l'ensemble des résidents en France."
+        }
+      ],
+      "hint": "Rappelez-vous les principes fixés par l'article 2 de la Charte de l'environnement concernant la responsabilité de chacun."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Un citoyen français de 26 ans, inscrit sur les listes électorales, reçoit une convocation administrative lui apprenant qu'il est tiré au sort pour être juré lors d'une session de la cour d'assises. Quelle est la portée de cette convocation ?",
+      "answerOptions": [
+        {
+          "text": "Être juré d'assises est un devoir civique obligatoire qui permet la participation directe des citoyens à la justice pénale.",
+          "isCorrect": true,
+          "rationale": "Tout citoyen français remplissant les conditions légales (plus de 23 ans, jouissance des droits civiques) tiré au sort doit participer au jury d'assises, sauf motif de dispense reconnu."
+        },
+        {
+          "text": "Il s'agit d'une invitation purement facultative que le citoyen peut refuser librement sans fournir d'explication.",
+          "isCorrect": false,
+          "rationale": "Participer comme juré d'assises constitue une obligation citoyenne légale et non une simple suggestion optionnelle."
+        },
+        {
+          "text": "Cette fonction est strictement réservée aux personnes titulaires d'un diplôme universitaire en droit pénal.",
+          "isCorrect": false,
+          "rationale": "Les jurés d'assises représentent la société civile et sont tirés au sort parmi les citoyens inscrits sur les listes électorales sans condition de diplôme."
+        },
+        {
+          "text": "Ce rôle fait partie intégrante du programme d'enseignement de la Journée Défense et Citoyenneté (JDC) pour les mineurs.",
+          "isCorrect": false,
+          "rationale": "Le rôle de juré s'adresse aux citoyens majeurs âgés de plus de 23 ans dans le cadre des procès criminels."
+        }
+      ],
+      "hint": "Réfléchissez à l'obligation civique qui associe directement les citoyens au fonctionnement de l'institution judiciaire lors des procès pour crimes."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Une jeune femme habitant en France est emmenée à l'étranger par ses proches sous prétexte de vacances, mais apprend sur place qu'ils prévoient de lui faire subir une mutilation sexuelle (excision). Que prévoit la loi française dans cette situation ?",
+      "answerOptions": [
+        {
+          "text": "Les mutilations sexuelles féminines sont sévèrement punies par la loi française, y compris lorsque les faits sont commis à l'étranger.",
+          "isCorrect": true,
+          "rationale": "La loi française interdit de manière absolue les mutilations sexuelles féminines et poursuit leurs auteurs ou complices même si l'acte a été exécuté en dehors du territoire national."
+        },
+        {
+          "text": "La loi française s'incline devant les coutumes familiales lorsque l'intervention a lieu dans le pays d'origine des parents.",
+          "isCorrect": false,
+          "rationale": "Aucune tradition ni coutume ne peut prévaloir sur la loi française et le respect de l'intégrité physique de la personne."
+        },
+        {
+          "text": "L'excision est autorisée si l'intéressée est majeure et qu'une autorisation manuscrite des parents a été rédigée.",
+          "isCorrect": false,
+          "rationale": "Considérée comme une atteinte grave aux droits fondamentaux et à l'intégrité du corps humain, la mutilation sexuelle reste totalement interdite."
+        },
+        {
+          "text": "Les tribunaux français ne peuvent intervenir que si l'opération médicale a été réalisée dans un hôpital public français.",
+          "isCorrect": false,
+          "rationale": "La compétence pénale française s'étend aux mutilations sexuelles commises hors de France sur des résidents ou ressortissants."
+        }
+      ],
+      "hint": "Considérez le principe d'extraterritorialité de la loi française destiné à protéger l'intégrité physique des femmes et des jeunes filles."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Dans le centre-ville, un passeur ou un intermédiaire tente de vendre un acte sexuel en échange d'argent à des passants. Quelle est la position stricte de la législation française concernant la prostitution et l'achat d'actes sexuels ?",
+      "answerOptions": [
+        {
+          "text": "L'achat d'actes sexuels est strictement interdit en France et les clients qui paient pour un acte sexuel encourent des sanctions pénales.",
+          "isCorrect": true,
+          "rationale": "La législation française pénalise les clients et interdisent l'achat d'actes sexuels, tout en luttant contre le proxénétisme et la traite des êtres humains."
+        },
+        {
+          "text": "L'achat d'actes sexuels est une transaction commerciale libre et autorisée dans tous les lieux publics.",
+          "isCorrect": false,
+          "rationale": "L'achat d'actes sexuels est explicitement prohibé par la loi sur l'ensemble du territoire français."
+        },
+        {
+          "text": "Seules les personnes victimes de la prostitution sont sanctionnées par une amende, tandis que les clients ne sont pas inquiétés.",
+          "isCorrect": false,
+          "rationale": "La loi française protège les personnes prostituées et sanctionne au contraire les acheteurs d'actes sexuels ainsi que les proxénètes."
+        },
+        {
+          "text": "La prostitution est autorisée sous réserve d'obtenir une patente commerciale auprès du tribunal de commerce.",
+          "isCorrect": false,
+          "rationale": "L'achat d'un acte sexuel ne constitue pas un commerce légal en France et fait l'objet d'une interdiction pénale."
+        }
+      ],
+      "hint": "Pensez aux mesures législatives visant à lutter contre la traite des êtres humains et l'exploitation sexuelle en ciblant la demande."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Sur votre lieu de travail ou dans les transports, un collègue ou un usager vous impose de manière répétée des propos, remarques ou chantage à connotation sexuelle ou sexiste sans votre consentement. Comment cette infraction est-elle définie ?",
+      "answerOptions": [
+        {
+          "text": "Il s'agit de harcèlement sexuel, une forme de violence sexuelle interdite et sanctionnée par la loi.",
+          "isCorrect": true,
+          "rationale": "L'imposition répétée de propos ou comportements à connotation sexuelle ou sexiste sans consentement constitue le délit de harcèlement sexuel."
+        },
+        {
+          "text": "Il s'agit d'une simple liberté d'expression garantie par la Constitution dans le cadre professionnel.",
+          "isCorrect": false,
+          "rationale": "La liberté d'expression est limitée par la loi et ne saurait justifier des propos ou agissements à caractère sexuel imposés à autrui."
+        },
+        {
+          "text": "Il s'agit d'une contravention mineure qui ne peut faire l'objet d'aucune plainte auprès des services de police.",
+          "isCorrect": false,
+          "rationale": "Le harcèlement sexuel est un délit puni par la loi qui peut donner lieu à un dépôt de plainte au commissariat ou en gendarmerie."
+        },
+        {
+          "text": "Il s'agit d'un manquement administratif qui relève uniquement du règlement intérieur de l'entreprise sans portée pénale.",
+          "isCorrect": false,
+          "rationale": "Le harcèlement sexuel tombe sous le coup de la loi pénale française et dépasse le simple cadre disciplinaire interne."
+        }
+      ],
+      "hint": "Identifiez l'infraction caractérisée par des remarques, sifflements ou chantages sexuels répétés et non désirés."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Lors d'un événement public, les autorités décident d'établir des périmètres de sécurité et de contrôler l'accès des personnes. Au nom de quel principe légal l'État peut-il ainsi encadrer temporairement certaines libertés individuelles ?",
+      "answerOptions": [
+        {
+          "text": "Au nom de la défense de l'ordre public, de la sécurité et de la protection des droits d'autrui.",
+          "isCorrect": true,
+          "rationale": "L'article 4 de la Déclaration des droits de l'homme et du citoyen rappelle que la liberté d'un individu s'arrête là où elle nuit à autrui ou porte atteinte à l'ordre et à la sécurité publics."
+        },
+        {
+          "text": "Au nom de la suppression définitive des droits fondamentaux pour l'ensemble des résidents.",
+          "isCorrect": false,
+          "rationale": "Les limites apportées aux libertés sont strictement encadrées et temporaires; elles visent à protéger la société et non à abolir les droits."
+        },
+        {
+          "text": "Afin de retirer la nationalité française aux organisateurs de l'événement.",
+          "isCorrect": false,
+          "rationale": "L'encadrement des libertés individuelles pour des raisons de sécurité publique n'a pas de rapport direct avec les procédures de déchéance de nationalité."
+        },
+        {
+          "text": "Afin de rendre payant l'accès à l'école publique et aux hôpitaux du secteur.",
+          "isCorrect": false,
+          "rationale": "La préservation de l'ordre public est destinée à garantir la sécurité collective, sans remettre en cause la gratuité des services publics essentiels."
+        }
+      ],
+      "hint": "Réfléchissez au motif légitime permettant à l'autorité publique d'assurer la tranquillité, la salubrité et la sécurité de tous dans l'espace collectif."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Une personne subit des violences psychologiques et physiques répétées de la part de son conjoint au domicile. Elle souhaite demander de l'aide et être orientée gratuitement en toute confidentialité. Quel numéro national d'urgence spécialisé doit-elle appeler ?",
+      "answerOptions": [
+        {
+          "text": "Le 3919, le numéro national d'écoute et d'orientation pour les femmes victimes de violences conjugales.",
+          "isCorrect": true,
+          "rationale": "Le 3919 est le numéro de référence gratuit et confidentiel pour écouter, informer et orienter les victimes de violences au sein du couple."
+        },
+        {
+          "text": "Le 119, qui est réservé uniquement aux démarches relatives au tri des déchets ménagers.",
+          "isCorrect": false,
+          "rationale": "Le 119 est le numéro d'urgence dédié à la prévention de l'enfance en danger et non à la gestion des ordures."
+        },
+        {
+          "text": "Le 3018, qui est le service en ligne de paiement des impôts sur le revenu.",
+          "isCorrect": false,
+          "rationale": "Le 3018 est le numéro d'urgence destiné au signalement du harcèlement scolaire."
+        },
+        {
+          "text": "Le 115, qui sert exclusivement à faire une demande de passeport en préfecture.",
+          "isCorrect": false,
+          "rationale": "Le 115 est le numéro dédié à l'hébergement d'urgence sociale et non aux démarches de titres d'identité."
+        }
+      ],
+      "hint": "Pensez au numéro d'appel spécifique d'aide aux victimes de violences au sein du couple mentionné dans la documentation officielle."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Un couple marié résidant en France traverse une crise grave. L'un des deux époux souhaite engager une procédure pour mettre fin au mariage, mais l'autre s'y oppose. Que garantit le principe de liberté conjugale en droit français ?",
+      "answerOptions": [
+        {
+          "text": "Chaque conjoint conserve la liberté individuelle de rompre l'union (divorce) même en l'absence de faute ou d'accord de l'autre partenaire.",
+          "isCorrect": true,
+          "rationale": "La liberté conjugale garantit aussi bien le droit de s'unir que le droit de mettre fin au mariage, au PACS ou au concubinage."
+        },
+        {
+          "text": "Le divorce est interdit en France si les deux époux n'ont pas obtenu l'accord préalable de leurs parents respectifs.",
+          "isCorrect": false,
+          "rationale": "Les adultes majeurs disposent d'une autonomie juridique pleine pour décider de leur situation conjugale sans autorisation parentale."
+        },
+        {
+          "text": "La séparation nécessite obligatoirement l'accord écrit préalable du maire de la commune de résidence.",
+          "isCorrect": false,
+          "rationale": "La rupture du mariage relève de la liberté des individus et des procédures judiciaires de divorce, non d'un pouvoir discrétionnaire du maire."
+        },
+        {
+          "text": "Une personne mariée perd son droit d'avoir un emploi si elle décide de divorcer.",
+          "isCorrect": false,
+          "rationale": "Le droit au travail est un droit fondamental garanti indépendamment du statut matrimonial ou du choix de divorcer."
+        }
+      ],
+      "hint": "Considérez les libertés individuelles au sein du couple concernant le choix d'unir sa vie ou d'y mettre un terme."
+    }
+  ]
+}

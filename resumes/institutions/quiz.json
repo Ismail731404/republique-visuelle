@@ -1,0 +1,383 @@
+{
+  "title": "Civics Quiz",
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "question": "En cas de désaccord persistant entre l'Assemblée nationale et le Sénat au cours de la navette parlementaire, quelle institution dispose du dernier mot pour valider définitivement une loi ?",
+      "answerOptions": [
+        {
+          "text": "Le Président de la République",
+          "isCorrect": false,
+          "rationale": "Le Président de la République promulgue la loi une fois celle-ci adoptée par le Parlement, mais il ne vote pas les lois et n'a pas le dernier mot en cas de désaccord parlementaire."
+        },
+        {
+          "text": "L'Assemblée nationale",
+          "isCorrect": true,
+          "rationale": "Si la commission mixte paritaire ne parvient pas à un accord entre députés et sénateurs, l'Assemblée nationale possède le dernier mot dans le processus législatif."
+        },
+        {
+          "text": "Le Conseil constitutionnel",
+          "isCorrect": false,
+          "rationale": "Le Conseil constitutionnel est chargé de vérifier la conformité des textes de loi à la Constitution, et non de trancher les désaccords politiques entre les deux chambres."
+        },
+        {
+          "text": "Le Conseil d'État",
+          "isCorrect": false,
+          "rationale": "Le Conseil d'État donne des avis juridiques sur les projets de loi du Gouvernement avant leur dépôt, mais il ne participe pas au vote de la loi."
+        }
+      ],
+      "hint": "Pensez à la chambre parlementaire dont les membres (les députés) sont directement élus au suffrage universel par l'ensemble des citoyens français."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Marc souhaite inscrire son enfant de 4 ans à l'école maternelle publique de son quartier. À quelle collectivité territoriale doit-il s'adresser pour cette démarche administrative ?",
+      "answerOptions": [
+        {
+          "text": "Le Département",
+          "isCorrect": false,
+          "rationale": "Le Département est responsable de la gestion, de la construction et de l'entretien des collèges, pas des écoles maternelles."
+        },
+        {
+          "text": "La Région",
+          "isCorrect": false,
+          "rationale": "La Région prend en charge les lycées, le développement économique ainsi que les transports régionaux."
+        },
+        {
+          "text": "La Commune",
+          "isCorrect": true,
+          "rationale": "Dans le cadre de la décentralisation, la commune gère les écoles maternelles et primaires ainsi que les services de proximité."
+        },
+        {
+          "text": "La Préfecture",
+          "isCorrect": false,
+          "rationale": "La Préfecture est un service déconcentré de l'État s'occupant des titres de séjour, des cartes d'identité et de la sécurité, et non de la scolarité primaire."
+        }
+      ],
+      "hint": "Considérez la collectivité locale la plus proche du quotidien des citoyens, dirigée par le maire."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Où se situe le siège officiel du Parlement européen, où se réunissent les eurodéputés pour voter les textes de loi à l'échelle de l'Union européenne ?",
+      "answerOptions": [
+        {
+          "text": "Bruxelles",
+          "isCorrect": false,
+          "rationale": "Bruxelles accueille le siège de la Commission européenne et du Conseil de l'Union européenne, mais pas le siège officiel du Parlement."
+        },
+        {
+          "text": "Strasbourg",
+          "isCorrect": true,
+          "rationale": "Strasbourg est le siège officiel du Parlement européen, où se trouve son hémicycle principal."
+        },
+        {
+          "text": "Luxembourg",
+          "isCorrect": false,
+          "rationale": "Luxembourg héberge la Cour de justice de l'Union européenne."
+        },
+        {
+          "text": "Francfort",
+          "isCorrect": false,
+          "rationale": "Francfort est la ville où se trouve le siège de la Banque centrale européenne."
+        }
+      ],
+      "hint": "Il s'agit d'une grande ville française située en Alsace, symbole de la réconciliation franco-allemande."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Elena a 25 ans, vit en France depuis 10 ans et possède la nationalité espagnole. Souhaitant s'investir dans la vie démocratique, peut-elle voter à l'élection présidentielle française ?",
+      "answerOptions": [
+        {
+          "text": "Oui, car elle réside en France depuis plus de 6 mois et possède la citoyenneté européenne.",
+          "isCorrect": false,
+          "rationale": "La citoyenneté européenne permet de voter aux élections municipales et européennes, mais pas à l'élection présidentielle d'un autre État membre."
+        },
+        {
+          "text": "Non, car il faut obligatoirement posséder la nationalité française pour voter à l'élection présidentielle.",
+          "isCorrect": true,
+          "rationale": "Pour participer aux élections nationales françaises (présidentielles et législatives), il est indispensable d'avoir la nationalité française."
+        },
+        {
+          "text": "Oui, à condition d'obtenir une autorisation spéciale auprès du préfet de son département.",
+          "isCorrect": false,
+          "rationale": "Le droit de vote dépend de critères constitutionnels stricts (nationalité, âge, inscription) et ne peut pas être accordé par dérogation préfectorale."
+        },
+        {
+          "text": "Non, car elle doit obligatoirement avoir au moins 30 ans pour voter à ce scrutin.",
+          "isCorrect": false,
+          "rationale": "L'âge légal pour être électeur en France est fixé à 18 ans pour toutes les élections."
+        }
+      ],
+      "hint": "Distinguez les élections réservées exclusivement aux citoyens français de celles ouvertes aux ressortissants de l'UE."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "En France, quel pouvoir est chargé d'élaborer, de discuter et de voter les lois ?",
+      "answerOptions": [
+        {
+          "text": "Le pouvoir exécutif",
+          "isCorrect": false,
+          "rationale": "Le pouvoir exécutif (Président et Gouvernement) applique les lois et conduit la politique nationale."
+        },
+        {
+          "text": "Le pouvoir législatif",
+          "isCorrect": true,
+          "rationale": "Le pouvoir législatif, exercé par le Parlement (Assemblée nationale et Sénat), a pour rôle d'élaborer et de voter les lois."
+        },
+        {
+          "text": "L'autorité judiciaire",
+          "isCorrect": false,
+          "rationale": "L'autorité judiciaire contrôle le respect des lois et rend la justice de façon indépendante."
+        },
+        {
+          "text": "Le pouvoir préfectoral",
+          "isCorrect": false,
+          "rationale": "Les préfets représentent l'État au niveau local et dépendent du pouvoir exécutif, ils ne votent pas les lois."
+        }
+      ],
+      "hint": "Ce pouvoir est exercé par les représentants du peuple réunis au sein des deux chambres du Parlement."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Sarah doit faire une demande pour renouveler son titre de séjour en France. Auprès de quel organisme représentant l'État dans le département doit-elle effectuer sa démarche ?",
+      "answerOptions": [
+        {
+          "text": "Le Conseil départemental",
+          "isCorrect": false,
+          "rationale": "Le Conseil départemental est une collectivité locale décentralisée gérant les aides sociales et les collèges, pas la délivrance des titres de séjour."
+        },
+        {
+          "text": "La Préfecture",
+          "isCorrect": true,
+          "rationale": "Le Préfet dirige les services de l'État dans le département et la Préfecture est chargée de délivrer les titres et autorisations administratives."
+        },
+        {
+          "text": "La Mairie",
+          "isCorrect": false,
+          "rationale": "La Mairie s'occupe des services de proximité communaux (état civil, écoles primaires), mais la gestion de l'immigration et des titres de séjour relève des services de l'État."
+        },
+        {
+          "text": "Le Tribunal administratif",
+          "isCorrect": false,
+          "rationale": "Le Tribunal administratif est une juridiction chargée de trancher les litiges entre les citoyens et l'administration, et non de délivrer les titres administratifs initiaux."
+        }
+      ],
+      "hint": "Cherchez l'institution dirigée par le représentant officiel du Gouvernement dans le département."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Quel compositeur est l'auteur de la musique de l'« Ode à la joie », devenue l'hymne officiel de l'Union européenne ?",
+      "answerOptions": [
+        {
+          "text": "Wolfgang Amadeus Mozart",
+          "isCorrect": false,
+          "rationale": "Mozart est un compositeur classique célèbre, mais il n'a pas composé l'hymne européen."
+        },
+        {
+          "text": "Ludwig van Beethoven",
+          "isCorrect": true,
+          "rationale": "L'hymne européen est tiré de la Neuvième Symphonie composée en 1823 par Ludwig van Beethoven."
+        },
+        {
+          "text": "Johann Sebastian Bach",
+          "isCorrect": false,
+          "rationale": "Bach est un compositeur de la période baroque, antérieur à la création de cette œuvre."
+        },
+        {
+          "text": "Claude Debussy",
+          "isCorrect": false,
+          "rationale": "Debussy est un compositeur français du XIXe-XXe siècle, non lié à l'hymne européen."
+        }
+      ],
+      "hint": "C'est un compositeur allemand majeur du début du XIXe siècle, créateur de la Neuvième Symphonie."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Antonio, citoyen italien résidant légalement en France depuis deux ans, souhaite exercer son droit de vote. À quels scrutins peut-il participer en France ?",
+      "answerOptions": [
+        {
+          "text": "Aux élections présidentielles et législatives",
+          "isCorrect": false,
+          "rationale": "Les élections nationales françaises sont réservées uniquement aux citoyens possédant la nationalité française."
+        },
+        {
+          "text": "Aux élections municipales et aux élections européennes",
+          "isCorrect": true,
+          "rationale": "Les citoyens des pays membres de l'Union européenne résidant en France peuvent voter aux élections municipales et européennes en s'inscrivant sur les listes électorales."
+        },
+        {
+          "text": "À toutes les élections françaises sans restriction",
+          "isCorrect": false,
+          "rationale": "La citoyenneté européenne ne confère pas un droit de vote universel pour les scrutins nationaux d'un autre pays."
+        },
+        {
+          "text": "À aucune élection tant qu'il n'a pas la nationalité française",
+          "isCorrect": false,
+          "rationale": "Les traités européens accordent spécifiquement aux ressortissants communautaires le droit de vote local (municipal) et européen dans leur pays de résidence."
+        }
+      ],
+      "hint": "Rappelez-vous des droits électoraux attachés à la citoyenneté européenne instituée par le traité de Maastricht."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "En France, quelle est la durée du mandat du maire et des conseillers municipaux élus lors des élections municipales ?",
+      "answerOptions": [
+        {
+          "text": "5 ans",
+          "isCorrect": false,
+          "rationale": "Le mandat de 5 ans concerne le Président de la République et les députés de l'Assemblée nationale."
+        },
+        {
+          "text": "6 ans",
+          "isCorrect": true,
+          "rationale": "Les élus municipaux (maire et conseillers municipaux) sont élus pour un mandat de 6 ans au suffrage direct."
+        },
+        {
+          "text": "3 ans",
+          "isCorrect": false,
+          "rationale": "La durée de 3 ans correspond à la fréquence de renouvellement par moitié du Sénat, et non au mandat municipal."
+        },
+        {
+          "text": "7 ans",
+          "isCorrect": false,
+          "rationale": "Le septennat était l'ancienne durée du mandat présidentiel avant la réforme de l'an 2000."
+        }
+      ],
+      "hint": "Les conseillers municipaux, départementaux et régionaux partagent tous la même durée de mandat local."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Quel traité fondamental, signé en 1992, a officiellement créé l'Union européenne et instauré la citoyenneté européenne ?",
+      "answerOptions": [
+        {
+          "text": "Le traité de Paris",
+          "isCorrect": false,
+          "rationale": "Le traité de Paris a créé la CECA (Communauté européenne du charbon et de l'acier) en 1951."
+        },
+        {
+          "text": "Le traité de Rome",
+          "isCorrect": false,
+          "rationale": "Le traité de Rome a fondé la CEE (Communauté économique européenne) en 1957."
+        },
+        {
+          "text": "Le traité de Maastricht",
+          "isCorrect": true,
+          "rationale": "Le traité de Maastricht, signé en 1992, marque la naissance de l'Union européenne et garantit la libre circulation des personnes, des biens et des capitaux."
+        },
+        {
+          "text": "Le traité de Lisbonne",
+          "isCorrect": false,
+          "rationale": "Le traité de Lisbonne a été signé en 2007 pour modifier et adapter le fonctionnement des institutions existantes."
+        }
+      ],
+      "hint": "Ce traité porte le nom d'une ville située aux Pays-Bas."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Pendant une campagne électorale, un citoyen constate que les candidats de petits partis politiques disposent également d'un temps de parole garanti dans les médias audiovisuels. Quel principe protège cette règle ?",
+      "answerOptions": [
+        {
+          "text": "La séparation des pouvoirs judiciaire et exécutif",
+          "isCorrect": false,
+          "rationale": "La séparation des pouvoirs garantit l'indépendance de la justice vis-à-vis du gouvernement, sans régir les règles de temps de parole dans les médias."
+        },
+        {
+          "text": "Le pluralisme des partis politiques et l'équité d'expression",
+          "isCorrect": true,
+          "rationale": "La loi garantit le pluralisme politique et impose aux médias d'assurer une expression équitable entre les différentes opinions et formations politiques."
+        },
+        {
+          "text": "Le principe du découpage administratif",
+          "isCorrect": false,
+          "rationale": "Le découpage administratif concerne l'organisation territoriale (communes, départements, régions)."
+        },
+        {
+          "text": "La décentralisation des compétences de l'État",
+          "isCorrect": false,
+          "rationale": "La décentralisation est le transfert de compétences de l'État vers les collectivités territoriales."
+        }
+      ],
+      "hint": "Pensez au principe constitutionnel qui assure la diversité des opinions politiques dans une démocratie."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Dans le cadre de la répartition des compétences éducatives en France, quelle collectivité territoriale est responsable de la construction, de l'entretien et de la gestion des lycées ?",
+      "answerOptions": [
+        {
+          "text": "La Commune",
+          "isCorrect": false,
+          "rationale": "La commune prend en charge les écoles maternelles et primaires."
+        },
+        {
+          "text": "Le Département",
+          "isCorrect": false,
+          "rationale": "Le département gère les collèges."
+        },
+        {
+          "text": "La Région",
+          "isCorrect": true,
+          "rationale": "Dans le cadre de la décentralisation, la Région est chargée d'aménager le territoire, de favoriser l'économie et de gérer les lycées."
+        },
+        {
+          "text": "Le Conseil constitutionnel",
+          "isCorrect": false,
+          "rationale": "Le Conseil constitutionnel vérifie la conformité des lois à la Constitution et ne gère aucun établissement scolaire."
+        }
+      ],
+      "hint": "Chaque niveau de collectivité s'occupe d'un niveau d'enseignement : les écoles pour la commune, les collèges pour le département, et cette collectivité pour les lycées."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Une fois qu'un texte de loi est définitivement adopté par le Parlement, dans quel délai le Président de la République doit-il le promulguer pour qu'il entre en vigueur ?",
+      "answerOptions": [
+        {
+          "text": "7 jours",
+          "isCorrect": false,
+          "rationale": "Sept jours est un délai trop court par rapport au délai constitutionnel de 15 jours fixé pour la promulgation."
+        },
+        {
+          "text": "15 jours",
+          "isCorrect": true,
+          "rationale": "Le texte de loi adopté est validé et signé par le Président de la République dans un délai de 15 jours avant sa publication au Journal officiel."
+        },
+        {
+          "text": "1 mois",
+          "isCorrect": false,
+          "rationale": "Un mois dépasse la période limite accordée au Président de la République pour signer le texte."
+        },
+        {
+          "text": "6 mois",
+          "isCorrect": false,
+          "rationale": "Un délai de six mois retarderait excessivement l'application de la volonté générale exprimée par le Parlement."
+        }
+      ],
+      "hint": "Il s'agit d'un délai d'environ deux semaines durant lequel le texte peut aussi être soumis au Conseil constitutionnel."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "De combien d'étoiles jaunes formant un cercle sur fond bleu le drapeau officiel de l'Union européenne est-il composé ?",
+      "answerOptions": [
+        {
+          "text": "6 étoiles",
+          "isCorrect": false,
+          "rationale": "Six correspond au nombre de pays fondateurs de la CEE en 1957, mais pas au nombre d'étoiles sur le drapeau."
+        },
+        {
+          "text": "12 étoiles",
+          "isCorrect": true,
+          "rationale": "Le drapeau européen comporte 12 étoiles dorées en cercle, symbole d'unité, de solidarité et de perfection, indépendamment du nombre de pays membres."
+        },
+        {
+          "text": "27 étoiles",
+          "isCorrect": false,
+          "rationale": "27 est le nombre d'États membres de l'Union européenne au 1er janvier 2025, mais le drapeau n'ajoute pas d'étoile lors des élargissements."
+        },
+        {
+          "text": "15 étoiles",
+          "isCorrect": false,
+          "rationale": "Quinze ne correspond ni au nombre d'étoiles sur le drapeau ni à l'effectif actuel des États membres."
+        }
+      ],
+      "hint": "Ce nombre fixe symbolise la perfection et l'unité, tout comme les heures du cadran d'une montre."
+    }
+  ]
+}

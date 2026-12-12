@@ -1,0 +1,329 @@
+{
+  "title": "Civic Quiz",
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "question": "Que signifie l'article 4 de la Déclaration des Droits de l'Homme et du Citoyen de 1789, selon lequel « la liberté consiste à pouvoir faire tout ce qui ne nuit pas à autrui » ?",
+      "answerOptions": [
+        {
+          "text": "La liberté individuelle s'arrête là où elle commence à porter atteinte aux droits, à la sécurité ou à la tranquillité des autres.",
+          "isCorrect": true,
+          "rationale": "Ce principe établit que les droits de chacun sont délimités par le respect des droits d'autrui et la préservation de l'ordre public."
+        },
+        {
+          "text": "Chacun est libre d'agir selon ses désirs sans aucune restriction légale ni contrainte sociale.",
+          "isCorrect": false,
+          "rationale": "La liberté sans limite nuirait à la vie en société et à la sécurité des autres citoyens."
+        },
+        {
+          "text": "Seul l'État peut restreindre les libertés sans avoir à justifier d'un motif d'intérêt général.",
+          "isCorrect": false,
+          "rationale": "Les restrictions aux libertés doivent impérativement être motivées par la loi et la défense de l'intérêt général ou de l'ordre public."
+        },
+        {
+          "text": "Les libertés individuelles sont absolues et ne peuvent subir aucune limitation en société.",
+          "isCorrect": false,
+          "rationale": "Les libertés ne sont pas absolues, car l'exercice des droits de chacun doit s'accorder avec la protection de l'ensemble de la collectivité."
+        }
+      ],
+      "hint": "Réfléchissez à l'équilibre nécessaire entre la liberté personnelle et le respect de la vie collective."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Dans un couple, un conjoint interdit à l'autre de travailler, refuse qu'il possède son propre compte bancaire et contrôle la moindre de ses dépenses. De quel type de violence s'agit-il ?",
+      "answerOptions": [
+        {
+          "text": "Une violence économique.",
+          "isCorrect": true,
+          "rationale": "La violence économique consiste à priver son partenaire d'autonomie financière pour exercer une domination et un contrôle sur sa vie."
+        },
+        {
+          "text": "Une simple organisation financière du ménage autorisée par le mariage.",
+          "isCorrect": false,
+          "rationale": "La loi garantit l'autonomie financière de chaque individu, et le contrôle abusif des ressources financières d'un partenaire constitue une infraction."
+        },
+        {
+          "text": "Une violence exclusivement morale sans portée juridique.",
+          "isCorrect": false,
+          "rationale": "La violence économique est une forme de violence reconnue et interdite par la loi au même titre que les autres violences."
+        },
+        {
+          "text": "Une atteinte à la seule liberté de circulation.",
+          "isCorrect": false,
+          "rationale": "Bien qu'elle restreigne l'autonomie, cette conduite vise spécifiquement le contrôle de l'argent et des moyens de subsistance."
+        }
+      ],
+      "hint": "Considérez le domaine spécifique sur lequel porte le contrôle abusif du partenaire."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Parmi les propositions suivantes, laquelle constitue un devoir spécifique réservé aux citoyens français, contrairement aux résidents étrangers ?",
+      "answerOptions": [
+        {
+          "text": "La possibilité d'être tiré au sort pour siéger comme juré lors d'un procès en cour d'assises.",
+          "isCorrect": true,
+          "rationale": "La participation directe à l'administration de la justice en tant que juré d'assises est liée à la citoyenneté française et à la possession des droits civiques."
+        },
+        {
+          "text": "L'obligation de déclarer et de payer ses impôts en France.",
+          "isCorrect": false,
+          "rationale": "Toute personne résidant en France et disposant de revenus doit contribuer aux impôts, quelle que soit sa nationalité."
+        },
+        {
+          "text": "L'obligation de porter assistance à une personne en danger.",
+          "isCorrect": false,
+          "rationale": "Le devoir d'assistance à personne en danger s'impose à toute personne présente sur le territoire français."
+        },
+        {
+          "text": "Le devoir de respecter les lois et de préserver l'environnement.",
+          "isCorrect": false,
+          "rationale": "Le respect des lois et la protection de l'environnement sont des obligations communes à l'ensemble des résidents français."
+        }
+      ],
+      "hint": "Identifiez l'obligation qui découle directement de la possession des droits civiques et politiques."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Un voisin entend régulièrement des cris et suspecte qu'un enfant mineur subit des maltraitances physiques et des humiliations graves. Quel numéro gratuit et joignable 24h/24 peut-il appeler pour signaler cette situation ?",
+      "answerOptions": [
+        {
+          "text": "Le 119 (Allô Enfance en danger).",
+          "isCorrect": true,
+          "rationale": "Le 119 est le numéro national dédié à la prévention et au signalement des situations d'enfants en danger ou en risque de l'être."
+        },
+        {
+          "text": "Le 115.",
+          "isCorrect": false,
+          "rationale": "Le 115 est le numéro d'urgence dédié à la prise en charge et à l'hébergement des personnes sans abri."
+        },
+        {
+          "text": "Le 3919.",
+          "isCorrect": false,
+          "rationale": "Le 3919 est le numéro d'écoute et d'orientation spécifiquement destiné aux femmes victimes de violences conjugales ou sexistes."
+        },
+        {
+          "text": "Le 3018.",
+          "isCorrect": false,
+          "rationale": "Le 3018 est la ligne d'assistance dédiée spécifiquement aux victimes de harcèlement scolaire et de cyberharcèlement."
+        }
+      ],
+      "hint": "Pensez au service d'urgence spécialisé dans la protection des mineurs vulnérables."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "En droit français, quelle règle fondamentale régit la notion de consentement lors d'un acte sexuel ?",
+      "answerOptions": [
+        {
+          "text": "Le consentement doit être réciproque, libre, clair et peut être retiré à tout moment.",
+          "isCorrect": true,
+          "rationale": "Tout rapprochement intime nécessite l'accord explicite et continu des deux partenaires, sachant que l'absence de refus explicite ou le silence ne valent pas consentement."
+        },
+        {
+          "text": "Le silence d'une personne vaut consentement légal tant qu'il n'y a pas de résistance physique.",
+          "isCorrect": false,
+          "rationale": "Le silence ou l'incapacité de répondre ne constituent en aucun cas un accord donné."
+        },
+        {
+          "text": "Le consentement donné au début d'une relation amoureuse demeure valable pour tous les actes futurs.",
+          "isCorrect": false,
+          "rationale": "Le consentement est temporaire et spécifique à un acte donné ; il doit être renouvelé et peut être révoqué à tout moment."
+        },
+        {
+          "text": "Le consentement n'est exigé que pour les personnes qui ne sont pas mariées ensemble.",
+          "isCorrect": false,
+          "rationale": "Personne n'a le droit d'imposer un acte sexuel non désiré, y compris au sein du couple ou du mariage."
+        }
+      ],
+      "hint": "Considérez les caractéristiques d'un accord véritablement partagé et révocable."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Que prévoit la loi française concernant les mutilations sexuelles féminines comme l'excision ?",
+      "answerOptions": [
+        {
+          "text": "Elles sont strictement interdites et sévèrement punies, y compris si les faits sont commis à l'étranger.",
+          "isCorrect": true,
+          "rationale": "La loi française protège l'intégrité physique de la personne et interdit toute mutilation, même commise hors du territoire national."
+        },
+        {
+          "text": "Elles sont tolérées si elles répondent à des coutumes ou traditions familiales anciennes.",
+          "isCorrect": false,
+          "rationale": "Aucune coutume ni tradition ne peut justifier une atteinte aux droits fondamentaux et à la santé d'une personne."
+        },
+        {
+          "text": "Elles sont permises à condition qu'un accord parental explicite ait été signé.",
+          "isCorrect": false,
+          "rationale": "Les parents ont le devoir de protéger les droits fondamentaux de leur enfant et ne peuvent autoriser un acte illégal."
+        },
+        {
+          "text": "Elles ne sont poursuivies que si la victime dépose plainte à sa majorité.",
+          "isCorrect": false,
+          "rationale": "Il s'agit de crimes pénalement poursuivis par la justice dès le signalement des faits."
+        }
+      ],
+      "hint": "Rappelez-vous la portée de la protection accordée par la loi française à l'intégrité physique."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Une personne étrangère installée en France voit son titre de séjour arriver à sa date de fin de validité. Que doit-elle faire pour se conformer aux lois françaises ?",
+      "answerOptions": [
+        {
+          "text": "Demander le renouvellement de son titre de séjour avant son expiration pour demeurer en situation régulière.",
+          "isCorrect": true,
+          "rationale": "Le respect des conditions de séjour régulier impose de renouveler ses documents administratifs dans les délais prévus par la loi."
+        },
+        {
+          "text": "Attendre un contrôle d'identité pour solliciter la mise à jour de ses papiers.",
+          "isCorrect": false,
+          "rationale": "C'est au résident d'entreprendre les démarches requises dans les temps, sous peine de se retrouver en situation irrégulière."
+        },
+        {
+          "text": "Considérer que son titre est prolongé automatiquement sans démarche nécessaire.",
+          "isCorrect": false,
+          "rationale": "Le renouvellement d'un titre de séjour n'est jamais tacite et exige une démarche administrative volontaire."
+        },
+        {
+          "text": "Demander obligatoirement la nationalité française le jour même de l'expiration.",
+          "isCorrect": false,
+          "rationale": "La demande de nationalité répond à des critères spécifiques et ne remplace pas l'obligation de maintenir un titre de séjour valide."
+        }
+      ],
+      "hint": "Pensez aux démarches exigées pour conserver un statut légal sur le territoire."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Selon la Charte de l'environnement de 2004, quel est le devoir dévolu à chaque personne résidant en France ?",
+      "answerOptions": [
+        {
+          "text": "Prendre part à la préservation et à l'amélioration de l'environnement.",
+          "isCorrect": true,
+          "rationale": "L'article 2 de la Charte énonce que la protection du cadre de vie et de la nature est un devoir citoyen partagé par tous."
+        },
+        {
+          "text": "Déléger la protection de la nature exclusivement aux collectivités territoriales.",
+          "isCorrect": false,
+          "rationale": "Même si les autorités publiques ont des responsabilités, la responsabilité environnementale incombe également à chaque individu."
+        },
+        {
+          "text": "Participer financièrement à des associations écologiques privées.",
+          "isCorrect": false,
+          "rationale": "Le devoir légal concerne les comportements et actions de préservation au quotidien, pas une adhésion financière à des associations."
+        },
+        {
+          "text": "Utiliser prioritairement les ressources naturelles pour favoriser le commerce local.",
+          "isCorrect": false,
+          "rationale": "La Charte vise un développement durable qui préserve les ressources pour les générations futures."
+        }
+      ],
+      "hint": "Recherchez l'article de la Charte qui traite du rôle individuel de chacun envers le milieu naturel."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Une personne est victime de violences physiques et psychologiques de la part de son conjoint. Elle souhaite obtenir une écoute attentive, des informations sur ses droits et un accompagnement anonyme. Quel numéro national doit-elle composer ?",
+      "answerOptions": [
+        {
+          "text": "Le 3919.",
+          "isCorrect": true,
+          "rationale": "Le 3919 est le numéro national de référence, gratuit et confidentiel, destiné aux femmes victimes de violences conjugales et à leur entourage."
+        },
+        {
+          "text": "Le 115.",
+          "isCorrect": false,
+          "rationale": "Le 115 est destiné à la recherche de solutions d'hébergement d'urgence pour les personnes sans abri."
+        },
+        {
+          "text": "Le 3018.",
+          "isCorrect": false,
+          "rationale": "Le 3018 est le numéro dédié à la lutte contre les violences numériques et le harcèlement en milieu scolaire."
+        },
+        {
+          "text": "Le 196.",
+          "isCorrect": false,
+          "rationale": "Le 196 est le numéro d'urgence réservé au secours en mer."
+        }
+      ],
+      "hint": "Cherchez le numéro spécifique d'écoute pour les violences au sein du couple."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Que garantit le principe fondamental de la dignité humaine tel qu'il est inscrit dans les textes juridiques européens et français ?",
+      "answerOptions": [
+        {
+          "text": "Chaque personne possède une valeur intrinsèque et mérite un respect inconditionnel, sans jamais être traitée comme un objet.",
+          "isCorrect": true,
+          "rationale": "La dignité humaine constitue le socle inaliénable de tous les droits fondamentaux, protégeant l'être humain contre tout traitement dégradant."
+        },
+        {
+          "text": "La dignité dépend de la nationalité, de la situation financière et du comportement civique de la personne.",
+          "isCorrect": false,
+          "rationale": "La dignité humaine est inconditionnelle et s'applique à tout être humain, indépendamment de son statut ou de sa condition."
+        },
+        {
+          "text": "Ce principe autorise la commercialisation d'organes humains s'il existe un accord contractuel écrit.",
+          "isCorrect": false,
+          "rationale": "Le corps humain ne peut être une source de profit, ce qui découle directement de la protection de l'intégrité et de la dignité."
+        },
+        {
+          "text": "Le principe de dignité ne s'applique qu'aux citoyens majeurs jouissant de l'intégralité de leurs droits politiques.",
+          "isCorrect": false,
+          "rationale": "Les droits fondamentaux liés à la dignité s'appliquent à tous dès la naissance, sans distinction d'âge ou de nationalité."
+        }
+      ],
+      "hint": "Pensez au caractère absolu de la valeur de l'être humain, indépendamment de toute considération matérielle."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Quelle est la position de la législation française concernant la prostitution et le recours aux prestations sexuelles tarifées ?",
+      "answerOptions": [
+        {
+          "text": "L'achat d'actes sexuels est strictement interdit par la loi et puni par des sanctions pénales.",
+          "isCorrect": true,
+          "rationale": "La loi française pénalise les clients qui achètent des actes sexuels afin de lutter contre le proxénétisme et la traite des êtres humains."
+        },
+        {
+          "text": "L'achat d'actes sexuels est autorisé à condition d'être effectué dans un établissement réservé.",
+          "isCorrect": false,
+          "rationale": "Il n'existe pas d'établissements autorisés pour l'achat d'actes sexuels en France."
+        },
+        {
+          "text": "Le recours aux prestations sexuelles est entièrement libre pour tous les adultes consentants.",
+          "isCorrect": false,
+          "rationale": "La loi interdit expressément l'achat d'actes sexuels sur l'ensemble du territoire."
+        },
+        {
+          "text": "Seules les personnes étrangères sont verbalisées en cas d'achat d'actes sexuels.",
+          "isCorrect": false,
+          "rationale": "L'interdiction légale de l'achat d'actes sexuels s'applique à toute personne sur le sol français, sans distinction de nationalité."
+        }
+      ],
+      "hint": "Considérez les règles légales visant l'acheteur d'actes sexuels en France."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Afin de préserver la sécurité et l'ordre public, quelle règle s'impose concernant les tenues vestimentaires dans l'espace public en France ?",
+      "answerOptions": [
+        {
+          "text": "Il est interdit de porter une tenue destinée à dissimuler son visage dans l'espace public.",
+          "isCorrect": true,
+          "rationale": "Pour des raisons de sécurité publique et de vie en société, la loi interdit le port de vêtements visant à cacher le visage dans les lieux publics."
+        },
+        {
+          "text": "Il est obligatoire de porter une tenue de couleur claire lors des déplacements piétons nocturnes.",
+          "isCorrect": false,
+          "rationale": "Les règles de sécurité routière recommandent d'être visible mais n'imposent pas une couleur vestimentaire aux piétons."
+        },
+        {
+          "text": "Les contraintes vestimentaires ne s'appliquent qu'aux usagers des transports en commun.",
+          "isCorrect": false,
+          "rationale": "L'interdiction de dissimuler son visage s'applique à l'ensemble de l'espace public (rues, commerces, administrations, transports, etc.)."
+        },
+        {
+          "text": "Chaque commune décide librement des tenues autorisées ou interdites sans cadre national.",
+          "isCorrect": false,
+          "rationale": "L'interdiction de dissimuler son visage est fixée par une loi nationale s'appliquant sur tout le territoire."
+        }
+      ],
+      "hint": "Pensez aux règles de sécurité liées à la possibilité d'identifier les personnes dans les lieux ouverts à tous."
+    }
+  ]
+}

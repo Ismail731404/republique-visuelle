@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#1d3f8f"/>
+  <g transform="translate(96 120)">
+    <rect width="107" height="200" rx="14" fill="#0055a4" stroke="#fff" stroke-width="10"/>
+    <rect x="107" width="107" height="200" fill="#ffffff"/>
+    <rect x="214" width="107" height="200" rx="14" fill="#ef4135"/>
+  </g>
+  <text x="256" y="420" text-anchor="middle" font-family="system-ui, sans-serif" font-size="74" font-weight="800" fill="#fff">CIVIQUE</text>
+</svg>

@@ -1,0 +1,410 @@
+{
+  "title": "Civic Quiz",
+  "questions": [
+    {
+      "type": "multiple_choice",
+      "question": "Un locataire résidant dans un logement non meublé (hors zone tendue) souhaite donner son congé à son propriétaire. Quel est le délai de préavis légal standard qu'il doit respecter ?",
+      "answerOptions": [
+        {
+          "text": "3 mois",
+          "isCorrect": true,
+          "rationale": "Le contrat de location d'un logement vide impose un préavis standard de 3 mois au locataire pour notifier son départ, sauf dans des situations particulières."
+        },
+        {
+          "text": "1 mois",
+          "isCorrect": false,
+          "rationale": "Ce délai plus court s'applique uniquement sous certaines conditions spécifiques, comme pour les logements meublés ou situés en zone tendue."
+        },
+        {
+          "text": "6 mois",
+          "isCorrect": false,
+          "rationale": "Cette durée dépasse le délai légal imposé aux locataires, qui est fixé au maximum à trois mois en règle générale."
+        },
+        {
+          "text": "15 jours",
+          "isCorrect": false,
+          "rationale": "Cette période est trop brève et ne correspond pas au préavis de droit commun prévu par le Code du logement."
+        }
+      ],
+      "hint": "Considérez la durée de droit commun prévue pour un logement vide avant la fin effective du contrat de location."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Quelle est la durée légale du travail prise comme référence hebdomadaire pour un salarié travaillant à temps complet en France ?",
+      "answerOptions": [
+        {
+          "text": "35 heures par semaine",
+          "isCorrect": true,
+          "rationale": "Le droit du travail établit la durée légale de référence à 35 heures hebdomadaires pour l'ensemble des entreprises."
+        },
+        {
+          "text": "39 heures par semaine",
+          "isCorrect": false,
+          "rationale": "Ce chiffre correspond à une ancienne durée légale ou implique l'accomplissement d'heures supplémentaires."
+        },
+        {
+          "text": "40 heures par semaine",
+          "isCorrect": false,
+          "rationale": "Ce volume horaire est supérieur à la durée légale hebdomadaire de référence fixée par la réglementation."
+        },
+        {
+          "text": "48 heures par semaine",
+          "isCorrect": false,
+          "rationale": "Cette valeur correspond au plafond maximal absolu autorisé sur une semaine donnée, et non à la durée légale de référence."
+        }
+      ],
+      "hint": "Réfléchissez au seuil horaire à partir duquel les heures effectuées sont comptabilisées comme des heures supplémentaires."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Auprès de quel organisme une personne doit-elle adresser ses démarches pour obtenir le remboursement de ses frais de santé de base ?",
+      "answerOptions": [
+        {
+          "text": "La Caisse primaire d'Assurance maladie (CPAM)",
+          "isCorrect": true,
+          "rationale": "La CPAM fait le lien entre les usagers et l'Assurance maladie pour enregistrer les droits et verser les remboursements des soins."
+        },
+        {
+          "text": "La Banque de France",
+          "isCorrect": false,
+          "rationale": "Cette institution s'occupe de la stabilité des prix et de l'accompagnement des personnes en surendettement."
+        },
+        {
+          "text": "La préfecture du département",
+          "isCorrect": false,
+          "rationale": "La préfecture traite des titres de séjour et des démarches administratives d'état ou de citoyenneté, non de la santé."
+        },
+        {
+          "text": "La Caisse d'allocations familiales (CAF)",
+          "isCorrect": false,
+          "rationale": "Cet organisme gère les prestations sociales et familiales, mais pas la prise en charge médicale directe des actes de santé."
+        }
+      ],
+      "hint": "Pensez à l'organisme local responsable du traitement de vos feuilles de soins et du lien avec l'Assurance maladie."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "À partir de quel âge et jusqu'à quel âge l'instruction est-elle obligatoire en France pour tous les enfants ?",
+      "answerOptions": [
+        {
+          "text": "De 3 ans à 16 ans",
+          "isCorrect": true,
+          "rationale": "L'instruction est obligatoire pour tout enfant résidant en France dès l'âge de 3 ans et jusqu'à ses 16 ans."
+        },
+        {
+          "text": "De 6 ans à 18 ans",
+          "isCorrect": false,
+          "rationale": "L'obligation d'instruction commence dès l'école maternelle (3 ans) et non au cours élémentaire."
+        },
+        {
+          "text": "De 3 ans à 18 ans",
+          "isCorrect": false,
+          "rationale": "L'instruction obligatoire prend fin à 16 ans, bien que la poursuite d'études ou de formations reste possible jusqu'à la majorité."
+        },
+        {
+          "text": "De 5 ans à 15 ans",
+          "isCorrect": false,
+          "rationale": "Ces tranches d'âge ne correspondent pas aux bornes fixées par le système éducatif français."
+        }
+      ],
+      "hint": "L'instruction obligatoire débute dès l'entrée en maternelle et s'étend jusqu'à la fin de l'âge du collège."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "En France, quelle union est la seule officiellement et légalement reconnue par l'État ?",
+      "answerOptions": [
+        {
+          "text": "Le mariage civil célébré à la mairie",
+          "isCorrect": true,
+          "rationale": "Seul le mariage civil célébré par un officier d'état civil à la mairie produit des effets juridiques valables en France."
+        },
+        {
+          "text": "Le mariage uniquement religieux",
+          "isCorrect": false,
+          "rationale": "Une cérémonie religieuse n'a pas de valeur légale au regard du droit civil français sans mariage à la mairie."
+        },
+        {
+          "text": "Le mariage coutumier non enregistré",
+          "isCorrect": false,
+          "rationale": "Les unions coutumières non enregistrées auprès de l'état civil ne sont pas reconnues légalement par la République."
+        },
+        {
+          "text": "Le contrat privé sous seing privé",
+          "isCorrect": false,
+          "rationale": "Un acte privé rédigé entre personnes ne constitue pas une célébration officielle du mariage au sens de la loi."
+        }
+      ],
+      "hint": "Identifiez la cérémonie officielle républicaine célébrée par un officier d'état civil."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Quelles sanctions pénales maximales encourt un employeur qui emploie un salarié sans le déclarer (travail dissimulé) ?",
+      "answerOptions": [
+        {
+          "text": "Jusqu'à 3 ans de prison et 45 000 € d'amende",
+          "isCorrect": true,
+          "rationale": "Le travail non déclaré est interdit par la loi et expose l'employeur à des peines allant jusqu'à 3 ans de prison et 45 000 € d'amende."
+        },
+        {
+          "text": "Un simple avertissement écrit sans amende",
+          "isCorrect": false,
+          "rationale": "Le travail dissimulé constitue une infraction pénalement sanctionnée et non une simple négligence administrative sans suite."
+        },
+        {
+          "text": "Une amende forfaitaire de 150 €",
+          "isCorrect": false,
+          "rationale": "Les pénalités financières prévues par le Code du travail en cas d'emploi non déclaré sont très largement supérieures."
+        },
+        {
+          "text": "La saisie immédiate de tous ses biens personnels",
+          "isCorrect": false,
+          "rationale": "La loi prévoit des sanctions d'emprisonnement et d'amendes, mais pas la saisie automatique immédiate de l'ensemble du patrimoine."
+        }
+      ],
+      "hint": "Considérez la sévérité des pénalités prévues pour lutter contre le travail dissimulé."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Dans le cadre du parcours de soins coordonnés, quel est le rôle principal du médecin traitant ?",
+      "answerOptions": [
+        {
+          "text": "Assurer le suivi médical régulier et orienter le patient vers des spécialistes",
+          "isCorrect": true,
+          "rationale": "Le médecin traitant centralise les informations de santé, suit le patient et l'oriente au besoin vers d'autres professionnels de santé."
+        },
+        {
+          "text": "Fixer directement le montant des cotisations sociales du patient",
+          "isCorrect": false,
+          "rationale": "La fixation des prélèvements et des cotisations dépend de l'État et des caisses de Sécurité sociale, pas des médecins."
+        },
+        {
+          "text": "Remplacer l'Assurance maladie pour rembourser les consultations",
+          "isCorrect": false,
+          "rationale": "Le médecin délivre des soins et des ordonnances, tandis que la caisse d'Assurance maladie s'occupe des remboursements."
+        },
+        {
+          "text": "Délivrer les autorisations de travail et titres de séjour",
+          "isCorrect": false,
+          "rationale": "Ces démarches administratives relèvent des compétences des services de la préfecture et non de la médecine de ville."
+        }
+      ],
+      "hint": "Pensez au praticien généraliste choisi pour coordonner l'ensemble de votre dossier médical."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Quel dispositif est mis en place dans les établissements scolaires pour accompagner les élèves arrivants qui ne maîtrisent pas la langue française ?",
+      "answerOptions": [
+        {
+          "text": "Les Unités Pédagogiques pour Élèves étrangers Allophones Arrivants (UPE2A)",
+          "isCorrect": true,
+          "rationale": "L'UPE2A propose des cours de français adaptés pour permettre aux élèves allophones de s'intégrer au cursus scolaire."
+        },
+        {
+          "text": "Le dispositif OEPRE",
+          "isCorrect": false,
+          "rationale": "Le dispositif OEPRE s'adresse aux parents d'élèves étrangers pour les former au français et au fonctionnement de l'école."
+        },
+        {
+          "text": "Le Contrat d'Engagement Jeune (CEJ)",
+          "isCorrect": false,
+          "rationale": "Le CEJ est un parcours d'accompagnement vers l'emploi géré par la Mission Locale ou France Travail pour les jeunes adultes."
+        },
+        {
+          "text": "Le permis à 1 € par jour",
+          "isCorrect": false,
+          "rationale": "Ce dispositif sert au financement de la formation à la conduite automobile pour les 15-25 ans."
+        }
+      ],
+      "hint": "Ce dispositif linguistique est directement implanté à l'école pour les enfants nouvellement arrivés en France."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Combien de temps au minimum avant la fin de validité de son titre de séjour faut-il déposer sa demande de renouvellement ?",
+      "answerOptions": [
+        {
+          "text": "Au moins 3 mois avant l'expiration",
+          "isCorrect": true,
+          "rationale": "La demande de renouvellement du titre de séjour doit être effectuée au moins 3 mois avant la date de fin de validité."
+        },
+        {
+          "text": "15 jours avant l'expiration",
+          "isCorrect": false,
+          "rationale": "Ce délai est insuffisant pour permettre à la préfecture d'instruire la demande avant la fin de validité du titre."
+        },
+        {
+          "text": "6 mois après l'expiration",
+          "isCorrect": false,
+          "rationale": "Introduire une demande après l'expiration expose l'usager à des pénalités ou à la perte de ses droits de séjour."
+        },
+        {
+          "text": "Le jour exact du déménagement",
+          "isCorrect": false,
+          "rationale": "Le renouvellement d'un titre de séjour suit un calendrier lié à la date d'expiration du document, et non à un déménagement."
+        }
+      ],
+      "hint": "Anticipez le délai nécessaire à la préfecture pour traiter le dossier de renouvellement."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "En France, que désigne le terme « SMIC » dans le domaine de l'emploi ?",
+      "answerOptions": [
+        {
+          "text": "Le salaire horaire minimum en dessous duquel un salarié ne peut pas être payé",
+          "isCorrect": true,
+          "rationale": "Le Salaire Minimum Interprofessionnel de Croissance représente le montant plancher légal de la rémunération d'un travailleur."
+        },
+        {
+          "text": "Le montant maximal des cotisations sociales prélevées sur le salaire",
+          "isCorrect": false,
+          "rationale": "Le SMIC désigne un niveau minimal de rémunération garanti au salarié et non un plafond de cotisations."
+        },
+        {
+          "text": "Une aide financière accordée aux entreprises créatrices d'emploi",
+          "isCorrect": false,
+          "rationale": "Le SMIC est le salaire minimum garanti par la loi, pas un dispositif de subvention publique pour les entreprises."
+        },
+        {
+          "text": "Le montant fixe des indemnités de licenciement",
+          "isCorrect": false,
+          "rationale": "Les indemnités de rupture de contrat dépendent de l'ancienneté et du contrat de travail, distinctes du SMIC."
+        }
+      ],
+      "hint": "Il s'agit du seuil de rémunération obligatoire en dessous duquel aucun employeur ne peut rémunérer un salarié."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Quel numéro d'urgence joignable 24h/24 et 7j/7 faut-il composer par téléphone en cas de besoin médical urgent (SAMU) ?",
+      "answerOptions": [
+        {
+          "text": "Le 15",
+          "isCorrect": true,
+          "rationale": "Le 15 est le numéro d'urgence dédié au SAMU pour la prise en charge des détresses médicales."
+        },
+        {
+          "text": "Le 17",
+          "isCorrect": false,
+          "rationale": "Le 17 est réservé aux urgences de police secours pour signaler des infractions ou des agressions."
+        },
+        {
+          "text": "Le 18",
+          "isCorrect": false,
+          "rationale": "Le 18 est le numéro d'urgence des sapeurs-pompiers en cas d'incendie ou d'accident."
+        },
+        {
+          "text": "Le 115",
+          "isCorrect": false,
+          "rationale": "Le 115 concerne l'assistance sociale pour la prise en charge des personnes sans domicile fixe."
+        }
+      ],
+      "hint": "Ce numéro d'urgence à deux chiffres permet d'obtenir directement une régulation médicale d'urgence."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Où et dans quel délai doit être faite la déclaration de naissance obligatoire d'un enfant ?",
+      "answerOptions": [
+        {
+          "text": "À la mairie du lieu de naissance dans les 5 jours qui suivent la naissance",
+          "isCorrect": true,
+          "rationale": "La déclaration de naissance doit obligatoirement être réalisée dans les 5 jours suivant l'accouchement auprès de la mairie compétente."
+        },
+        {
+          "text": "À la préfecture dans les 30 jours suivant la naissance",
+          "isCorrect": false,
+          "rationale": "La déclaration d'état civil d'une naissance relève des services municipaux et doit se faire sous 5 jours."
+        },
+        {
+          "text": "Au centre de Sécurité sociale dans les 3 mois",
+          "isCorrect": false,
+          "rationale": "L'Assurance maladie intervient dans un second temps pour le rattachement, après l'acte de naissance délivré en mairie."
+        },
+        {
+          "text": "Au tribunal de grande instance avant le premier anniversaire",
+          "isCorrect": false,
+          "rationale": "La mairie établit directement l'acte de naissance dès les premiers jours, sans passer par une instance judiciaire."
+        }
+      ],
+      "hint": "Cherchez l'administration communale de proximité et la période très courte (moins d'une semaine) prescrite par la loi."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Comment s'exerce l'autorité parentale sur un enfant mineur en cas de séparation ou de divorce des parents ?",
+      "answerOptions": [
+        {
+          "text": "Les deux parents continuent d'exercer ensemble l'autorité parentale",
+          "isCorrect": true,
+          "rationale": "La séparation des parents n'a pas d'effet sur l'autorité parentale, qui demeure exercée conjointement par le père et la mère."
+        },
+        {
+          "text": "L'autorité parentale est attribuée uniquement au parent chez qui l'enfant habite",
+          "isCorrect": false,
+          "rationale": "Le lieu de résidence principale de l'enfant ne retire pas l'exercice des droits et devoirs parentaux à l'autre parent."
+        },
+        {
+          "text": "L'autorité parentale est automatiquement retirée et confiée à l'État",
+          "isCorrect": false,
+          "rationale": "Le retrait de l'autorité parentale est une mesure d'exception prononcée par un tribunal en cas de mise en danger ou désintérêt grave."
+        },
+        {
+          "text": "Seul le parent disposant des revenus les plus élevés exerce l'autorité parentale",
+          "isCorrect": false,
+          "rationale": "Les droits parentaux sont égaux et indépendants du niveau de revenus ou de la situation financière des parents."
+        }
+      ],
+      "hint": "Rappelez-vous le principe d'égalité des droits et devoirs maintenus pour les deux parents quelle que soit leur situation conjugale."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "Une personne étrangère en situation régulière résidant en France a-t-elle la possibilité de créer une entreprise ?",
+      "answerOptions": [
+        {
+          "text": "Oui, toute personne étrangère en situation régulière peut créer une entreprise en France",
+          "isCorrect": true,
+          "rationale": "La création d'entreprise est ouverte aux personnes étrangères sous réserve du respect des démarches d'immatriculation et de légalité."
+        },
+        {
+          "text": "Non, la création d'entreprise est réservée aux seuls citoyens français",
+          "isCorrect": false,
+          "rationale": "La nationalité française n'est pas une condition requise pour fonder ou reprendre une activité économique en France."
+        },
+        {
+          "text": "Oui, mais uniquement si elle s'associe à parts égales avec un fonctionnaire",
+          "isCorrect": false,
+          "rationale": "Aucun partenariat avec un agent public n'est imposé pour établir une société privée."
+        },
+        {
+          "text": "Non, sauf si elle justifie de l'obtention d'un diplôme universitaire français",
+          "isCorrect": false,
+          "rationale": "Aucun diplôme n'est exigé pour créer une entreprise, à l'exception de certaines professions réglementées."
+        }
+      ],
+      "hint": "L'entrepreneuriat est accessible à tous sous réserve de disposer d'un titre de séjour régulier et d'effectuer les démarches requises."
+    },
+    {
+      "type": "multiple_choice",
+      "question": "En quoi consiste la formation proposée dans le cadre du dispositif OEPRE (« Ouvrir l'École aux Parents pour la Réussite des Enfants ») ?",
+      "answerOptions": [
+        {
+          "text": "Des ateliers gratuits pour les parents étrangers afin d'apprendre le français et comprendre l'école",
+          "isCorrect": true,
+          "rationale": "OEPRE permet aux parents d'élèves étrangers de travailler la langue française, les valeurs républicaines et l'organisation scolaire."
+        },
+        {
+          "text": "Un cours de soutien financier direct pour payer les fournitures scolaires",
+          "isCorrect": false,
+          "rationale": "OEPRE est un programme éducatif et d'intégration citoyenne, et non un dispositif de versement d'aides financières."
+        },
+        {
+          "text": "Un service de garderie d'enfants fonctionnant pendant les vacances d'été",
+          "isCorrect": false,
+          "rationale": "Les ateliers OEPRE sont destinés à la formation des parents pendant l'année scolaire et non à la garde d'enfants."
+        },
+        {
+          "text": "Une évaluation du niveau académique des professeurs de l'enseignement public",
+          "isCorrect": false,
+          "rationale": "Le dispositif vise l'accompagnement des familles étrangères et ne concerne pas le contrôle du corps enseignant."
+        }
+      ],
+      "hint": "Ce programme s'adresse aux parents d'élèves étrangers pour favoriser la réussite éducative de leurs enfants."
+    }
+  ]
+}
